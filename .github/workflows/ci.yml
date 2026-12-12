@@ -2,10 +2,9 @@ name: ci
 
 # Three gates:
 #   1. catalog format — offline, no runtime (tools/validate.py)
-#   2. rust conformance — runs fixtures through zero-i18n (0-libs)
-#   3. ts conformance   — runs the same fixtures through @0/i18n (0-ui)
-# Gates 2 and 3 are green while the runtimes are unwired (cases report "pending"); flip CONFORMANCE
-# to STRICT=1 here once both runtimes are wired so a missing case can never pass silently.
+#   2. rust conformance — runs fixtures through zero-i18n (0-libs), pinned in runtime-revs.env
+#   3. ts conformance   — runs the same fixtures through @0/i18n (0-ui), same pin
+# Gates 2 and 3 run STRICT: a case that cannot run (runtime fails to load) fails the build.
 
 on:
   push:
@@ -33,7 +32,7 @@ jobs:
       - uses: dtolnay/rust-toolchain@stable
       - name: Run Rust conformance harness
         working-directory: conformance/rust
-        run: cargo run --quiet
+        run: STRICT=1 cargo run --quiet
 
   ts-conformance:
     runs-on: ubuntu-latest
@@ -41,7 +40,9 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: "22"
+          node-version: "24" # needs unflagged TS type-stripping (>= 22.18 / 23.6)
       - name: Run TS conformance harness
         working-directory: conformance/ts
-        run: node run.mjs
+        run: |
+          ./fetch-runtime.sh
+          STRICT=1 node run.mjs

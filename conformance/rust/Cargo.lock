@@ -93,11 +93,17 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "a2c754d6c33795a1c324727428e5a7dedb5b06195f9890bdbcba760d3e246563"
 
 [[package]]
+name = "zero-i18n"
+version = "0.1.0"
+source = "git+https://github.com/forkable-co/0-libs?rev=e33eb057570809ba309549c92f506875c05e65d5#e33eb057570809ba309549c92f506875c05e65d5"
+
+[[package]]
 name = "zero-i18n-conformance"
 version = "0.0.0"
 dependencies = [
  "serde",
  "serde_json",
+ "zero-i18n",
 ]
 
 [[package]]
