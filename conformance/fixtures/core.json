@@ -1,0 +1,79 @@
+{
+  "_comment": "Shared cross-runtime fixtures. Both the Rust (zero-i18n) and the TS (@0/i18n) harness load THIS file, run each case through their runtime, and assert output == expected. A case is self-contained: its `catalogs` are inline mini-catalogs so the fixtures don't depend on locales/. Keep forms and placeholders identical to what docs/catalog-format.md specifies. Adding a case here is the way to pin a behaviour into BOTH runtimes at once.",
+  "schema": {
+    "locale": "the requested locale (may carry a region: pt-br)",
+    "catalogs": "map of 'locale/<name>' -> array of [context, source, translation] rows",
+    "app": "the app catalog name to consult before common (e.g. type0)",
+    "call": "{ fn: 't'|'tc'|'tn', context?, source, count?, args? }",
+    "expected": "the exact string the runtime must return"
+  },
+  "cases": [
+    {
+      "name": "plain lookup",
+      "locale": "fr",
+      "app": "type0",
+      "catalogs": { "fr/common": [["", "Save", "Enregistrer"]] },
+      "call": { "fn": "t", "source": "Save" },
+      "expected": "Enregistrer"
+    },
+    {
+      "name": "missing translation falls back to the English key",
+      "locale": "fr",
+      "app": "type0",
+      "catalogs": { "fr/common": [["", "Save", "Enregistrer"]] },
+      "call": { "fn": "t", "source": "Delete" },
+      "expected": "Delete"
+    },
+    {
+      "name": "app override wins over shared, in its locale",
+      "locale": "fr",
+      "app": "type0",
+      "catalogs": {
+        "fr/common": [["", "Member", "Membre"]],
+        "fr/type0": [["", "Member", "Collaborateur"]]
+      },
+      "call": { "fn": "t", "source": "Member" },
+      "expected": "Collaborateur"
+    },
+    {
+      "name": "region falls back to base language",
+      "locale": "pt-br",
+      "app": "type0",
+      "catalogs": { "pt/common": [["", "Save", "Salvar"]] },
+      "call": { "fn": "t", "source": "Save" },
+      "expected": "Salvar"
+    },
+    {
+      "name": "context disambiguates a homograph",
+      "locale": "fr",
+      "app": "type0",
+      "catalogs": { "fr/common": [["menu", "Preview", "Aperçu"], ["", "Preview", "Prévisualiser"]] },
+      "call": { "fn": "tc", "context": "menu", "source": "Preview" },
+      "expected": "Aperçu"
+    },
+    {
+      "name": "plural: French 'one' form (count 1)",
+      "locale": "fr",
+      "app": "type0",
+      "catalogs": { "fr/common": [["@plural", "{n} page|{n} pages", "{n} page|{n} pages"]] },
+      "call": { "fn": "tn", "source": "{n} page|{n} pages", "count": 1, "args": { "n": 1 } },
+      "expected": "1 page"
+    },
+    {
+      "name": "plural: French 'other' form (count 3)",
+      "locale": "fr",
+      "app": "type0",
+      "catalogs": { "fr/common": [["@plural", "{n} page|{n} pages", "{n} page|{n} pages"]] },
+      "call": { "fn": "tn", "source": "{n} page|{n} pages", "count": 3, "args": { "n": 3 } },
+      "expected": "3 pages"
+    },
+    {
+      "name": "@msg template fills placeholders",
+      "locale": "fr",
+      "app": "type0",
+      "catalogs": { "fr/type0": [["@msg", "Couldn't open {name}: {e}", "Impossible d'ouvrir {name} : {e}"]] },
+      "call": { "fn": "t", "context": "@msg", "source": "Couldn't open {name}: {e}", "args": { "name": "notes.md", "e": "permission denied" } },
+      "expected": "Impossible d'ouvrir notes.md : permission denied"
+    }
+  ]
+}

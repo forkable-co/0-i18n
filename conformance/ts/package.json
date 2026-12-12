@@ -1,0 +1,12 @@
+{
+  "name": "@0/i18n-conformance",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Runs conformance/fixtures through @0/i18n and asserts cross-runtime agreement.",
+  "license": "MPL-2.0",
+  "scripts": {
+    "test": "node run.mjs"
+  },
+  "comment": "TODO(wire-runtime): add \"@0/i18n\" as a dependency (git-dep on 0-ui by rev) once it exists."
+}
