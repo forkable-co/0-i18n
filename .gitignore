@@ -5,3 +5,4 @@ node_modules/
 # Editors / OS
 *.swp
 .DS_Store
+/conformance/ts/.runtime/
