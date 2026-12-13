@@ -10,7 +10,7 @@ description = "Runs conformance/fixtures through zero-i18n and asserts cross-run
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 # Pinned in lockstep with conformance/runtime-revs.env (OLIBS_REV). A bump is its own PR.
-zero-i18n = { git = "https://github.com/forkable-co/0-libs", rev = "ffd031e4f124dc0e45e9250c2c06553bf9ed6b22" }
+zero-i18n = { git = "https://github.com/forkable-co/0-libs", rev = "67f68f7c93bd6f217e020c2caf1d87a3c48176dd" }
 
 [[bin]]
 name = "conformance"

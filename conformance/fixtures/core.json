@@ -44,6 +44,14 @@
       "expected": "Salvar"
     },
     {
+      "name": "label context with no row falls back to the plain row",
+      "locale": "fr",
+      "app": "plan0",
+      "catalogs": { "fr/common": [["", "Preview", "Aperçu"]] },
+      "call": { "fn": "tc", "context": "toolbar", "source": "Preview" },
+      "expected": "Aperçu"
+    },
+    {
       "name": "context disambiguates a homograph",
       "locale": "fr",
       "app": "plan0",

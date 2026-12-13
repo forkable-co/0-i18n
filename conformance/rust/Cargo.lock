@@ -742,7 +742,7 @@ dependencies = [
 [[package]]
 name = "zero-i18n"
 version = "0.1.0"
-source = "git+https://github.com/forkable-co/0-libs?rev=ffd031e4f124dc0e45e9250c2c06553bf9ed6b22#ffd031e4f124dc0e45e9250c2c06553bf9ed6b22"
+source = "git+https://github.com/forkable-co/0-libs?rev=67f68f7c93bd6f217e020c2caf1d87a3c48176dd#67f68f7c93bd6f217e020c2caf1d87a3c48176dd"
 dependencies = [
  "icu",
 ]
