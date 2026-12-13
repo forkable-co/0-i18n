@@ -15,3 +15,23 @@
 	End	Mutunga
 	Today	Tēnei rā
 	Open {name}	Huaki i {name}
+
+# --- Shared UI / editor (promoted) — first pass, pending review ---
+	Add	Tāpiri
+	Close	Katia
+	Copy	Tārua
+	Edit	Whakatika
+	Settings	Tautuhinga
+	Description	Whakaahuatanga
+	Name	Ingoa
+	Email	Īmēra
+	Password	Kupuhipa
+	Upload	Tukuatu
+	Share	Tiri
+	Select	Tīpako
+	Text	Kuputuhi
+	Image	Whakaahua
+	Link	Hononga
+	Bold	Taumaha
+	Italic	Tītaha
+	Formatting	Whakahōputu

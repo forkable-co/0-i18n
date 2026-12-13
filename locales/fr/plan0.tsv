@@ -24,45 +24,6 @@
 @plural	{n} card → {where}|{n} cards → {where}	{n} carte → {where}|{n} cartes → {where}|{n} cartes → {where}
 @plural	The {n} open card will carry into|The {n} open cards will carry into	{n} carte ouverte sera reportée dans|{n} cartes ouvertes seront reportées dans|{n} cartes ouvertes seront reportées dans
 
-# --- Slash command menu (editor) ---
-	No matching blocks	Aucun bloc correspondant
-	Text	Texte
-	Plain paragraph	Paragraphe simple
-	Heading 1	Titre 1
-	Large section heading	Grand titre de section
-	Heading 2	Titre 2
-	Medium section heading	Titre de section moyen
-	Heading 3	Titre 3
-	Small section heading	Petit titre de section
-	Bullet list	Liste à puces
-	A simple bulleted list	Une simple liste à puces
-	Numbered list	Liste numérotée
-	A list with ordering	Une liste ordonnée
-	To-do list	Liste de tâches
-	Track tasks with checkboxes	Suivez les tâches avec des cases à cocher
-	Image	Image
-	Upload a picture	Téléverser une image
-	Quote	Citation
-	Capture a quotation	Insérer une citation
-	Code block	Bloc de code
-	Preformatted code	Code préformaté
-	Divider	Séparateur
-	Horizontal rule	Filet horizontal
-
-# --- Rich-text editor toolbar ---
-	Heading {level}	Titre {level}
-	Formatting	Mise en forme
-	Bold (⌘B)	Gras (⌘B)
-	Italic (⌘I)	Italique (⌘I)
-	Strikethrough	Barré
-	Inline code	Code en ligne
-	Bold	Gras
-	Italic	Italique
-	Link	Lien
-	Clear formatting	Effacer la mise en forme
-	Paste or type a link…	Collez ou saisissez un lien…
-	Type ‘/’ for commands, or just start writing…	Tapez « / » pour les commandes, ou commencez simplement à écrire…
-
 # --- plan0 app strings ---
 	 (active)	 (actif)
 	 · expires {date}	 · expire le {date}
@@ -74,7 +35,6 @@
 	A space per team or initiative — each has a kanban board and shared documents.	Un espace par équipe ou initiative — chacun dispose d'un tableau kanban et de documents partagés.
 	API tokens	Jetons d'API
 	Access	Accès
-	Add	Ajouter
 	Add a card	Ajouter une carte
 	Add a comment…	Ajouter un commentaire…
 	Add a description…	Ajouter une description…
@@ -102,14 +62,10 @@
 	Cards done in this sprint	Cartes terminées dans ce sprint
 	Checklist	Liste de contrôle
 	Clear	Effacer
-	Close	Fermer
 	Comment	Commenter
-	Comments	Commentaires
 	Complete sprint	Terminer le sprint
 	Complete {name}	Terminer {name}
 	Completed	Terminé
-	Continue	Continuer
-	Copy	Copier
 	Copy your new token now — it won't be shown again:	Copiez votre nouveau jeton maintenant — il ne sera plus affiché :
 	Create a page	Créer une page
 	Create a password	Créer un mot de passe
@@ -138,15 +94,11 @@
 	Delete team	Supprimer l'équipe
 	Deleted “{name}”	« {name} » supprimé
 	Deleted “{title}”	« {title} » supprimé
-	Description	Description
-	Deselect	Désélectionner
 	Doing	En cours
 	Download your organisation's content as JSON — no lock-in, ever.	Téléchargez le contenu de votre organisation au format JSON — aucune dépendance, jamais.
 	Drag cards in to plan the sprint	Glissez des cartes ici pour planifier le sprint
 	Drop cards here	Déposez des cartes ici
 	Due date	Date d'échéance
-	Edit	Modifier
-	Email	E-mail
 	Email settings	Paramètres d'e-mail
 	Email settings saved	Paramètres d'e-mail enregistrés
 	End date	Date de fin
@@ -175,7 +127,6 @@
 	Label text (optional)…	Texte de l'étiquette (facultatif)…
 	Labels	Étiquettes
 	Loading invitation…	Chargement de l'invitation…
-	Loading…	Chargement…
 	Log in	Se connecter
 	Log in to your workspace.	Connectez-vous à votre espace de travail.
 	Log out	Se déconnecter
@@ -191,7 +142,6 @@
 	Move to	Déplacer vers
 	Move to next sprint	Déplacer vers le sprint suivant
 	Move to the backlog	Déplacer vers le backlog
-	Name	Nom
 	New epic name…	Nom de la nouvelle épopée…
 	New page	Nouvelle page
 	New space	Nouvel espace
@@ -228,7 +178,6 @@
 	Page title	Titre de la page
 	Pages	Pages
 	Pages are shared documents — notes, plans, proposals.	Les pages sont des documents partagés — notes, plans, propositions.
-	Password	Mot de passe
 	Person	Personne
 	Personal tokens for scripts and integrations. Send as	Jetons personnels pour les scripts et les intégrations. Envoyer en tant que
 	Planning & collaboration for mission-driven teams	Planification et collaboration pour les équipes engagées
@@ -246,15 +195,12 @@
 	Saved.	Enregistré.
 	Search pages…	Rechercher des pages…
 	Search results	Résultats de recherche
-	Select	Sélectionner
 	Select…	Sélectionner…
 	Send invite	Envoyer l'invitation
 	Send test email	Envoyer un e-mail de test
 	Sender display name	Nom affiché de l'expéditeur
 	Sent from	Envoyé depuis
 	Set up a workspace for your team in seconds.	Configurez un espace de travail pour votre équipe en quelques secondes.
-	Settings	Paramètres
-	Share	Partager
 	Signed in	Connecté
 	Slug	Slug
 	Space is now open	L'espace est maintenant ouvert
@@ -286,9 +232,7 @@
 	Type	Type
 	Unassigned	Non attribué
 	Upcoming	À venir
-	Upload	Téléverser
 	Upload failed ({status}).	Échec du téléversement ({status}).
-	Uploading…	Téléversement…
 	Urgent	Urgente
 	Welcome back	Bon retour
 	Your name	Votre nom
@@ -298,7 +242,6 @@
 	admin	administrateur
 	backlog	backlog
 	cards	cartes
-	choose…	choisir…
 	created	créé
 	delivered	livré
 	done	terminé
