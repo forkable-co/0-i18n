@@ -11,7 +11,7 @@
     {
       "name": "plain lookup",
       "locale": "fr",
-      "app": "type0",
+      "app": "plan0",
       "catalogs": { "fr/common": [["", "Save", "Enregistrer"]] },
       "call": { "fn": "t", "source": "Save" },
       "expected": "Enregistrer"
@@ -19,7 +19,7 @@
     {
       "name": "missing translation falls back to the English key",
       "locale": "fr",
-      "app": "type0",
+      "app": "plan0",
       "catalogs": { "fr/common": [["", "Save", "Enregistrer"]] },
       "call": { "fn": "t", "source": "Delete" },
       "expected": "Delete"
@@ -27,10 +27,10 @@
     {
       "name": "app override wins over shared, in its locale",
       "locale": "fr",
-      "app": "type0",
+      "app": "plan0",
       "catalogs": {
         "fr/common": [["", "Member", "Membre"]],
-        "fr/type0": [["", "Member", "Collaborateur"]]
+        "fr/plan0": [["", "Member", "Collaborateur"]]
       },
       "call": { "fn": "t", "source": "Member" },
       "expected": "Collaborateur"
@@ -38,7 +38,7 @@
     {
       "name": "region falls back to base language",
       "locale": "pt-br",
-      "app": "type0",
+      "app": "plan0",
       "catalogs": { "pt/common": [["", "Save", "Salvar"]] },
       "call": { "fn": "t", "source": "Save" },
       "expected": "Salvar"
@@ -46,32 +46,48 @@
     {
       "name": "context disambiguates a homograph",
       "locale": "fr",
-      "app": "type0",
+      "app": "plan0",
       "catalogs": { "fr/common": [["menu", "Preview", "Aperçu"], ["", "Preview", "Prévisualiser"]] },
       "call": { "fn": "tc", "context": "menu", "source": "Preview" },
       "expected": "Aperçu"
     },
     {
-      "name": "plural: French 'one' form (count 1)",
+      "name": "plural: French 'one' form (count 1) — 3-form one|many|other",
       "locale": "fr",
-      "app": "type0",
-      "catalogs": { "fr/common": [["@plural", "{n} page|{n} pages", "{n} page|{n} pages"]] },
+      "app": "plan0",
+      "catalogs": { "fr/common": [["@plural", "{n} page|{n} pages", "{n} page|{n} pages|{n} pages"]] },
       "call": { "fn": "tn", "source": "{n} page|{n} pages", "count": 1, "args": { "n": 1 } },
       "expected": "1 page"
     },
     {
       "name": "plural: French 'other' form (count 3)",
       "locale": "fr",
-      "app": "type0",
-      "catalogs": { "fr/common": [["@plural", "{n} page|{n} pages", "{n} page|{n} pages"]] },
+      "app": "plan0",
+      "catalogs": { "fr/common": [["@plural", "{n} page|{n} pages", "{n} page|{n} pages|{n} pages"]] },
       "call": { "fn": "tn", "source": "{n} page|{n} pages", "count": 3, "args": { "n": 3 } },
       "expected": "3 pages"
     },
     {
+      "name": "plural: French 'many' form (count 1000000) distinct from 'other'",
+      "locale": "fr",
+      "app": "plan0",
+      "catalogs": { "fr/common": [["@plural", "{n} page|{n} pages", "{n} page|{n} pages·MANY|{n} pages"]] },
+      "call": { "fn": "tn", "source": "{n} page|{n} pages", "count": 1000000, "args": { "n": 1000000 } },
+      "expected": "1000000 pages·MANY"
+    },
+    {
+      "name": "plural: Russian one/few/many (4 forms)",
+      "locale": "ru",
+      "app": "plan0",
+      "catalogs": { "ru/common": [["@plural", "{n} day|{n} days", "{n} день|{n} дня|{n} дней|{n} дня"]] },
+      "call": { "fn": "tn", "source": "{n} day|{n} days", "count": 5, "args": { "n": 5 } },
+      "expected": "5 дней"
+    },
+    {
       "name": "@msg template fills placeholders",
       "locale": "fr",
-      "app": "type0",
-      "catalogs": { "fr/type0": [["@msg", "Couldn't open {name}: {e}", "Impossible d'ouvrir {name} : {e}"]] },
+      "app": "plan0",
+      "catalogs": { "fr/plan0": [["@msg", "Couldn't open {name}: {e}", "Impossible d'ouvrir {name} : {e}"]] },
       "call": { "fn": "t", "context": "@msg", "source": "Couldn't open {name}: {e}", "args": { "name": "notes.md", "e": "permission denied" } },
       "expected": "Impossible d'ouvrir notes.md : permission denied"
     }

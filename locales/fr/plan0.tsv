@@ -1,0 +1,345 @@
+# Français (fr) interface catalog for plan0.
+# context <TAB> English source <TAB> translation
+# Clean room: every entry written from the plain meaning of the English in
+# ordinary computing vocabulary; no other product's localisation was consulted.
+
+# --- Roadmap / programmes ---
+	Roadmap	Feuille de route
+	New programme	Nouveau programme
+	Programmes group work across spaces. Link epics to a programme from a board's Epics panel to see them roll up here.	Les programmes regroupent le travail de plusieurs espaces. Reliez des épopées à un programme depuis le panneau Épopées d'un tableau pour les voir remonter ici.
+	Programme name…	Nom du programme…
+	No programmes yet.	Aucun programme pour l'instant.
+	Create one to roll up epics across your spaces.	Créez-en un pour regrouper les épopées de vos espaces.
+	Delete programme	Supprimer le programme
+	Planned	Planifié
+	Active	En cours
+	Done	Terminé
+	{done}/{total} cards	{done}/{total} cartes
+	No epics linked yet.	Aucune épopée reliée pour l'instant.
+	Programme created	Programme créé
+	Programme deleted	Programme supprimé
+@plural	{n} epic|{n} epics	{n} épopée|{n} épopées|{n} épopées
+@plural	{n} card|{n} cards	{n} carte|{n} cartes|{n} cartes
+@plural	{n} day left|{n} days left	{n} jour restant|{n} jours restants|{n} jours restants
+@plural	{n} card → {where}|{n} cards → {where}	{n} carte → {where}|{n} cartes → {where}|{n} cartes → {where}
+@plural	The {n} open card will carry into|The {n} open cards will carry into	{n} carte ouverte sera reportée dans|{n} cartes ouvertes seront reportées dans|{n} cartes ouvertes seront reportées dans
+
+# --- Slash command menu (editor) ---
+	No matching blocks	Aucun bloc correspondant
+	Text	Texte
+	Plain paragraph	Paragraphe simple
+	Heading 1	Titre 1
+	Large section heading	Grand titre de section
+	Heading 2	Titre 2
+	Medium section heading	Titre de section moyen
+	Heading 3	Titre 3
+	Small section heading	Petit titre de section
+	Bullet list	Liste à puces
+	A simple bulleted list	Une simple liste à puces
+	Numbered list	Liste numérotée
+	A list with ordering	Une liste ordonnée
+	To-do list	Liste de tâches
+	Track tasks with checkboxes	Suivez les tâches avec des cases à cocher
+	Image	Image
+	Upload a picture	Téléverser une image
+	Quote	Citation
+	Capture a quotation	Insérer une citation
+	Code block	Bloc de code
+	Preformatted code	Code préformaté
+	Divider	Séparateur
+	Horizontal rule	Filet horizontal
+
+# --- Rich-text editor toolbar ---
+	Heading {level}	Titre {level}
+	Formatting	Mise en forme
+	Bold (⌘B)	Gras (⌘B)
+	Italic (⌘I)	Italique (⌘I)
+	Strikethrough	Barré
+	Inline code	Code en ligne
+	Bold	Gras
+	Italic	Italique
+	Link	Lien
+	Clear formatting	Effacer la mise en forme
+	Paste or type a link…	Collez ou saisissez un lien…
+	Type ‘/’ for commands, or just start writing…	Tapez « / » pour les commandes, ou commencez simplement à écrire…
+
+# --- plan0 app strings ---
+	 (active)	 (actif)
+	 · expires {date}	 · expire le {date}
+	 · last used {date}	 · dernière utilisation le {date}
+	 · never used	 · jamais utilisé
+	(none)	(aucun)
+	(set by the instance admin). Your organisation can customise the display name and reply-to.	(défini par l'administrateur de l'instance). Votre organisation peut personnaliser le nom affiché et l'adresse de réponse.
+	. They act as you, with your permissions.	. Ils agissent en votre nom, avec vos autorisations.
+	A space per team or initiative — each has a kanban board and shared documents.	Un espace par équipe ou initiative — chacun dispose d'un tableau kanban et de documents partagés.
+	API tokens	Jetons d'API
+	Access	Accès
+	Add	Ajouter
+	Add a card	Ajouter une carte
+	Add a comment…	Ajouter un commentaire…
+	Add a description…	Ajouter une description…
+	Add an item…	Ajouter un élément…
+	Add epic	Ajouter une épopée
+	Add member	Ajouter un membre
+	Add member by email	Ajouter un membre par e-mail
+	Add sprint	Ajouter un sprint
+	Added {email}	{email} ajouté
+	All epics	Toutes les épopées
+	All work	Tout le travail
+	Already have an account?	Vous avez déjà un compte ?
+	Assignee	Responsable
+	Attachments	Pièces jointes
+	Average points delivered in completed sprints	Moyenne de points livrés dans les sprints terminés
+	Back to pages	Retour aux pages
+	Back to space overview	Retour à l'aperçu de l'espace
+	Back to spaces	Retour aux espaces
+	Backlog	Backlog
+	Backlog is empty	Le backlog est vide
+	Board	Tableau
+	Burndown	Burndown
+	Card deleted	Carte supprimée
+	Card title…	Titre de la carte…
+	Cards done in this sprint	Cartes terminées dans ce sprint
+	Checklist	Liste de contrôle
+	Clear	Effacer
+	Close	Fermer
+	Comment	Commenter
+	Comments	Commentaires
+	Complete sprint	Terminer le sprint
+	Complete {name}	Terminer {name}
+	Completed	Terminé
+	Continue	Continuer
+	Copy	Copier
+	Copy your new token now — it won't be shown again:	Copiez votre nouveau jeton maintenant — il ne sera plus affiché :
+	Create a page	Créer une page
+	Create a password	Créer un mot de passe
+	Create a space	Créer un espace
+	Create account & join	Créer un compte et rejoindre
+	Create an organisation	Créer une organisation
+	Create page	Créer la page
+	Create team	Créer une équipe
+	Create token	Créer un jeton
+	Create workspace	Créer un espace de travail
+	Create your first space	Créez votre premier espace
+	Create your first space to start a board and shared docs.	Créez votre premier espace pour démarrer un tableau et des documents partagés.
+	Create your organisation	Créez votre organisation
+	Created team “{name}”	Équipe « {name} » créée
+	Created “{name}”	« {name} » créé
+	Created “{title}”	« {title} » créé
+	Current	Actuel
+	Current sprint	Sprint actuel
+	Data export	Export des données
+	Delete attachment	Supprimer la pièce jointe
+	Delete card	Supprimer la carte
+	Delete comment	Supprimer le commentaire
+	Delete epic	Supprimer l'épopée
+	Delete space	Supprimer l'espace
+	Delete sprint	Supprimer le sprint
+	Delete team	Supprimer l'équipe
+	Deleted “{name}”	« {name} » supprimé
+	Deleted “{title}”	« {title} » supprimé
+	Description	Description
+	Deselect	Désélectionner
+	Doing	En cours
+	Download your organisation's content as JSON — no lock-in, ever.	Téléchargez le contenu de votre organisation au format JSON — aucune dépendance, jamais.
+	Drag cards in to plan the sprint	Glissez des cartes ici pour planifier le sprint
+	Drop cards here	Déposez des cartes ici
+	Due date	Date d'échéance
+	Edit	Modifier
+	Email	E-mail
+	Email settings	Paramètres d'e-mail
+	Email settings saved	Paramètres d'e-mail enregistrés
+	End date	Date de fin
+	Epic	Épopée
+	Epic created	Épopée créée
+	Epic deleted	Épopée supprimée
+	Epics	Épopées
+	Estimate (points)	Estimation (points)
+	Export all data (JSON)	Exporter toutes les données (JSON)
+	File too large.	Fichier trop volumineux.
+	Go to all spaces	Aller à tous les espaces
+	Grant	Accorder
+	Group cards into swimlanes by epic	Regrouper les cartes en couloirs par épopée
+	Has a description	Possède une description
+	High	Haute
+	Invitation sent to {email}	Invitation envoyée à {email}
+	Invitation sent to {email}.	Invitation envoyée à {email}.
+	Invitation unavailable	Invitation indisponible
+	Invitations	Invitations
+	Invite by email	Inviter par e-mail
+	Invite someone who doesn't have an account yet — they'll get an email with a link to join.	Invitez quelqu'un qui n'a pas encore de compte — il recevra un e-mail avec un lien pour rejoindre.
+	Invited as	Invité en tant que
+	Join	Rejoindre
+	Join {org}	Rejoindre {org}
+	Keep them in this sprint	Les conserver dans ce sprint
+	Label text (optional)…	Texte de l'étiquette (facultatif)…
+	Labels	Étiquettes
+	Loading invitation…	Chargement de l'invitation…
+	Loading…	Chargement…
+	Log in	Se connecter
+	Log in to your workspace.	Connectez-vous à votre espace de travail.
+	Log out	Se déconnecter
+	Low	Basse
+	Make open	Rendre ouvert
+	Make private	Rendre privé
+	Make public	Rendre public
+	Make restricted	Rendre restreint
+	Medium	Moyenne
+	Members	Membres
+	Members of	Membres de
+	Members, teams, access tokens, and organisation preferences.	Membres, équipes, jetons d'accès et préférences de l'organisation.
+	Move to	Déplacer vers
+	Move to next sprint	Déplacer vers le sprint suivant
+	Move to the backlog	Déplacer vers le backlog
+	Name	Nom
+	New epic name…	Nom de la nouvelle épopée…
+	New page	Nouvelle page
+	New space	Nouvel espace
+	New sprint name…	Nom du nouveau sprint…
+	New team name…	Nom de la nouvelle équipe…
+	New to plan0?	Nouveau sur plan0 ?
+	New token name	Nom du nouveau jeton
+	No activity yet — the chart fills in as cards move during the sprint.	Aucune activité pour l'instant — le graphique se remplit à mesure que les cartes évoluent pendant le sprint.
+	No attachments yet.	Aucune pièce jointe pour l'instant.
+	No comments yet.	Aucun commentaire pour l'instant.
+	No epic	Aucune épopée
+	No epics yet — add one to group cards by theme.	Aucune épopée pour l'instant — ajoutez-en une pour regrouper les cartes par thème.
+	No grants.	Aucun accès accordé.
+	No labels	Aucune étiquette
+	No members.	Aucun membre.
+	No pages yet	Aucune page pour l'instant
+	No pending invitations.	Aucune invitation en attente.
+	No spaces yet	Aucun espace pour l'instant
+	No sprints yet — this space runs as plain kanban.	Aucun sprint pour l'instant — cet espace fonctionne en kanban simple.
+	No teams yet.	Aucune équipe pour l'instant.
+	No tokens yet.	Aucun jeton pour l'instant.
+	None	Aucun
+	Only org admins and invited people can see this space.	Seuls les administrateurs de l'organisation et les personnes invitées peuvent voir cet espace.
+	Only people granted access and space managers can see this page.	Seules les personnes ayant reçu l'accès et les gestionnaires de l'espace peuvent voir cette page.
+	Open	Ouvert
+	Open board	Ouvrir le tableau
+	Open this epic on the board	Ouvrir cette épopée sur le tableau
+	Open this sprint on the board	Ouvrir ce sprint sur le tableau
+	Open to everyone in your organisation.	Ouvert à tout le monde dans votre organisation.
+	Org name	Nom de l'organisation
+	Page is now private	La page est maintenant privée
+	Page is now public	La page est maintenant publique
+	Page saved	Page enregistrée
+	Page title	Titre de la page
+	Pages	Pages
+	Pages are shared documents — notes, plans, proposals.	Les pages sont des documents partagés — notes, plans, propositions.
+	Password	Mot de passe
+	Person	Personne
+	Personal tokens for scripts and integrations. Send as	Jetons personnels pour les scripts et les intégrations. Envoyer en tant que
+	Planning & collaboration for mission-driven teams	Planification et collaboration pour les équipes engagées
+	Points	Points
+	Priority	Priorité
+	Private	Privé
+	Remove from team	Retirer de l'équipe
+	Remove item	Retirer l'élément
+	Remove label	Retirer l'étiquette
+	Reply-to address	Adresse de réponse
+	Restricted	Restreint
+	Revoke token	Révoquer le jeton
+	Role	Rôle
+	Rolls up into a programme	Remonte dans un programme
+	Saved.	Enregistré.
+	Search pages…	Rechercher des pages…
+	Search results	Résultats de recherche
+	Select	Sélectionner
+	Select…	Sélectionner…
+	Send invite	Envoyer l'invitation
+	Send test email	Envoyer un e-mail de test
+	Sender display name	Nom affiché de l'expéditeur
+	Sent from	Envoyé depuis
+	Set up a workspace for your team in seconds.	Configurez un espace de travail pour votre équipe en quelques secondes.
+	Settings	Paramètres
+	Share	Partager
+	Signed in	Connecté
+	Slug	Slug
+	Space is now open	L'espace est maintenant ouvert
+	Space is now restricted	L'espace est maintenant restreint
+	Spaces	Espaces
+	Sprint	Sprint
+	Sprint completed	Sprint terminé
+	Sprint completed · next sprint started	Sprint terminé · sprint suivant démarré
+	Sprint created	Sprint créé
+	Sprint deleted	Sprint supprimé
+	Sprint history	Historique des sprints
+	Sprints	Sprints
+	Start date	Date de début
+	Start from a template — it seeds starter pages for you:	Partez d'un modèle — il crée des pages de départ pour vous :
+	Start the next sprint	Démarrer le sprint suivant
+	Story points done / committed	Points d'histoire réalisés / engagés
+	Swimlanes	Couloirs
+	Team	Équipe
+	Teams	Équipes
+	Test email sent to {email}	E-mail de test envoyé à {email}
+	Test email sent to {email}.	E-mail de test envoyé à {email}.
+	The {n} open card will carry into	{n} carte ouverte sera reportée dans
+	The {n} open cards will carry into	{n} cartes ouvertes seront reportées dans
+	This invitation link is invalid, expired, or already used.	Ce lien d'invitation est invalide, expiré ou déjà utilisé.
+	To do	À faire
+	Token copied to clipboard	Jeton copié dans le presse-papiers
+	Token revoked	Jeton révoqué
+	Token “{name}” created	Jeton « {name} » créé
+	Type	Type
+	Unassigned	Non attribué
+	Upcoming	À venir
+	Upload	Téléverser
+	Upload failed ({status}).	Échec du téléversement ({status}).
+	Uploading…	Téléversement…
+	Urgent	Urgente
+	Welcome back	Bon retour
+	Your name	Votre nom
+	Your password	Votre mot de passe
+	_This page is empty._	_Cette page est vide._
+	a space	un espace
+	admin	administrateur
+	backlog	backlog
+	cards	cartes
+	choose…	choisir…
+	created	créé
+	delivered	livré
+	done	terminé
+	e.g. Fundraising	p. ex. Collecte de fonds
+	e.g. Q1 plan	p. ex. plan du T1
+	end	fin
+	ended {n}d ago	terminé il y a {n} j
+	ends today	se termine aujourd'hui
+	epics	épopées
+	from {date}	à partir du {date}
+	fundraising	collecte de fonds
+	in	dans
+	in backlog	dans le backlog
+	member	membre
+	no dates	aucune date
+	no programme	aucun programme
+	pending	en attente
+	points	points
+	pts	pts
+	remove	retirer
+	revoke	révoquer
+	scope	portée
+	sprint	sprint
+	sprints	sprints
+	start	début
+	still open.	encore ouvertes.
+	tenant {id}…	locataire {id}…
+	the next sprint	le sprint suivant
+	until {date}	jusqu'au {date}
+	velocity ~{avg} {unit}/sprint	vélocité ~{avg} {unit}/sprint
+	velocity ~{n} pts	vélocité ~{n} pts
+	{done} done · {doing} in progress · {todo} to do	{done} terminé · {doing} en cours · {todo} à faire
+	{label} priority	priorité {label}
+	{n} card	{n} carte
+	{n} card → {where}	{n} carte → {where}
+	{n} cards	{n} cartes
+	{n} cards → {where}	{n} cartes → {where}
+	{n} day left	{n} jour restant
+	{n} days left	{n} jours restants
+	{n} epic	{n} épopée
+	{n} epics	{n} épopées
+	{n} selected	{n} sélectionné
+	— no other sprint yet	— aucun autre sprint pour l'instant
+	…or start from blank:	…ou partez de zéro :

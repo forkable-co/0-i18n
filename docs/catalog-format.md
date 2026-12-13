@@ -47,16 +47,19 @@ Without it a picker shows the locale code, so CI requires the row in every local
 An `@plural` row's source text is `one|other` English forms, both carrying the same placeholders.
 Its translation lists the locale's plural forms, `|`-separated, in **CLDR order** (`zero`, `one`,
 `two`, `few`, `many`, `other`, omitting those the language does not use). The count of forms is the
-CLDR cardinal categories whole numbers 0–1000 reach: 1 for Japanese, 2 for French, 3 for Russian,
-6 for Arabic. A language CLDR has no plural rules for has no `@plural` rows.
+locale's **full CLDR cardinal categories** — exactly
+`Intl.PluralRules(locale).resolvedOptions().pluralCategories`: 1 for Japanese, 2 for English,
+**3 for French (`one, many, other`)**, 4 for Russian (`one, few, many, other`), 6 for Arabic. A
+language CLDR has no plural rules for has no `@plural` rows.
 
 ```
-@plural	{n} page|{n} pages	{n} page|{n} pages
+# English source stays one|other; French lists its three forms (one | many | other)
+@plural	{n} page|{n} pages	{n} page|{n} pages|{n} pages
 ```
 
-Both runtimes select the form with CLDR plural rules — `Intl.PluralRules` (TS) and
-`intl_pluralrules` / ICU4X (Rust) — so a given count picks the same form in both. The
-`conformance/` suite asserts this.
+Both runtimes select the form with CLDR plural rules — `Intl.PluralRules` (TS) and ICU4X (Rust),
+both tracking current CLDR — so a given count picks the same form in both (French `1 000 000` is
+`many`, not `other`). The `conformance/` suite asserts this.
 
 ## Locales and files
 
