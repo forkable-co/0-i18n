@@ -1,0 +1,8 @@
+# Te reo Māori (mi) interface catalog for plan0.
+# context <TAB> English source <TAB> translation
+# Clean room: every entry written from the plain meaning of the English in
+# ordinary computing vocabulary; no other product's localisation was consulted.
+# NB: machine-assisted FIRST PASS — listed in drafts/mi/ pending fluent review.
+	Roadmap	Mahere
+	Planned	Kua whakamaheretia
+	Done	Kua oti

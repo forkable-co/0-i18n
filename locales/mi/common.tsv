@@ -1,0 +1,17 @@
+# Te reo Māori (mi) interface catalog — strings shared across the 0 suite.
+# context <TAB> English source <TAB> translation
+# Clean room: every entry written from the plain meaning of the English in
+# ordinary computing vocabulary; no other product's localisation was consulted.
+# NB: machine-assisted FIRST PASS — every row is listed in drafts/mi/ pending
+# review by a fluent te reo Māori speaker before it is treated as authoritative.
+@id	language.name	Te reo Māori
+	Save	Tiaki
+	Cancel	Whakakore
+	Delete	Muku
+	Create	Hanga
+	Remove	Tango
+	Language	Reo
+	Start	Tīmata
+	End	Mutunga
+	Today	Tēnei rā
+	Open {name}	Huaki i {name}
