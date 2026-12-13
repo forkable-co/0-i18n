@@ -18,11 +18,13 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LOCALES = os.path.join(ROOT, "locales")
 
-# CLDR cardinal form counts reached by whole numbers 0..1000 (docs/catalog-format.md).
+# Full CLDR cardinal category counts (docs/catalog-format.md) — matches
+# Intl.PluralRules(locale).resolvedOptions().pluralCategories. French is 3 (one, many, other).
 # Extend as locales are added; an unknown locale skips the @plural form-count check.
 PLURAL_FORMS = {"ja": 1, "zh": 1, "ko": 1, "vi": 1, "th": 1,
-                "en": 2, "fr": 2, "de": 2, "es": 2, "it": 2, "nl": 2, "pt": 2,
-                "ru": 3, "pl": 3, "uk": 3,
+                "en": 2, "de": 2, "es": 2, "it": 2, "nl": 2, "pt": 2,
+                "fr": 3,
+                "ru": 4, "pl": 4, "uk": 4,
                 "ar": 6}
 
 LOCALE_RE = re.compile(r"^[a-z]{2,3}(-[a-z0-9]+)*$")

@@ -1,21 +1,18 @@
-# French (fr) interface catalog for every 0-suite app.
-# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
-#   context  usually empty. `@plural`, `@id` and `@msg` mean something to the runtime; any other
-#            word is a label that tells apart two meanings of the same English.
-#   escapes  \n  \t  \\  inside a column. `{name}` placeholders must appear in both columns (in any
-#            order), and a trailing "…" in one needs one in the other.
-#   @plural  English `one|other`; the translation lists this language's plural forms, `|`-separated.
-#   Lines starting with # and blank lines are ignored. A missing entry shows in English.
-#
-# Clean room: every entry was written from the plain meaning of the English text in ordinary
-# computing vocabulary. No other product's localisation, string table or translated UI was
-# consulted or copied; add entries the same way.
-
+# Français (fr) interface catalog — strings shared across the 0 suite.
+# context <TAB> English source <TAB> translation
+# Clean room: every entry written from the plain meaning of the English in
+# ordinary computing vocabulary; no other product's localisation was consulted.
 @id	language.name	Français
 	Save	Enregistrer
 	Cancel	Annuler
-	Tenant	Espace
-	Member	Membre
-	Archive	Archiver
-@plural	{n} page|{n} pages	{n} page|{n} pages
-@plural	{n} item selected|{n} items selected	{n} élément sélectionné|{n} éléments sélectionnés
+	Create	Créer
+	Remove	Retirer
+	Apply	Appliquer
+	Language	Langue
+	Delete	Supprimer
+	Open {name}	Ouvrir {name}
+	Start	Début
+	End	Fin
+	Today	Aujourd’hui
+	Previous month	Mois précédent
+	Next month	Mois suivant
