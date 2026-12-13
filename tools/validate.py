@@ -17,6 +17,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LOCALES = os.path.join(ROOT, "locales")
+DRAFTS = os.path.join(ROOT, "drafts")
 
 # Full CLDR cardinal category counts (docs/catalog-format.md) — matches
 # Intl.PluralRules(locale).resolvedOptions().pluralCategories. French is 3 (one, many, other).
@@ -150,6 +151,7 @@ def main() -> int:
     shared: dict[str, dict[tuple[str, str], str]] = {}   # locale -> {(ctx,src): tr} from common.tsv
     has_lang_name: dict[str, bool] = {}
     locales_present: set[str] = set()
+    catalog_keys: dict[tuple[str, str], set[tuple[str, str]]] = {}  # (locale, stem) -> {(ctx,src)}
 
     for locale in sorted(os.listdir(LOCALES)):
         ldir = os.path.join(LOCALES, locale)
@@ -185,6 +187,7 @@ def main() -> int:
                 if ctx == "@id" and src == "language.name":
                     has_lang_name[locale] = True
                 check_row(path, locale, n, ctx, src, tr)
+            catalog_keys[(locale, stem)] = set(seen)
 
             if is_common:
                 shared[locale] = table
@@ -217,6 +220,43 @@ def main() -> int:
             if shared.get(base, {}).get(key) == tr:
                 err(os.path.join(LOCALES, locale, "common.tsv"), None,
                     f"row {key!r} equals base '{base}' — the app falls back, so remove it")
+
+    # Drafts: rows shown but not yet reviewed. Each must name a real catalog row (docs/catalog-format.md).
+    if os.path.isdir(DRAFTS):
+        for locale in sorted(os.listdir(DRAFTS)):
+            ldir = os.path.join(DRAFTS, locale)
+            if not os.path.isdir(ldir):
+                continue  # drafts/README.md and the like
+            if not LOCALE_RE.match(locale):
+                err(ldir, None, f"'{locale}' is not a lowercase BCP 47 locale directory")
+            for fname in sorted(os.listdir(ldir)):
+                if fname.startswith(".") or not fname.endswith(".tsv"):
+                    continue
+                path = os.path.join(ldir, fname)
+                cat = catalog_keys.get((locale, fname[:-4]))
+                if cat is None:
+                    err(path, None, f"draft list has no catalog locales/{locale}/{fname}")
+                    continue
+                seen_d: set[tuple[str, str]] = set()
+                with open(path, "r", encoding="utf-8-sig", newline="") as fh:
+                    lines = fh.read().splitlines()
+                for n, line in enumerate(lines, 1):
+                    line = line.rstrip("\r")
+                    if not line.strip() or line.lstrip().startswith("#"):
+                        continue
+                    cols = line.split("\t")
+                    if len(cols) != 2:
+                        err(path, n, f"draft row must be 2 TAB columns (context, source), got {len(cols)}")
+                        continue
+                    key = (cols[0], cols[1])
+                    if cols[0] == "@id":
+                        err(path, n, "a draft list names no @id row")
+                        continue
+                    if key in seen_d:
+                        err(path, n, f"duplicate draft row: {key!r}")
+                    seen_d.add(key)
+                    if key not in cat:
+                        err(path, n, f"draft names no catalog row: {key!r}")
 
     return report(quiet)
 
