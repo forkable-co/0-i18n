@@ -16,3 +16,60 @@
 	Today	Aujourd’hui
 	Previous month	Mois précédent
 	Next month	Mois suivant
+
+# --- Common UI (shared, promoted from plan0) ---
+	Add	Ajouter
+	Close	Fermer
+	Comments	Commentaires
+	Continue	Continuer
+	Copy	Copier
+	Description	Description
+	Deselect	Désélectionner
+	Edit	Modifier
+	Email	E-mail
+	Loading…	Chargement…
+	Name	Nom
+	Password	Mot de passe
+	Select	Sélectionner
+	Settings	Paramètres
+	Share	Partager
+	Upload	Téléverser
+	Uploading…	Téléversement…
+	choose…	choisir…
+
+# --- Editor / formatting (shared, promoted from plan0) ---
+	No matching blocks	Aucun bloc correspondant
+	Text	Texte
+	Plain paragraph	Paragraphe simple
+	Heading 1	Titre 1
+	Large section heading	Grand titre de section
+	Heading 2	Titre 2
+	Medium section heading	Titre de section moyen
+	Heading 3	Titre 3
+	Small section heading	Petit titre de section
+	Bullet list	Liste à puces
+	A simple bulleted list	Une simple liste à puces
+	Numbered list	Liste numérotée
+	A list with ordering	Une liste ordonnée
+	To-do list	Liste de tâches
+	Track tasks with checkboxes	Suivez les tâches avec des cases à cocher
+	Image	Image
+	Upload a picture	Téléverser une image
+	Quote	Citation
+	Capture a quotation	Insérer une citation
+	Code block	Bloc de code
+	Preformatted code	Code préformaté
+	Divider	Séparateur
+	Horizontal rule	Filet horizontal
+	Heading {level}	Titre {level}
+	Formatting	Mise en forme
+	Bold (⌘B)	Gras (⌘B)
+	Italic (⌘I)	Italique (⌘I)
+	Strikethrough	Barré
+	Inline code	Code en ligne
+	Bold	Gras
+	Italic	Italique
+	Link	Lien
+	Clear formatting	Effacer la mise en forme
+	Paste or type a link…	Collez ou saisissez un lien…
+	Type ‘/’ for commands, or just start writing…	Tapez « / » pour les commandes, ou commencez simplement à écrire…
