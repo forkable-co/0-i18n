@@ -1,0 +1,13 @@
+0-i18n
+Copyright the forkable-co contributors.
+Licensed under the Mozilla Public License 2.0 (see LICENSE).
+
+This repository's own catalog entries are original, clean-room work, written from
+the plain meaning of the English source text (MPL-2.0).
+
+Translations imported from third-party open-source catalogs retain their original
+licence and attribution, recorded per locale in ATTRIBUTION.md. Sources:
+
+- storytold/craft-i18n — Apache-2.0 (dual "MIT OR Apache-2.0").
+  https://github.com/storytold/craft-i18n
+  No rows imported yet; entries are added as forked apps bring their catalogs.
