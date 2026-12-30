@@ -1,0 +1,106 @@
+# Gagana Sāmoa drafts — machine-assisted first pass, awaiting fluent review.
+# context <TAB> English source (two columns).
+	(no product)
+	+ New
+	A token is required.
+	Agent
+	All products
+	All status
+	Any priority
+	Article title
+	Assign me
+	Audit
+	Audit log
+	Avg first response
+	Avg resolution
+	By priority
+	By product
+	By status
+	CSAT
+	Can't reach the server.
+	Category
+	Channel label
+	Channels
+	Confirm delete
+	Contact
+	Couldn't load metrics.
+	Couldn't save the channel.
+	Created · {days}d
+	Critical
+	Embed this tap with its token; conversations it opens are tagged
+	Every change, who made it, and when
+	HMAC secret
+	HMAC secret (leave blank to keep)
+	Identity
+	Identity required
+	Incidents detected from widget signals, grouped by route
+	Include drafts
+	Incoming
+	Intake taps — one per product surface.
+	Internal
+	Internal (agents)
+	Invalid email or password.
+	Kind
+	Knowledge
+	Last 30 days
+	Last 7 days
+	Last 90 days
+	Loading conversations…
+	Loading metrics…
+	Messages · {days}d
+	No activity recorded yet.
+	No articles yet.
+	No channels yet.
+	No conversations match these filters.
+	No data in this window.
+	No problems detected — all clear.
+	Not required
+	Nothing assigned.
+	Open now
+	Open per agent
+	Outgoing
+	Overview
+	Pending
+	Problems
+	Product
+	Public (widget)
+	Published
+	Queue
+	Queue health and response performance
+	Reopen
+	Reply to {name}
+	Resolve
+	Resolved · {days}d
+	Route to team
+	SLA response breached
+	Search articles…
+	Search…
+	Select a channel, or create a new one.
+	Select a conversation
+	Select an article, or create a new one.
+	Service token
+	Sign in to the agent desk
+	Signing in…
+	Snoozed
+	That token already exists.
+	Time window
+	Token
+	Token (immutable)
+	Unrouted
+	Verified only
+	Visibility
+	Warning
+	Web (widget)
+	Write a reply…  (⌘/Ctrl + Enter to send)
+	Write the article in Markdown…
+	affected
+	agent
+	ch_acme_web
+	e.g. Billing
+	events
+	in the queue.
+	no ratings
+	optional
+	you@company.com
+	{count} open
+	{satisfied}/{count} satisfied
