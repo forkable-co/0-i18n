@@ -1,0 +1,249 @@
+# Gagana Sāmoa (sm) interface catalog for pdf0.
+# context <TAB> English source <TAB> translation
+# Clean room: every entry written from the plain meaning of the English in
+# ordinary computing vocabulary; no other product's localisation was consulted.
+# NB: machine-assisted FIRST PASS — listed in drafts/sm/ pending fluent review.
+	(newer) against an older revision. The result is a new PDF with each change marked as a comment.	(fou) fa'asaga i se lomiga tuai. O le i'uga o se PDF fou ma suiga ta'itasi ua fa'ailogaina o se fa'amatalaga.
+	(self-signed)	(saini e ia lava)
+	90° clockwise	90° fa'asaga i le uati
+	90° counter-clockwise	90° fa'afeagai ma le uati
+	A comma-separated list of numbers.	O se lisi numera ua vavae i koma.
+	A user in your organisation.	O se tagata fa'aoga i lau fa'alāpotopotoga.
+	A, B, C	A, B, C
+	A4 ≈ 595 × 842; US Letter ≈ 612 × 792.	A4 ≈ 595 × 842; US Letter ≈ 612 × 792.
+	Add marks	Fa'aopoopo fa'ailoga
+	Add note	Fa'aopoopo fa'amatalaga
+	Add text	Fa'aopoopo tusitusiga
+	All engine tools	Mea faigaluega afi uma
+	All tools	Mea faigaluega uma
+	All valid	Aoga uma
+	Allow (high quality)	Fa'ataga (lelei maualuga)
+	Allow (low quality)	Fa'ataga (lelei maualalo)
+	Allow copying text and graphics	Fa'ataga le kopi o tusitusiga ma ata
+	Allowed changes	Suiga ua fa'atagaina
+	Already at the end.	Ua i le fa'ai'uga.
+	Any except page extraction	So'o se mea se'i vagana le aveeseina o itūlau
+	Applied — document updated.	Ua fa'aaoga — ua fa'afou le pepa.
+	Author	Tusitala
+	Back	Toe foi
+	Back to documents	Toe foi i pepa
+	Blank page	Itūlau avanoa
+	Bookmarks	Fa'ailoga itūlau
+	Button	Ki
+	Can manage	E mafai ona pulea
+	Certificate	Tusi fa'amaonia
+	Certification	Fa'amaoniga
+	Checking…	Siaki…
+	Choose a PDF…	Filifili se PDF…
+	Choose…	Filifili…
+	Comma-separated numbers	Numera ua vavae i koma
+	Comment, fill & sign	Fa'amatala, fa'atumu & saini
+	Compare again	Toe fa'atusatusa
+	Compare against	Fa'atusatusa i
+	Compare documents	Fa'atusatusa pepa
+	Compare failed.	Ua le manuia le fa'atusatusaga.
+	Compare: {title}	Fa'atusatusa: {title}
+	Could not share — check the user id.	Sa le mafai ona fa'asoa — siaki le user id.
+	Couldn't load bookmarks.	Sa le mafai ona utaina fa'ailoga itūlau.
+	Couldn't load comments.	Sa le mafai ona utaina fa'amatalaga.
+	Couldn't load form fields.	Sa le mafai ona utaina fasaga o le fomu.
+	Couldn't load the tool catalogue.	Sa le mafai ona utaina le lisi o mea faigaluega.
+	Couldn't open this document.	Sa le mafai ona tatala lenei pepa.
+	Couldn't read signatures.	Sa le mafai ona faitau saini.
+	Couldn't run prepress checks.	Sa le mafai ona fa'atautaia siaki prepress.
+	Courier	Courier
+	Create org	Fatu fa'alāpotopotoga
+	Create organisation	Fatu fa'alāpotopotoga
+	Delete page {n}	Tape itūlau {n}
+	Delete {title}	Tape {title}
+	Disallow	Fa'asā
+	Document info	Fa'amatalaga pepa
+	Document information	Fa'amatalaga o le pepa
+	Done.	Ua māe'a.
+	Duplicate	Fa'aluaina
+	Duplicate page {n}	Fa'alua itūlau {n}
+	Edit / annotate	Fa'asa'o / fa'amatala
+	Engine: {name}	Afi: {name}
+	English	Igilisi
+	Enter a JSON array.	Ulufale se JSON array.
+	Enter a number.	Ulufale se numera.
+	Enter a whole number.	Ulufale se numera atoa.
+	Every engine operation available here, from the live catalogue. Curated buttons cover the common ones; this covers them all.	O gāoioiga afi uma o lo'o maua iinei, mai le lisi ola. O ki ua filifilia e aofia ai mea masani; o lenei e aofia ai uma.
+	Exactly as given	Tonu e pei ona tu'uina
+	Fill & sign only	Fa'atumu & saini na'o
+	Fill (may crop)	Fa'atumu (atonu e 'oti'oti)
+	Fill form	Fa'atumu le fomu
+	Find text	Su'e tusitusiga
+	First page	Itūlau muamua
+	Fit inside	Fetaui i totonu
+	Flatten	Fa'amafola
+	Flatten comments & annotations	Fa'amafola fa'amatalaga & fa'amatalaga
+	Flatten form fields	Fa'amafola fasaga o le fomu
+	Flattening bakes annotations and form fields into the page content so they can no longer be edited or filled.	O le fa'amafola e tu'u ai fa'amatalaga ma fasaga o le fomu i totonu o le itūlau ina ia lē toe mafai ona fa'asa'o pe fa'atumu.
+	Fonts not embedded: {fonts}	Mataitusi e le'i fa'apipi'iina: {fonts}
+	Form	Fomu
+	Form fields	Fasaga o le fomu
+	Forms	Fomu
+	French	Farani
+	From page	Mai le itūlau
+	From your documents	Mai au pepa
+	German	Siamani
+	Go to page {n}	Alu i le itūlau {n}
+	Grant access	Tu'u le avanoa
+	Height (points)	Maualuga (points)
+	Helvetica	Helvetica
+	I, II, III	I, II, III
+	Import	Fa'aulufale mai
+	Import a PDF	Fa'aulufale mai se PDF
+	Imported — find it in your documents.	Ua fa'aulufale mai — su'e i au pepa.
+	Inks	Vaitusi
+	Insert as page	Fa'aofi e fai ma itūlau
+	Invalid JSON.	JSON lē aoga.
+	Issued by	Tu'uina e
+	Italian	Italia
+	JSON	JSON
+	Keywords	Upu autū
+	Last page	Itūlau mulimuli
+	Leave blank to match the neighbouring page.	Tu'u avanoa e fetaui ma le itūlau lata ane.
+	Library	Faletusi
+	Loading catalogue…	Utaina le lisi…
+	Make searchable (OCR)	Fai ia mafai ona su'e (OCR)
+	Mark	Fa'ailoga
+	Markup	Fa'ailoga
+	Match each page	Fetaui itūlau ta'itasi
+	Mode	Faiga
+	Move down	Si'i i lalo
+	Move up	Si'i i luga
+	Needs a local file — not available in the hosted app	E mana'omia se faila fa'alotoifale — e le maua i le app o lo'o talimalo
+	Needs attention	E mana'omia le gauai i ai
+	New bookmark	Fa'ailoga itūlau fou
+	New note on page {n}	Fa'amatalaga fou i le itūlau {n}
+	Next page	Itūlau e soso'o ai
+	No bookmarks yet.	E le'i i ai ni fa'ailoga itūlau.
+	No change was made.	E leai se suiga na faia.
+	No documents in the suite library yet.	E le'i i ai ni pepa i le faletusi suite.
+	No matches.	E leai ni fetaui.
+	No named inks (process colour only).	E leai ni vaitusi ua fa'aigoaina (lanu process na'o).
+	No numeral	Leai se numera
+	No other documents to compare against.	E leai ni isi pepa e fa'atusatusa i ai.
+	No parameters.	E leai ni tapula'a.
+	No target page	Leai se itūlau sini
+	No tool matches “{q}”.	E leai se mea faigaluega e fetaui ma “{q}”.
+	Nothing to change.	E leai se mea e sui.
+	Numeral style	Sitaili numera
+	OCR	OCR
+	OCR could not run.	Sa le mafai ona fa'atautaia le OCR.
+	OCR language	Gagana OCR
+	Older PDF file	Faila PDF tuai
+	Older revision	Lomiga tuai
+	Opacity — {pct}%	Pogisā — {pct}%
+	Open password	Upu fa'ataga tatala
+	Open result	Tatala le i'uga
+	Page layout only	Na'o le fa'atulaga o le itūlau
+	Page numbers	Numera itūlau
+	Page updated.	Ua fa'afou le itūlau.
+	Passwords are sent to your server to encrypt the document; pdf0 never stores them.	E lafo upu fa'ataga i lau server e fa'ailoga totonu ai le pepa; e le teuina lava e le pdf0.
+	Permissions password	Upu fa'ataga o fa'atagaga
+	Phrase to find	Fuaitau e su'e
+	Place behind the page content	Tu'u i tua o mea o le itūlau
+	Placing on page {page} at ({x}, {y}) pt.	Tu'u i le itūlau {page} i le ({x}, {y}) pt.
+	Portuguese	Potukale
+	Prefix	Fa'amuamua
+	Preflight	Preflight
+	Preflight could not run.	Sa le mafai ona fa'atautaia le preflight.
+	Prepress	Prepress
+	Previous page	Itūlau talu ai
+	Printer marks	Fa'ailoga lomitusi
+	Printing	Lolomi
+	Ran — no change.	Ua fai — e leai se suiga.
+	Reason	Māfua'aga
+	Recognise text	Iloa tusitusiga
+	Recognise the text on scanned pages and add it as an invisible, searchable layer. The page image is not changed, and pages that already have text are left alone.	Iloa le tusitusiga i itūlau ua sikaina ma fa'aopoopo o se vaega lē va'aia e mafai ona su'e. E lē suia le ata o le itūlau, ma e tu'u itūlau ua uma ona i ai tusitusiga.
+	Recognised {words} words across {pages} pages — the document is now searchable.	Ua iloa {words} upu i itūlau e {pages} — ua mafai nei ona su'e le pepa.
+	Redact	Fa'anana
+	Redaction marked — use Review ▸ Apply to burn it in.	Ua fa'ailogaina le fa'ananaina — fa'aoga Review ▸ Apply e mau ai.
+	Rename {title}	Toe fa'aigoa {title}
+	Replace every match	Suitulia fetaui uma
+	Reply…	Tali…
+	Required to change permissions.	E mana'omia e sui ai fa'atagaga.
+	Required to open the document. Leave blank for none.	E mana'omia e tatala ai le pepa. Tu'u avanoa mo le leai.
+	Required.	E mana'omia.
+	Reset	Toe seti
+	Resize	Toe fua le lāpo'a
+	Result	I'uga
+	Reverse all	Fa'afesuia'i uma
+	Review status	Tūlaga iloilo
+	Revisions	Lomiga
+	Ribbon tabs	Lau o le ribbon
+	Rotate page {n}	Fa'ata'amilo itūlau {n}
+	Rotation (degrees, counter-clockwise)	Fa'ata'amilosaga (tikeri, fa'afeagai ma le uati)
+	Run	Fa'atautaia
+	Save title	Fa'asao le ulutala
+	Saved as “{title}”.	Ua fa'asao o “{title}”.
+	Scan	Sikaina
+	Search	Su'e
+	Search the document	Su'e le pepa
+	Search tools	Su'e mea faigaluega
+	Secure	Saogalemū
+	Self-hostable, multi-tenant PDF editing.	Fa'asa'o PDF e mafai ona talimalo e oe lava, tele tenant.
+	Shared.	Ua fa'asoa.
+	Sign in or create an organisation	Saini mai pe fatu se fa'alāpotopotoga
+	Sign-in failed — check your email and password.	Ua le manuia le saini mai — siaki lau imeli ma lau upu fa'ataga.
+	Sign-up failed — that email may already be in use.	Ua le manuia le lesitala — atonu ua uma ona fa'aaogaina lena imeli.
+	Signature field	Fasaga o le saini
+	Signatures	Saini
+	Signed	Ua saini
+	Signer	Lē na saini
+	Size (fraction of the page)	Lāpo'a (vaega o le itūlau)
+	Size (points)	Lāpo'a (points)
+	Some inks were not listed (document too complex to walk fully).	O nisi vaitusi e le'i lisiina (e matuā lavelave le pepa e savali atoatoa ai).
+	Spanish	Sepania
+	Start numbering at	Amata le faanumera i
+	Subject	Mataupu
+	Suite library	Faletusi suite
+	The command could not be run.	Sa le mafai ona fa'atautaia le poloaiga.
+	The engine refused that command.	Na te'ena e le afi lena poloaiga.
+	The engine refused that.	Na te'ena e le afi lena mea.
+	The engine refused this:	Na te'ena e le afi lenei mea:
+	The older document to compare against	O le pepa tuai e fa'atusatusa i ai
+	The two revisions have identical text.	E tutusa tusitusiga o lomiga e lua.
+	This can remove content and cannot be undone from here.	E mafai ona aveese ai mea ma e le mafai ona toe fa'afo'i mai iinei.
+	This document has no interactive form fields.	E leai ni fasaga fegalegaleai o lenei pepa.
+	This document has no signature fields.	E leai ni fasaga saini o lenei pepa.
+	Times	Times
+	Title	Ulutala
+	To page	I le itūlau
+	Tool	Mea faigaluega
+	Transform	Suia
+	Trim, bleed, registration and colour-bar marks for print production.	Fa'ailoga o le 'oti, tafe, resitala ma le pa lanu mo le gaosiga lolomi.
+	Upload a PDF…	Fa'apipi'i se PDF…
+	User id	User id
+	Where the blank page lands (1-based).	O le mea e tū ai le itūlau avanoa (amata i le 1).
+	Where the older revision comes from	O le mea e sau ai le lomiga tuai
+	Whole words only	Na'o upu atoa
+	Width (points)	Lautele (points)
+	Write a note…	Tusi se fa'amatalaga…
+	a, b, c	a, b, c
+	destructive	fa'aleagaina
+	drawn	tusia
+	e.g. "Page " → "Page 1".	fa'ata'ita'iga: "Page " → "Page 1".
+	i, ii, iii	i, ii, iii
+	needs a file	e mana'omia se faila
+	p.{n}	itū.{n}
+	p.{pages}	itū.{pages}
+	pdf0	pdf0
+	process	process
+	read	faitau
+	read-only	faitau-na'o
+	rotate, redact, bookmark…	fa'ata'amilo, fa'anana, fa'ailoga itūlau…
+	spot	spot
+	{label} applied.	Ua fa'aaoga {label}.
+	{label} — done.	{label} — ua māe'a.
+	{n} deleted	{n} ua tape
+	{n} inserted	{n} ua fa'aofi
+	{n} replaced	{n} ua suitulia
+	{old} → {new} words	{old} → {new} upu
+	{signed} of {count} fields signed	{signed} mai le {count} fasaga ua saini
+@plural	Page {n}|Page {n}	Itūlau {n}|Itūlau {n}
+@plural	change|changes	suiga|suiga
+@plural	comment|comments	fa'amatalaga|fa'amatalaga

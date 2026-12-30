@@ -1,0 +1,246 @@
+# Te reo Māori drafts — machine-assisted first pass, awaiting fluent review.
+# context <TAB> English source (two columns).
+	(newer) against an older revision. The result is a new PDF with each change marked as a comment.
+	(self-signed)
+	90° clockwise
+	90° counter-clockwise
+	A comma-separated list of numbers.
+	A user in your organisation.
+	A, B, C
+	A4 ≈ 595 × 842; US Letter ≈ 612 × 792.
+	Add marks
+	Add note
+	Add text
+	All engine tools
+	All tools
+	All valid
+	Allow (high quality)
+	Allow (low quality)
+	Allow copying text and graphics
+	Allowed changes
+	Already at the end.
+	Any except page extraction
+	Applied — document updated.
+	Author
+	Back
+	Back to documents
+	Blank page
+	Bookmarks
+	Button
+	Can manage
+	Certificate
+	Certification
+	Checking…
+	Choose a PDF…
+	Choose…
+	Comma-separated numbers
+	Comment, fill & sign
+	Compare again
+	Compare against
+	Compare documents
+	Compare failed.
+	Compare: {title}
+	Could not share — check the user id.
+	Couldn't load bookmarks.
+	Couldn't load comments.
+	Couldn't load form fields.
+	Couldn't load the tool catalogue.
+	Couldn't open this document.
+	Couldn't read signatures.
+	Couldn't run prepress checks.
+	Courier
+	Create org
+	Create organisation
+	Delete page {n}
+	Delete {title}
+	Disallow
+	Document info
+	Document information
+	Done.
+	Duplicate
+	Duplicate page {n}
+	Edit / annotate
+	Engine: {name}
+	English
+	Enter a JSON array.
+	Enter a number.
+	Enter a whole number.
+	Every engine operation available here, from the live catalogue. Curated buttons cover the common ones; this covers them all.
+	Exactly as given
+	Fill & sign only
+	Fill (may crop)
+	Fill form
+	Find text
+	First page
+	Fit inside
+	Flatten
+	Flatten comments & annotations
+	Flatten form fields
+	Flattening bakes annotations and form fields into the page content so they can no longer be edited or filled.
+	Fonts not embedded: {fonts}
+	Form
+	Form fields
+	Forms
+	French
+	From page
+	From your documents
+	German
+	Go to page {n}
+	Grant access
+	Height (points)
+	Helvetica
+	I, II, III
+	Import
+	Import a PDF
+	Imported — find it in your documents.
+	Inks
+	Insert as page
+	Invalid JSON.
+	Issued by
+	Italian
+	JSON
+	Keywords
+	Last page
+	Leave blank to match the neighbouring page.
+	Library
+	Loading catalogue…
+	Make searchable (OCR)
+	Mark
+	Markup
+	Match each page
+	Mode
+	Move down
+	Move up
+	Needs a local file — not available in the hosted app
+	Needs attention
+	New bookmark
+	New note on page {n}
+	Next page
+	No bookmarks yet.
+	No change was made.
+	No documents in the suite library yet.
+	No matches.
+	No named inks (process colour only).
+	No numeral
+	No other documents to compare against.
+	No parameters.
+	No target page
+	No tool matches “{q}”.
+	Nothing to change.
+	Numeral style
+	OCR
+	OCR could not run.
+	OCR language
+	Older PDF file
+	Older revision
+	Opacity — {pct}%
+	Open password
+	Open result
+	Page layout only
+	Page numbers
+	Page updated.
+	Passwords are sent to your server to encrypt the document; pdf0 never stores them.
+	Permissions password
+	Phrase to find
+	Place behind the page content
+	Placing on page {page} at ({x}, {y}) pt.
+	Portuguese
+	Prefix
+	Preflight
+	Preflight could not run.
+	Prepress
+	Previous page
+	Printer marks
+	Printing
+	Ran — no change.
+	Reason
+	Recognise text
+	Recognise the text on scanned pages and add it as an invisible, searchable layer. The page image is not changed, and pages that already have text are left alone.
+	Recognised {words} words across {pages} pages — the document is now searchable.
+	Redact
+	Redaction marked — use Review ▸ Apply to burn it in.
+	Rename {title}
+	Replace every match
+	Reply…
+	Required to change permissions.
+	Required to open the document. Leave blank for none.
+	Required.
+	Reset
+	Resize
+	Result
+	Reverse all
+	Review status
+	Revisions
+	Ribbon tabs
+	Rotate page {n}
+	Rotation (degrees, counter-clockwise)
+	Run
+	Save title
+	Saved as “{title}”.
+	Scan
+	Search
+	Search the document
+	Search tools
+	Secure
+	Self-hostable, multi-tenant PDF editing.
+	Shared.
+	Sign in or create an organisation
+	Sign-in failed — check your email and password.
+	Sign-up failed — that email may already be in use.
+	Signature field
+	Signatures
+	Signed
+	Signer
+	Size (fraction of the page)
+	Size (points)
+	Some inks were not listed (document too complex to walk fully).
+	Spanish
+	Start numbering at
+	Subject
+	Suite library
+	The command could not be run.
+	The engine refused that command.
+	The engine refused that.
+	The engine refused this:
+	The older document to compare against
+	The two revisions have identical text.
+	This can remove content and cannot be undone from here.
+	This document has no interactive form fields.
+	This document has no signature fields.
+	Times
+	Title
+	To page
+	Tool
+	Transform
+	Trim, bleed, registration and colour-bar marks for print production.
+	Upload a PDF…
+	User id
+	Where the blank page lands (1-based).
+	Where the older revision comes from
+	Whole words only
+	Width (points)
+	Write a note…
+	a, b, c
+	destructive
+	drawn
+	e.g. "Page " → "Page 1".
+	i, ii, iii
+	needs a file
+	p.{n}
+	p.{pages}
+	pdf0
+	process
+	read
+	read-only
+	rotate, redact, bookmark…
+	spot
+	{label} applied.
+	{label} — done.
+	{n} deleted
+	{n} inserted
+	{n} replaced
+	{old} → {new} words
+	{signed} of {count} fields signed
+@plural	Page {n}|Page {n}
+@plural	change|changes
+@plural	comment|comments

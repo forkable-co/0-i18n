@@ -1,0 +1,249 @@
+# Te reo Māori (mi) interface catalog for pdf0.
+# context <TAB> English source <TAB> translation
+# Clean room: every entry written from the plain meaning of the English in
+# ordinary computing vocabulary; no other product's localisation was consulted.
+# NB: machine-assisted FIRST PASS — listed in drafts/mi/ pending fluent review.
+	(newer) against an older revision. The result is a new PDF with each change marked as a comment.	(hou ake) ki tētahi putanga tawhito ake. Ko te hua he PDF hou me ia huringa kua tohua hei kōrero.
+	(self-signed)	(nā-anō i waitohu)
+	90° clockwise	90° whaka-te-karaka
+	90° counter-clockwise	90° whakatete-karaka
+	A comma-separated list of numbers.	He rārangi tau kua wehea e te piko.
+	A user in your organisation.	He kaiwhakamahi i tō whakahaere.
+	A, B, C	A, B, C
+	A4 ≈ 595 × 842; US Letter ≈ 612 × 792.	A4 ≈ 595 × 842; US Letter ≈ 612 × 792.
+	Add marks	Tāpiri tohu
+	Add note	Tāpiri tuhipoka
+	Add text	Tāpiri kuputuhi
+	All engine tools	Ngā taputapu pūngao katoa
+	All tools	Ngā taputapu katoa
+	All valid	He tika katoa
+	Allow (high quality)	Whakaae (kounga teitei)
+	Allow (low quality)	Whakaae (kounga pāpaku)
+	Allow copying text and graphics	Whakaae ki te tārua kuputuhi me ngā whakairoiro
+	Allowed changes	Ngā huringa kua whakaaetia
+	Already at the end.	Kua tae kē ki te mutunga.
+	Any except page extraction	Ngā mea katoa engari ko te tango whārangi
+	Applied — document updated.	Kua tukuna — kua whakahōutia te tuhinga.
+	Author	Kaituhi
+	Back	Hoki
+	Back to documents	Hoki ki ngā tuhinga
+	Blank page	Whārangi wātea
+	Bookmarks	Ngā tohuwāhi
+	Button	Pātene
+	Can manage	Ka taea te whakahaere
+	Certificate	Tiwhikete
+	Certification	Whakamanatanga
+	Checking…	E taki ana…
+	Choose a PDF…	Kōwhiria he PDF…
+	Choose…	Kōwhiria…
+	Comma-separated numbers	Ngā tau kua wehea e te piko
+	Comment, fill & sign	Kōrero, whakakī & waitohu
+	Compare again	Whakataurite anō
+	Compare against	Whakataurite ki
+	Compare documents	Whakataurite tuhinga
+	Compare failed.	I rahua te whakataurite.
+	Compare: {title}	Whakataurite: {title}
+	Could not share — check the user id.	Kāore i taea te tiri — tirohia te tuakiri kaiwhakamahi.
+	Couldn't load bookmarks.	Kāore i taea te uta i ngā tohuwāhi.
+	Couldn't load comments.	Kāore i taea te uta i ngā kōrero.
+	Couldn't load form fields.	Kāore i taea te uta i ngā āpure puka.
+	Couldn't load the tool catalogue.	Kāore i taea te uta i te putumōhio taputapu.
+	Couldn't open this document.	Kāore i taea te huaki i tēnei tuhinga.
+	Couldn't read signatures.	Kāore i taea te pānui i ngā waitohu.
+	Couldn't run prepress checks.	Kāore i taea te whakahaere i ngā arowhai prepress.
+	Courier	Courier
+	Create org	Hanga whakahaere
+	Create organisation	Hanga whakahaere
+	Delete page {n}	Muku whārangi {n}
+	Delete {title}	Muku {title}
+	Disallow	Aukati
+	Document info	Mōhiohio tuhinga
+	Document information	Ngā mōhiohio o te tuhinga
+	Done.	Kua oti.
+	Duplicate	Tārua
+	Duplicate page {n}	Tārua whārangi {n}
+	Edit / annotate	Whakatika / tāpiri tapanga
+	Engine: {name}	Pūngao: {name}
+	English	Ingarihi
+	Enter a JSON array.	Tāuruhia he huinga JSON.
+	Enter a number.	Tāuruhia he tau.
+	Enter a whole number.	Tāuruhia he tau tōpū.
+	Every engine operation available here, from the live catalogue. Curated buttons cover the common ones; this covers them all.	Ngā mahi pūngao katoa e wātea ana i konei, mai i te putumōhio ora. Ka kapi i ngā pātene kōwhiri ngā mea noa; ka kapi tēnei i ngā mea katoa.
+	Exactly as given	Tōtika tonu pērā i te hoatu
+	Fill & sign only	Whakakī & waitohu anake
+	Fill (may crop)	Whakakī (tērā pea ka tapahia)
+	Fill form	Whakakī puka
+	Find text	Kimi kuputuhi
+	First page	Whārangi tuatahi
+	Fit inside	Uru ki roto
+	Flatten	Whakapāpā
+	Flatten comments & annotations	Whakapāpā kōrero & tapanga
+	Flatten form fields	Whakapāpā āpure puka
+	Flattening bakes annotations and form fields into the page content so they can no longer be edited or filled.	Ka tunua e te whakapāpā ngā tapanga me ngā āpure puka ki roto i te ihirangi whārangi kia kore ai e taea te whakatika, te whakakī rānei.
+	Fonts not embedded: {fonts}	Ngā momotuhi kāore i whakauruhia: {fonts}
+	Form	Puka
+	Form fields	Ngā āpure puka
+	Forms	Ngā puka
+	French	Wīwī
+	From page	Mai i te whārangi
+	From your documents	Mai i ō tuhinga
+	German	Tiamana
+	Go to page {n}	Haere ki te whārangi {n}
+	Grant access	Tuku urunga
+	Height (points)	Teitei (points)
+	Helvetica	Helvetica
+	I, II, III	I, II, III
+	Import	Kawemai
+	Import a PDF	Kawemai he PDF
+	Imported — find it in your documents.	Kua kawemaihia — rapua i ō tuhinga.
+	Inks	Ngā waituhi
+	Insert as page	Kōkuhu hei whārangi
+	Invalid JSON.	He muhu te JSON.
+	Issued by	I tukuna e
+	Italian	Itāriana
+	JSON	JSON
+	Keywords	Ngā kupu matua
+	Last page	Whārangi whakamutunga
+	Leave blank to match the neighbouring page.	Waiho wātea kia ōrite ki te whārangi tata.
+	Library	Whare pukapuka
+	Loading catalogue…	E uta ana i te putumōhio…
+	Make searchable (OCR)	Whakarapua (OCR)
+	Mark	Tohu
+	Markup	Tapanga
+	Match each page	Whakaōrite ia whārangi
+	Mode	Aratau
+	Move down	Neke ki raro
+	Move up	Neke ki runga
+	Needs a local file — not available in the hosted app	Me whai kōnae ā-rohe — kāore e wātea i te taupānga manaaki
+	Needs attention	Me aro atu
+	New bookmark	Tohuwāhi hou
+	New note on page {n}	Tuhipoka hou ki te whārangi {n}
+	Next page	Whārangi panuku
+	No bookmarks yet.	Kāore anō he tohuwāhi.
+	No change was made.	Kāore he huringa i mahia.
+	No documents in the suite library yet.	Kāore anō he tuhinga i te whare pukapuka huinga.
+	No matches.	Kāore he ōritenga.
+	No named inks (process colour only).	Kāore he waituhi kua whakaingoatia (tae tukanga anake).
+	No numeral	Kāore he tatau
+	No other documents to compare against.	Kāore he tuhinga kē hei whakataurite.
+	No parameters.	Kāore he tawhā.
+	No target page	Kāore he whārangi whāinga
+	No tool matches “{q}”.	Kāore he taputapu e hāngai ana ki “{q}”.
+	Nothing to change.	Kāore he mea hei huri.
+	Numeral style	Momo tatau
+	OCR	OCR
+	OCR could not run.	Kāore i taea te whakahaere i te OCR.
+	OCR language	Reo OCR
+	Older PDF file	Kōnae PDF tawhito ake
+	Older revision	Putanga tawhito ake
+	Opacity — {pct}%	Pūataata — {pct}%
+	Open password	Kupuhipa huaki
+	Open result	Huaki hua
+	Page layout only	Te whakatakoto whārangi anake
+	Page numbers	Ngā tau whārangi
+	Page updated.	Kua whakahōutia te whārangi.
+	Passwords are sent to your server to encrypt the document; pdf0 never stores them.	Ka tukuna ngā kupuhipa ki tō tūmau hei whakamuna i te tuhinga; e kore rawa a pdf0 e rokiroki i aua mea.
+	Permissions password	Kupuhipa whakaaetanga
+	Phrase to find	Kīanga hei kimi
+	Place behind the page content	Whakanohoia ki muri i te ihirangi whārangi
+	Placing on page {page} at ({x}, {y}) pt.	Te whakanoho ki te whārangi {page} ki ({x}, {y}) pt.
+	Portuguese	Potukī
+	Prefix	Kuhimua
+	Preflight	Preflight
+	Preflight could not run.	Kāore i taea te whakahaere i te preflight.
+	Prepress	Prepress
+	Previous page	Whārangi o mua
+	Printer marks	Ngā tohu pereti
+	Printing	Te tā
+	Ran — no change.	Kua oti te whakahaere — kāore he huringa.
+	Reason	Take
+	Recognise text	Tautohu kuputuhi
+	Recognise the text on scanned pages and add it as an invisible, searchable layer. The page image is not changed, and pages that already have text are left alone.	Tautohua te kuputuhi i ngā whārangi matawai ka tāpiri hei paparanga huna, ka taea te rapu. Kāore e panonihia te whakaahua whārangi, ā, ka waiho ngā whārangi kua whai kuputuhi kē.
+	Recognised {words} words across {pages} pages — the document is now searchable.	Kua tautohua {words} kupu puta noa i ngā whārangi {pages} — ka taea te rapu i te tuhinga ināianei.
+	Redact	Pani
+	Redaction marked — use Review ▸ Apply to burn it in.	Kua tohua te pani — whakamahia a Review ▸ Apply hei tahu ki roto.
+	Rename {title}	Whakaingoa anō {title}
+	Replace every match	Whakakapia ia ōritenga
+	Reply…	Whakautu…
+	Required to change permissions.	E hiahiatia ana hei huri whakaaetanga.
+	Required to open the document. Leave blank for none.	E hiahiatia ana hei huaki i te tuhinga. Waiho wātea mō te kore.
+	Required.	E hiahiatia ana.
+	Reset	Tautuhi anō
+	Resize	Whakarahi anō
+	Result	Hua
+	Reverse all	Whakakōaro katoa
+	Review status	Tūnga arotake
+	Revisions	Ngā putanga
+	Ribbon tabs	Ngā ripa rīpene
+	Rotate page {n}	Hurihuri whārangi {n}
+	Rotation (degrees, counter-clockwise)	Hurihanga (ngā nekehanga, whakatete-karaka)
+	Run	Whakahaere
+	Save title	Tiaki taitara
+	Saved as “{title}”.	Kua tiakina hei “{title}”.
+	Scan	Matawai
+	Search	Rapu
+	Search the document	Rapu i te tuhinga
+	Search tools	Rapu taputapu
+	Secure	Haumaru
+	Self-hostable, multi-tenant PDF editing.	Whakatika PDF, ka taea te manaaki-anō, maha-kainoho.
+	Shared.	Kua tiritahihia.
+	Sign in or create an organisation	Takiuru, hanga whakahaere rānei
+	Sign-in failed — check your email and password.	I rahua te takiuru — tirohia tō īmēra me tō kupuhipa.
+	Sign-up failed — that email may already be in use.	I rahua te rēhita — kua whakamahia kētia pea tērā īmēra.
+	Signature field	Āpure waitohu
+	Signatures	Ngā waitohu
+	Signed	Kua waitohua
+	Signer	Kaiwaitohu
+	Size (fraction of the page)	Rahi (hautanga o te whārangi)
+	Size (points)	Rahi (points)
+	Some inks were not listed (document too complex to walk fully).	Kāore ētahi waituhi i whakararangitia (he uaua rawa te tuhinga kia hīkoi katoatia).
+	Spanish	Pāniora
+	Start numbering at	Tīmata te tatau i
+	Subject	Kaupapa
+	Suite library	Whare pukapuka huinga
+	The command could not be run.	Kāore i taea te whakahaere i te whakahau.
+	The engine refused that command.	I whakakāhore te pūngao i taua whakahau.
+	The engine refused that.	I whakakāhore te pūngao i tērā.
+	The engine refused this:	I whakakāhore te pūngao i tēnei:
+	The older document to compare against	Te tuhinga tawhito ake hei whakataurite
+	The two revisions have identical text.	He ōrite te kuputuhi o ngā putanga e rua.
+	This can remove content and cannot be undone from here.	Ka taea e tēnei te tango ihirangi, ā, e kore e taea te wetewete mai i konei.
+	This document has no interactive form fields.	Kāore he āpure puka pāhekoheko o tēnei tuhinga.
+	This document has no signature fields.	Kāore he āpure waitohu o tēnei tuhinga.
+	Times	Times
+	Title	Taitara
+	To page	Ki te whārangi
+	Tool	Taputapu
+	Transform	Panoni
+	Trim, bleed, registration and colour-bar marks for print production.	Ngā tohu tapahi, toto, rēhita me te pae-tae mō te hanga tā.
+	Upload a PDF…	Tukuatu he PDF…
+	User id	Tuakiri kaiwhakamahi
+	Where the blank page lands (1-based).	Te wāhi ka tau te whārangi wātea (mai i te 1).
+	Where the older revision comes from	Te pūtake o te putanga tawhito ake
+	Whole words only	Ngā kupu tōpū anake
+	Width (points)	Whānui (points)
+	Write a note…	Tuhia he tuhipoka…
+	a, b, c	a, b, c
+	destructive	whakangaro
+	drawn	kua tāngia
+	e.g. "Page " → "Page 1".	hei tauira: "Page " → "Page 1".
+	i, ii, iii	i, ii, iii
+	needs a file	me whai kōnae
+	p.{n}	w.{n}
+	p.{pages}	w.{pages}
+	pdf0	pdf0
+	process	tukanga
+	read	pānui
+	read-only	pānui-anake
+	rotate, redact, bookmark…	hurihuri, pani, tohuwāhi…
+	spot	tae-kōtahi
+	{label} applied.	Kua tukuna {label}.
+	{label} — done.	{label} — kua oti.
+	{n} deleted	{n} kua mukua
+	{n} inserted	{n} kua kōkuhua
+	{n} replaced	{n} kua whakakapia
+	{old} → {new} words	{old} → {new} kupu
+	{signed} of {count} fields signed	{signed} o ngā āpure {count} kua waitohua
+@plural	Page {n}|Page {n}	Whārangi {n}|Whārangi {n}
+@plural	change|changes	huringa|huringa
+@plural	comment|comments	kōrero|kōrero
