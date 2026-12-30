@@ -1,0 +1,31 @@
+# Te reo Māori (mi) interface catalog for file0.
+# context <TAB> English source <TAB> translation
+# Clean room: every entry written from the plain meaning of the English in
+# ordinary computing vocabulary; no other product's localisation was consulted.
+# NB: machine-assisted FIRST PASS — listed in drafts/mi/ pending fluent review.
+	Access level	Taumata urunga
+	Choose a person…	Kōwhiria he tangata…
+	Create store	Hanga pātaka
+	Create your organisation's document store.	Hangaia te pātaka tuhinga a tō whakahaere.
+	Delete "{title}"?	Muku "{title}"?
+	Delete document	Muku tuhinga
+	Delete folder	Muku kōpaki
+	Delete folder "{name}"? Anything inside moves to Home.	Muku kōpaki "{name}"? Ka neke ngā mea o roto ki Kāinga.
+	Files	Ngā kōnae
+	Folder name	Ingoa kōpaki
+	Loading	E uta ana
+	New folder	Kōpaki hou
+	New here? Create an organisation	Hou ki konei? Hanga whakahaere
+	No one has been added yet.	Kāore anō he tangata kua tāpirihia.
+	Owner	Kaipupuri
+	People you add can reach everything inside this folder.	Ka taea e ngā tāngata ka tāpirihia e koe te uru ki ngā mea katoa o roto i tēnei kōpaki.
+	Please sign in again.	Takiuru anō koa.
+	Remove access	Tango urunga
+	Share folder	Tiri kōpaki
+	Share “{name}”	Tiri “{name}”
+	Sign in to your document store.	Takiuru ki tō pātaka tuhinga.
+	That email is already registered.	Kua rēhitatia kētia tērā īmēra.
+	This folder is empty. Create a folder or upload a file.	He wātea tēnei kōpaki. Hangaia he kōpaki, tukuatu rānei he kōnae.
+	Too many attempts — please wait and try again.	He maha rawa ngā nganatanga — tatari koa ka whakamātau anō.
+	Wrong email or password.	He hē te īmēra, te kupuhipa rānei.
+	You don't have permission to do that.	Kāore ō whakaaetanga ki te mahi i tērā.
