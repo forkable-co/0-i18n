@@ -1,0 +1,260 @@
+# Gagana Sāmoa drafts — machine-assisted first pass, awaiting fluent review.
+# context <TAB> English source (two columns).
+	Roadmap
+	New programme
+	Programmes group work across spaces. Link epics to a programme from a board's Epics panel to see them roll up here.
+	Programme name…
+	No programmes yet.
+	Create one to roll up epics across your spaces.
+	Delete programme
+	Planned
+	Active
+	{done}/{total} cards
+	No epics linked yet.
+	Programme created
+	Programme deleted
+@plural	{n} epic|{n} epics
+@plural	{n} card|{n} cards
+@plural	{n} day left|{n} days left
+@plural	{n} card → {where}|{n} cards → {where}
+@plural	The {n} open card will carry into|The {n} open cards will carry into
+	 (active)
+	 · expires {date}
+	 · last used {date}
+	 · never used
+	(set by the instance admin). Your organisation can customise the display name and reply-to.
+	. They act as you, with your permissions.
+	A space per team or initiative — each has a kanban board and shared documents.
+	API tokens
+	Add a card
+	Add a comment…
+	Add a description…
+	Add an item…
+	Add epic
+	Add member
+	Add member by email
+	Add sprint
+	Added {email}
+	All epics
+	All work
+	Already have an account?
+	Assignee
+	Attachments
+	Average points delivered in completed sprints
+	Back to pages
+	Back to space overview
+	Back to spaces
+	Backlog
+	Backlog is empty
+	Board
+	Burndown
+	Card deleted
+	Card title…
+	Cards done in this sprint
+	Checklist
+	Complete sprint
+	Complete {name}
+	Completed
+	Copy your new token now — it won't be shown again:
+	Create a page
+	Create a password
+	Create a space
+	Create account & join
+	Create an organisation
+	Create page
+	Create team
+	Create token
+	Create workspace
+	Create your first space
+	Create your first space to start a board and shared docs.
+	Create your organisation
+	Created team “{name}”
+	Created “{name}”
+	Created “{title}”
+	Current
+	Current sprint
+	Data export
+	Delete attachment
+	Delete card
+	Delete epic
+	Delete space
+	Delete sprint
+	Delete team
+	Deleted “{name}”
+	Deleted “{title}”
+	Doing
+	Download your organisation's content as JSON — no lock-in, ever.
+	Drag cards in to plan the sprint
+	Drop cards here
+	Due date
+	Email settings
+	Email settings saved
+	End date
+	Epic
+	Epic created
+	Epic deleted
+	Epics
+	Estimate (points)
+	Export all data (JSON)
+	File too large.
+	Go to all spaces
+	Grant
+	Group cards into swimlanes by epic
+	Has a description
+	Invitation sent to {email}
+	Invitation sent to {email}.
+	Invitation unavailable
+	Invitations
+	Invite by email
+	Invite someone who doesn't have an account yet — they'll get an email with a link to join.
+	Invited as
+	Join
+	Join {org}
+	Keep them in this sprint
+	Label text (optional)…
+	Loading invitation…
+	Log in to your workspace.
+	Make open
+	Make private
+	Make public
+	Make restricted
+	Members
+	Members of
+	Members, teams, access tokens, and organisation preferences.
+	Move to
+	Move to next sprint
+	Move to the backlog
+	New epic name…
+	New page
+	New space
+	New sprint name…
+	New team name…
+	New to plan0?
+	New token name
+	No activity yet — the chart fills in as cards move during the sprint.
+	No attachments yet.
+	No epic
+	No epics yet — add one to group cards by theme.
+	No grants.
+	No labels
+	No members.
+	No pages yet
+	No pending invitations.
+	No spaces yet
+	No sprints yet — this space runs as plain kanban.
+	No teams yet.
+	No tokens yet.
+	Only org admins and invited people can see this space.
+	Only people granted access and space managers can see this page.
+	Open board
+	Open this epic on the board
+	Open this sprint on the board
+	Open to everyone in your organisation.
+	Org name
+	Page is now private
+	Page is now public
+	Page saved
+	Page title
+	Pages are shared documents — notes, plans, proposals.
+	Personal tokens for scripts and integrations. Send as
+	Planning & collaboration for mission-driven teams
+	Points
+	Private
+	Remove from team
+	Remove item
+	Remove label
+	Reply-to address
+	Restricted
+	Revoke token
+	Role
+	Rolls up into a programme
+	Saved.
+	Search pages…
+	Search results
+	Select…
+	Send invite
+	Send test email
+	Sender display name
+	Sent from
+	Set up a workspace for your team in seconds.
+	Signed in
+	Slug
+	Space is now open
+	Space is now restricted
+	Spaces
+	Sprint
+	Sprint completed
+	Sprint completed · next sprint started
+	Sprint created
+	Sprint deleted
+	Sprint history
+	Sprints
+	Start date
+	Start from a template — it seeds starter pages for you:
+	Start the next sprint
+	Story points done / committed
+	Swimlanes
+	Team
+	Teams
+	Test email sent to {email}
+	Test email sent to {email}.
+	The {n} open card will carry into
+	The {n} open cards will carry into
+	This invitation link is invalid, expired, or already used.
+	To do
+	Token copied to clipboard
+	Token revoked
+	Token “{name}” created
+	Upcoming
+	Upload failed ({status}).
+	Welcome back
+	Your password
+	_This page is empty._
+	a space
+	admin
+	backlog
+	cards
+	created
+	delivered
+	done
+	e.g. Fundraising
+	e.g. Q1 plan
+	end
+	ended {n}d ago
+	ends today
+	epics
+	from {date}
+	fundraising
+	in
+	in backlog
+	member
+	no dates
+	no programme
+	pending
+	points
+	pts
+	remove
+	revoke
+	scope
+	sprint
+	sprints
+	start
+	still open.
+	tenant {id}…
+	the next sprint
+	until {date}
+	velocity ~{avg} {unit}/sprint
+	velocity ~{n} pts
+	{done} done · {doing} in progress · {todo} to do
+	{label} priority
+	{n} card
+	{n} card → {where}
+	{n} cards
+	{n} cards → {where}
+	{n} day left
+	{n} days left
+	{n} epic
+	{n} epics
+	{n} selected
+	— no other sprint yet
+	…or start from blank:
