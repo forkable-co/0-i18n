@@ -43,11 +43,38 @@ interpolated sentences (`t("Page {n}", { n })`), ternary/error-message literals,
 and object-literal option tables (translate those at the render site, keeping the
 English text as the key). Finish, then run `i18n-lint.mjs` until clean.
 
+## `i18n-extract.mjs` — the key inventory
+
+Lists the `(context, source)` keys an app routes through `t()`/`tc()`/`tn()` — the
+English KEY inventory. It is the seed for authoring that app's catalogs here
+(`locales/<lang>/<app>.tsv`) and the `--keys-from` input in
+[`importing.md`](importing.md). Output is TSV on stdout (`context <TAB> source`, a
+catalog row minus the translation); a summary goes to stderr.
+
+```sh
+node tools/i18n-extract.mjs ../<app>/web > /tmp/<app>.keys.tsv
+```
+
+AST-based (not regex), so it matches what the runtime looks up. It captures two
+kinds of key:
+
+- **Direct literal calls** — `t("Save")`, `tc("menu","Preview")`,
+  `tn("{n} card","{n} cards", n)`, and string literals in a ternary argument.
+- **Label tables** — the rule-9 pattern `i18n-lint`/`i18n-codemod` leave alone: a
+  dynamic `t(col.label)` tells it the property `label` holds English keys, so it
+  then harvests string-literal values of the t()-fed properties from object
+  literals. Values that look like identifiers (camelCase, dotted, a URL, a bare
+  number) are dropped as noise and counted; pass `--suspect` to keep them.
+
+Like the others it loads the app's own `typescript`; for an app whose
+`node_modules` aren't installed, point `--ts <dir>` at any suite typescript.
+
 ## Wiring a new app (the full picture)
 
 1. Add the `@0/i18n` runtime + `web/scripts/i18n-build.mjs` + `web/src/i18n/`
    (copy an existing app, e.g. file0) and a `.0-i18n-ref` pin.
 2. Wrap strings — `i18n-codemod.mjs` for the bulk, then hand-finish.
 3. Copy `i18n-lint.mjs` into `web/scripts/` and wire it into `typecheck`/`build`.
-4. Author translations as `../locales/<lang>/<app>.tsv` here in 0-i18n (optional;
+4. Extract the key inventory — `i18n-extract.mjs ../<app>/web` — to seed catalogs,
+   then author translations as `../locales/<lang>/<app>.tsv` here in 0-i18n (optional;
    English is the default until a catalog exists).
