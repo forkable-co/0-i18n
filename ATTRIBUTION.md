@@ -11,6 +11,7 @@ key), not a translation, and is not listed.
 |---|---|---|---|
 | `fr` | Authored for plan0 (clean-room, from the English), migrated into 0-i18n | plan0 `web/i18n` | MPL-2.0 (this repo) |
 | `mi` | Machine-assisted first pass (Claude), clean-room from the English — **pending fluent te reo Māori review** (see `drafts/mi/`) | written here | MPL-2.0 (this repo) |
+| `sm` | Machine-assisted first pass (Claude), clean-room from the English — **pending fluent Gagana Sāmoa review** (see `drafts/sm/`) | written here | MPL-2.0 (this repo) |
 
 ## Importing from craft-i18n (storytold)
 

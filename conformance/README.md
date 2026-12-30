@@ -30,5 +30,5 @@ cd rust && STRICT=1 cargo run
 cd ts && ./fetch-runtime.sh && STRICT=1 node run.mjs
 ```
 
-Both report `N passed, 0 failed` today (8 shared cases). `STRICT=1` (what CI uses) additionally
+Both report `N passed, 0 failed` today (14 shared cases). `STRICT=1` (what CI uses) additionally
 fails if a runtime cannot be loaded, so a silently-skipped suite can never look green.

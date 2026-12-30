@@ -1,0 +1,169 @@
+# Gagana Sāmoa drafts — machine-assisted first pass, awaiting fluent review.
+# context <TAB> English source (two columns).
+	Save
+	Cancel
+	Create
+	Add
+	Edit
+	Delete
+	Remove
+	Copy
+	Close
+	Open
+	Open {name}
+	Apply
+	Clear
+	Select
+	Share
+	Upload
+	Uploading…
+	Loading…
+	Opening…
+	Saving…
+	Done
+	Undo
+	Redo
+	Send
+	Reply
+	Download
+	Convert
+	Replace
+	Replace with
+	Find
+	Match case
+	Go To
+	Translate
+	Compare
+	Review
+	Draw
+	Rotate
+	Split
+	Merge Cells
+	Zoom
+	Zoom in
+	Zoom out
+	Show
+	Show Comments
+	View
+	Protect
+	Comment
+	Comments
+	New Comment
+	Delete comment
+	No comments yet.
+	Resolved
+	Home
+	Info
+	File
+	Document
+	Page
+	Pages
+	Page {n}
+	New
+	New Window
+	Window
+	Recent
+	Browse your computer…
+	Something went wrong
+	Toggle theme
+	Insert
+	Format
+	Formatting
+	Layout
+	Orientation
+	Margins
+	Borders
+	Breaks
+	Size
+	Font
+	Fonts
+	Font Color
+	Colors
+	Colour
+	Styles
+	Themes
+	Effects
+	Shapes
+	Pictures
+	Illustrations
+	Text
+	Text Box
+	Symbol
+	Symbols
+	Table
+	Tables
+	Headings
+	Outline
+	Bold
+	Italic
+	Strikethrough
+	Clipboard
+	Image
+	Link
+	Links
+	Header & Footer
+	Page Setup
+	Watermark
+	Ink to Shape
+	Selection Pane
+	Alignment
+	Arrange
+	Bring Forward
+	Send Backward
+	Normal
+	Proofing
+	Thesaurus
+	Data
+	Changes
+	Editing
+	Check Accessibility
+	Accessibility
+	Advanced
+	Properties
+	Access
+	Account
+	Organisation
+	Person
+	Your name
+	Name
+	Email
+	Password
+	Sign in
+	Sign out
+	Sign up
+	Log in
+	Log out
+	Have an account? Sign in
+	Can edit
+	Can view
+	Status
+	Priority
+	Type
+	None
+	(none)
+	(untitled)
+	Draft
+	Unassigned
+	High
+	Medium
+	Low
+	Urgent
+	Labels
+	Description
+	Language
+	Settings
+	Location
+	Start
+	End
+	Today
+	Suite library (file0)
+	Save to suite
+	Saved to the suite library.
+	Couldn't open that document from the suite library.
+	Couldn't save to the suite library.
+	You don't have permission to edit that document in the suite library.
+	Share document
+	PDF
+	Word (.docx)
+	Plain text (.txt)
+	Result title (optional)

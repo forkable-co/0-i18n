@@ -3,35 +3,172 @@
 # Clean room: every entry written from the plain meaning of the English in
 # ordinary computing vocabulary; no other product's localisation was consulted.
 # NB: machine-assisted FIRST PASS — every row is listed in drafts/mi/ pending
-# review by a fluent te reo Māori speaker before it is treated as authoritative.
+# review by a fluent Te reo Māori speaker before it is treated as authoritative.
 @id	language.name	Te reo Māori
 	Save	Tiaki
 	Cancel	Whakakore
-	Delete	Muku
 	Create	Hanga
-	Remove	Tango
-	Language	Reo
-	Start	Tīmata
-	End	Mutunga
-	Today	Tēnei rā
-	Open {name}	Huaki i {name}
-
-# --- Shared UI / editor (promoted) — first pass, pending review ---
 	Add	Tāpiri
-	Close	Katia
-	Copy	Tārua
 	Edit	Whakatika
-	Settings	Tautuhinga
-	Description	Whakaahuatanga
+	Delete	Muku
+	Remove	Tango
+	Copy	Tārua
+	Close	Katia
+	Open	Huaki
+	Open {name}	Huaki i {name}
+	Apply	Whakamahi
+	Clear	Whakawātea
+	Select	Tīpako
+	Share	Tiri
+	Upload	Tukuatu
+	Uploading…	Te tukuatu…
+	Loading…	Te uta…
+	Opening…	Te huaki…
+	Saving…	Te tiaki…
+	Done	Kua oti
+	Undo	Wetewete
+	Redo	Mahi anō
+	Send	Tuku
+	Reply	Whakautu
+	Download	Tikiake
+	Convert	Huri
+	Replace	Whakakapi
+	Replace with	Whakakapi ki
+	Find	Kimi
+	Match case	Whakaōrite pū matua
+	Go To	Haere ki
+	Translate	Whakawhiti reo
+	Compare	Whakataurite
+	Review	Arotake
+	Draw	Tā
+	Rotate	Hurihuri
+	Split	Wehe
+	Merge Cells	Whakakotahi pūwāhi
+	Zoom	Topa
+	Zoom in	Whakatata
+	Zoom out	Whakamamao
+	Show	Whakaatu
+	Show Comments	Whakaatu kōrero
+	View	Tiro
+	Protect	Whakamarumaru
+	Comment	Kōrero
+	Comments	Ngā kōrero
+	New Comment	Kōrero hou
+	Delete comment	Muku kōrero
+	No comments yet.	Kāore anō he kōrero.
+	Resolved	Kua whakatauhia
+	Home	Kāinga
+	Info	Mōhiohio
+	File	Kōnae
+	Document	Tuhinga
+	Page	Whārangi
+	Pages	Ngā whārangi
+	Page {n}	Whārangi {n}
+	New	Hou
+	New Window	Matapihi hou
+	Window	Matapihi
+	Recent	Tata nei
+	Browse your computer…	Tirotiro i tō rorohiko…
+	Something went wrong	I hē tētahi mea
+	Toggle theme	Panoni kaupapa
+	Insert	Kōkuhu
+	Format	Whakatakoto
+	Formatting	Whakahōputu
+	Layout	Whakatakotoranga
+	Orientation	Aronga
+	Margins	Ngā paenga
+	Borders	Ngā tapa
+	Breaks	Ngā wehenga
+	Size	Rahi
+	Font	Momotuhi
+	Fonts	Ngā momotuhi
+	Font Color	Tae momotuhi
+	Colors	Ngā tae
+	Colour	Tae
+	Styles	Ngā kāhua
+	Themes	Ngā kaupapa
+	Effects	Ngā pānga
+	Shapes	Ngā āhua
+	Pictures	Ngā pikitia
+	Illustrations	Ngā whakaahua
+	Text	Kuputuhi
+	Text Box	Pouaka kuputuhi
+	Symbol	Tohu
+	Symbols	Ngā tohu
+	Table	Ripanga
+	Tables	Ngā ripanga
+	Headings	Ngā upoko
+	Outline	Anga
+	Bold	Taumaha
+	Italic	Tītaha
+	Strikethrough	Tuhi-tapahi
+	Clipboard	Papatope
+	Image	Whakaahua
+	Link	Hononga
+	Links	Ngā hononga
+	Header & Footer	Pane me te Waewae
+	Page Setup	Whakaritenga whārangi
+	Watermark	Tohu-wai
+	Ink to Shape	Waituhi ki te āhua
+	Selection Pane	Paepae kōwhiri
+	Alignment	Whakahāngai
+	Arrange	Whakarite
+	Bring Forward	Kawe whakamua
+	Send Backward	Kawe whakamuri
+	Normal	Noa
+	Proofing	Taki-tuhi
+	Thesaurus	Pukapuka kupu-taurite
+	Data	Raraunga
+	Changes	Ngā whakarerekētanga
+	Editing	Te whakatika
+	Check Accessibility	Arotake urunga
+	Accessibility	Urunga
+	Advanced	Matatau
+	Properties	Ngā āhuatanga
+	Access	Uru
+	Account	Pūkete
+	Organisation	Whakahaere
+	Person	Tangata
+	Your name	Tō ingoa
 	Name	Ingoa
 	Email	Īmēra
 	Password	Kupuhipa
-	Upload	Tukuatu
-	Share	Tiri
-	Select	Tīpako
-	Text	Kuputuhi
-	Image	Whakaahua
-	Link	Hononga
-	Bold	Taumaha
-	Italic	Tītaha
-	Formatting	Whakahōputu
+	Sign in	Takiuru
+	Sign out	Takiputa
+	Sign up	Rēhita
+	Log in	Takiuru
+	Log out	Takiputa
+	Have an account? Sign in	He pūkete tāu? Takiuru
+	Can edit	Ka taea te whakatika
+	Can view	Ka taea te tiro
+	Status	Tūnga
+	Priority	Whakaarotau
+	Type	Momo
+	None	Kāore
+	(none)	(kāore)
+	(untitled)	(kāore he taitara)
+	Draft	Tauira
+	Unassigned	Kāore anō kia tohaina
+	High	Teitei
+	Medium	Waenga
+	Low	Pāpaku
+	Urgent	Kōhukihuki
+	Labels	Ngā tapanga
+	Description	Whakaahuatanga
+	Language	Reo
+	Settings	Tautuhinga
+	Location	Wāhi
+	Start	Tīmata
+	End	Mutunga
+	Today	Tēnei rā
+	Suite library (file0)	Whare pukapuka huinga (file0)
+	Save to suite	Tiaki ki te huinga
+	Saved to the suite library.	Kua tiakina ki te whare pukapuka huinga.
+	Couldn't open that document from the suite library.	Kāore i taea te huaki i taua tuhinga mai i te whare pukapuka huinga.
+	Couldn't save to the suite library.	Kāore i taea te tiaki ki te whare pukapuka huinga.
+	You don't have permission to edit that document in the suite library.	Kāore ō whakaaetanga ki te whakatika i taua tuhinga i te whare pukapuka huinga.
+	Share document	Tiri tuhinga
+	PDF	PDF
+	Word (.docx)	Word (.docx)
+	Plain text (.txt)	Kuputuhi māmā (.txt)
+	Result title (optional)	Taitara hua (kōwhiri)
