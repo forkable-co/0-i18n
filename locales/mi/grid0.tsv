@@ -1,0 +1,334 @@
+# Te reo Māori (mi) interface catalog for grid0.
+# context <TAB> English source <TAB> translation
+# Clean room: every entry written from the plain meaning of the English in
+# ordinary computing vocabulary; no other product's localisation was consulted.
+# NB: machine-assisted FIRST PASS — listed in drafts/mi/ pending fluent review.
+	&nbsp;	&nbsp;
+	Accounting Number Format	Hōputu Tau Kaute
+	Actions	Ngā mahi
+	Active Field	Āpure Hohe
+	Add Chart Element	Tāpiri Huānga Tūtohi
+	Add Field	Tāpiri Āpure
+	Add sheet	Tāpiri rau
+	Add-ins	Ngā tāpiritanga
+	Align	Whakahāngai
+	Align Left	Whakahāngai Mauī
+	Align Right	Whakahāngai Matau
+	All Scripts	Ngā Tuhiwaehere Katoa
+	Allow Edit Ranges	Whakaae Awhe Whakatika
+	Analysis	Tātaritanga
+	Analyze Data	Tātari Raraunga
+	Arrange All	Whakarite Katoa
+	AutoFit Column Width	Whakauru Aunoa Whānui Tīwae
+	AutoFit Row Height	Whakauru Aunoa Teitei Rārangi
+	Automate	Whakaaunoa
+	Back to workbook	Hoki ki te pukamahi
+	Background	Papamuri
+	Banded Columns	Tīwae Whakatītaha
+	Banded Rows	Rārangi Whakatītaha
+	Blank workbook	Pukamahi wātea
+	Bottom Align	Whakahāngai Raro
+	Button (Form Control)	Pātene (Mana Puka)
+	CSV	CSV
+	Calculate Now	Tātai Ināianei
+	Calculate Sheet	Tātai Rau
+	Calculation	Tātaitanga
+	Calculation Options	Ngā Kōwhiringa Tātai
+	Calculations	Ngā Tātaitanga
+	Cell Controls	Ngā Mana Pūwāhi
+	Cell Styles	Ngā Kāhua Pūwāhi
+	Cell style name	Ingoa kāhua pūwāhi
+	Cells	Ngā pūwāhi
+	Center	Waenga
+	Change Chart Type	Huri Momo Tūtohi
+	Change Colors	Huri Tae
+	Change Data Source	Huri Pūtake Raraunga
+	Chart Design	Hoahoa Tūtohi
+	Chart Layouts	Ngā Tahora Tūtohi
+	Chart Styles	Ngā Kāhua Tūtohi
+	Charts	Ngā tūtohi
+	Checkbox	Pouaka taki
+	Circle Invalid Data	Porohita Raraunga Muhu
+	Clear All	Whakawātea Katoa
+	Clear Comments	Whakawātea Kōrero
+	Clear Contents	Whakawātea Ihirangi
+	Clear Filter	Whakawātea Tātari
+	Clear Formats	Whakawātea Hōputu
+	Clear Hyperlinks	Whakawātea Hononga
+	Clear Rules	Whakawātea Ture
+	Click to select column · right-click for Insert/Delete	Pāwhiri hei tīpako tīwae · pāwhiri-matau mō Kōkuhu/Muku
+	Click to select row · right-click for Insert/Delete	Pāwhiri hei tīpako rārangi · pāwhiri-matau mō Kōkuhu/Muku
+	Collapse Field	Whakatōpū Āpure
+	Column Width	Whānui Tīwae
+	Column width (chars)	Whānui tīwae (pū)
+	Comma Style	Kāhua Piko
+	Conditional Formatting	Whakahōputu Herenga
+	Consolidate	Whakakotahi
+	Controls	Ngā mana
+	Convert to Comments	Huri hei Kōrero
+	Convert to Range	Huri hei Awhe
+	Couldn't open that document in grid0 — it may not be a spreadsheet.	Kāore i taea te huaki i taua tuhinga ki grid0 — kāore pea he ripanga.
+	Couldn't open that document in grid0.	Kāore i taea te huaki i taua tuhinga ki grid0.
+	Create from Selection	Hanga mai i te Kōwhiringa
+	Create your organization	Hangaia tō whakahaere
+	Current Selection	Kōwhiringa Onāianei
+	Custom Sort	Kōmaka Ritenga
+	Custom Views	Ngā Tirohanga Ritenga
+	Cut	Tapahi
+	Data Analysis	Tātaritanga Raraunga
+	Data Table	Ripanga Raraunga
+	Data Tools	Ngā Taputapu Raraunga
+	Data Types	Ngā Momo Raraunga
+	Data Validation	Whakamana Raraunga
+	Date & Time	Rā & Wā
+	Decorative Text	Kuputuhi Whakapaipai
+	Decrease Decimal	Whakaiti Ira
+	Decrease Font Size	Whakaiti Rahi Momotuhi
+	Decrease Indent	Whakaiti Nuku
+	Default Width	Whānui Taunoa
+	Default width (chars)	Whānui taunoa (pū)
+	Define Name	Tautuhi Ingoa
+	Defined Names	Ngā Ingoa Kua Tautuhia
+	Delete Cells	Muku Pūwāhi
+	Delete Comment	Muku Kōrero
+	Delete Sheet	Muku Rau
+	Delete Sheet Columns	Muku Tīwae Rau
+	Delete Sheet Rows	Muku Rārangi Rau
+	Delete column {col}	Muku tīwae {col}
+	Delete row {n}	Muku rārangi {n}
+	Developer	Kaiwhakawhanake
+	Diagram	Hoahoa
+	Double Underline	Tārarua Raro
+	Drag to resize column	Tōia hei whakarahi anō i te tīwae
+	Drag to resize row	Tōia hei whakarahi anō i te rārangi
+	Draw Border	Tā Tapa
+	Equation	Wharite
+	Eraser	Pākohi
+	Error Checking	Takiako Hapa
+	Evaluate Formula	Arotau Tātai
+	Export	Kaweake
+	Export as .pdf	Kaweake hei .pdf
+	Export to PDF	Kaweake ki PDF
+	Field List	Rārangi Āpure
+	Fields	Ngā āpure
+	Fields, Items & Sets	Ngā Āpure, Tūemi & Huinga
+	Fill Color	Tae Whakakī
+	Fill Down	Whakakī Whakararo
+	Fill Left	Whakakī Mauī
+	Fill Right	Whakakī Matau
+	Fill Up	Whakakī Whakarunga
+	Filter	Tātari
+	Filters	Ngā tātari
+	Financial	Ahumoni
+	Find what	Rapu i te aha
+	First Column	Tīwae Tuatahi
+	Flash Fill	Whakakī Kanapa
+	Font Size	Rahi Momotuhi
+	Forecast	Matapae
+	Forecast Sheet	Rau Matapae
+	Format Cells	Whakahōputu Pūwāhi
+	Format Painter	Kaipani Hōputu
+	Format Selection	Whakahōputu Kōwhiringa
+	Format as Table	Whakahōputu hei Ripanga
+	Formula Auditing	Tātari Tātai
+	Formula Bar	Pae Tātai
+	Formulas	Ngā tātai
+	Freeze First Column	Whakatio Tīwae Tuatahi
+	Freeze Panes	Whakatio Paepae
+	Freeze Top Row	Whakatio Rārangi Runga
+	From Table/Range	Mai i te Ripanga/Awhe
+	From Text/CSV	Mai i te Kuputuhi/CSV
+	From Web	Mai i te Tukutuku
+	Function Library	Whare Pukapuka Taumahi
+	Geography	Mātai whenua
+	Get & Transform Data	Tiki & Panoni Raraunga
+	Get Data	Tiki Raraunga
+	Go To Special	Haere ki te Motuhake
+	Goal Seek	Rapu Whāinga
+	Grand Totals	Ngā Tapeke Nui
+	Gridlines	Ngā rārangi mata
+	Group	Rōpū
+	Group Field	Whakarōpū Āpure
+	Header Row	Rārangi Pane
+	Hide	Huna
+	Hide Columns	Huna Tīwae
+	Hide Detail	Huna Taipitopito
+	Hide Rows	Huna Rārangi
+	Hide Sheet	Huna Rau
+	Icons	Ngā ata whakaahua
+	Increase Decimal	Whakanui Ira
+	Increase Font Size	Whakanui Rahi Momotuhi
+	Increase Indent	Whakanui Nuku
+	Insert Cells	Kōkuhu Pūwāhi
+	Insert Function	Kōkuhu Taumahi
+	Insert Sheet	Kōkuhu Rau
+	Insert Sheet Columns	Kōkuhu Tīwae Rau
+	Insert Sheet Rows	Kōkuhu Rārangi Rau
+	Insert Slicer	Kōkuhu Tapahi
+	Insert column left	Kōkuhu tīwae ki mauī
+	Insert row above	Kōkuhu rārangi ki runga
+	Insights	Ngā tirohanga
+	Lasso Select	Tīpako Taura
+	Last Column	Tīwae Whakamutunga
+	Lock Cell	Raka Pūwāhi
+	Logical	Arorau
+	Lookup & Reference	Rapu & Tohutoro
+	Macros	Ngā makara
+	Manage Rules	Whakahaere Ture
+	Maps	Ngā mahere
+	Math & Trig	Pāngarau & Pākoki
+	Merge & Center	Whakakotahi & Waenga
+	Merge Across	Whakakotahi Whakawhiti
+	Middle Align	Whakahāngai Waenga
+	More Functions	Ētahi Atu Taumahi
+	Move Chart	Neke Tūtohi
+	Move Field	Neke Āpure
+	Move or Copy Sheet	Neke, Tārua Rau rānei
+	Name Manager	Kaiwhakahaere Ingoa
+	Need an organization? Sign up	E hiahia whakahaere? Rēhita
+	New Cell Style	Kāhua Pūwāhi Hou
+	New Note	Tuhipoka Hou
+	New Script	Tuhiwaehere Hou
+	New sheet name	Ingoa rau hou
+	New workbook	Pukamahi hou
+	Next Comment	Kōrero Panuku
+	None yet.	Kāore anō.
+	Notes	Ngā tuhipoka
+	Nothing to redo	Kāore he mea hei mahi anō
+	Nothing to undo	Kāore he mea hei wetewete
+	Number	Tau
+	Number Format	Hōputu Tau
+	Object	Ahanoa
+	Open a copy in grid0	Huaki i tētahi tārua ki grid0
+	Options	Ngā kōwhiringa
+	Organization name	Ingoa whakahaere
+	Page Break Preview	Arokite Wehenga Whārangi
+	Page Layout	Tahora Whārangi
+	Password (min 8)	Kupuhipa (iti rawa 8)
+	Paste	Whakapiri
+	Paste Special	Whakapiri Motuhake
+	Pen	Pene
+	Percent Style	Kāhua Ōrau
+	PivotTable Analyze	Tātari PivotTable
+	PivotTable Design	Hoahoa PivotTable
+	PivotTable Styles	Ngā Kāhua PivotTable
+	Previous Comment	Kōrero o Mua
+	Print	Tā
+	Print Area	Rohe Tā
+	Print Gridlines	Tā Rārangi Mata
+	Print Headings	Tā Pane
+	Print Titles	Tā Taitara
+	Protect Sheet	Tiaki Rau
+	Protect Workbook	Tiaki Pukamahi
+	Queries & Connections	Ngā Uiui & Hononga
+	Quick Layout	Tahora Tere
+	Reapply	Whakamahi anō
+	Recently Used	I Whakamahia Tata nei
+	Recommended Charts	Ngā Tūtohi Taunaki
+	Recommended PivotTables	Ngā PivotTable Taunaki
+	Record Actions	Hopu Mahi
+	Record Macro	Hopu Makara
+	Redid	Kua mahia anō
+	Redo (Ctrl+Y)	Mahi anō (Ctrl+Y)
+	Reference e.g. B5	Tohutoro hei tauira B5
+	Refresh	Whakahou
+	Refresh All	Whakahou Katoa
+	Relationships	Ngā hononga
+	Remove Arrows	Tango Pere
+	Remove Duplicates	Tango Tārua
+	Remove Field	Tango Āpure
+	Rename Sheet	Whakaingoa anō te Rau
+	Render the whole workbook to a PDF (all sheets, charts included)	Whakaputa i te pukamahi katoa hei PDF (ngā rau katoa, me ngā tūtohi)
+	Report Layout	Tahora Pūrongo
+	Resize Table	Whakarahi anō te Ripanga
+	Ribbon tabs	Ngā ripa rīpene
+	Row Height	Teitei Rārangi
+	Row height (points)	Teitei rārangi (points)
+	Ruler	Rūri
+	Save As	Tiaki Hei
+	Save as .{ext}	Tiaki hei .{ext}
+	Save to {name}	Tiaki ki {name}
+	Save ▾	Tiaki ▾
+	Scale to Fit	Āwhata kia Uru
+	Scenario Manager	Kaiwhakahaere Āhuatanga
+	Screenshot	Hopuata
+	Scripting Tools	Ngā Taputapu Tuhiwaehere
+	Scroll Bar (Form Control)	Pae Panuku (Mana Puka)
+	Select Data	Tīpako Raraunga
+	Selected cell	Pūwāhi kua tīpakohia
+	Series	Rārangi raupapa
+	Shape Fill	Whakakī Āhua
+	Shape Outline	Taitari Āhua
+	Shape Styles	Ngā Kāhua Āhua
+	Sheet Options	Ngā Kōwhiringa Rau
+	Show All Notes	Whakaatu Tuhipoka Katoa
+	Show Changes	Whakaatu Huringa
+	Show Detail	Whakaatu Taipitopito
+	Show Formulas	Whakaatu Tātai
+	Show/Hide Note	Whakaatu/Huna Tuhipoka
+	Signature Line	Rārangi Waitohu
+	Signed in, but your browser didn't keep the session cookie. Enable cookies for this site (and leave private mode if the browser blocks them there), then try again.	Kua takiuru, engari kāore tō pūtirotiro i pupuri i te pihikete wātū. Whakahohea ngā pihikete mō tēnei pae (ka waiho i te aratau tūmataiti ki te aukatia e te pūtirotiro ki reira), kātahi ka whakamātau anō.
+	Slicer	Tapahi
+	Smart Lookup	Rapu Atamai
+	Solver	Kaiwhakaoti
+	Someone else is editing this workbook in the suite library; your changes won't be saved back until they finish.	Kei te whakatika tētahi atu i tēnei pukamahi i te whare pukapuka huinga; e kore ō huringa e tiakina anō kia oti rā anō i a rātou.
+	Sort	Kōmaka
+	Sort & Filter	Kōmaka & Tātari
+	Sort A to Z	Kōmaka A ki Z
+	Sort Z to A	Kōmaka Z ki A
+	Sparklines	Ngā kapa tairite
+	Spelling	Tātaki
+	Spin Button (Form Control)	Pātene Tītaka (Mana Puka)
+	Spreadsheet	Ripanga
+	Stocks	Ngā tāputa
+	Subscript	Tuhi-raro
+	Subtotal	Tapeke-wāhanga
+	Subtotals	Ngā tapeke-wāhanga
+	Summarize with PivotTable	Whakarāpopoto ki te PivotTable
+	Superscript	Tuhi-runga
+	Switch Row/Column	Whakawhiti Rārangi/Tīwae
+	Switch Windows	Whakawhiti Matapihi
+	Tab Color	Tae Ripa
+	Table Design	Hoahoa Ripanga
+	Table Name	Ingoa Ripanga
+	Table Style Options	Ngā Kōwhiringa Kāhua Ripanga
+	Table Styles	Ngā Kāhua Ripanga
+	Text to Columns	Kuputuhi ki Tīwae
+	Timeline	Rārangi wā
+	Tools	Ngā taputapu
+	Top Align	Whakahāngai Runga
+	Total Row	Rārangi Tapeke
+	Trace Dependents	Whai i ngā Whakawhirinaki
+	Trace Precedents	Whai i ngā Tōmua
+	Trust Scripts	Whakapono Tuhiwaehere
+	Underline	Tāraro
+	Undid	Kua wetekina
+	Undo (Ctrl+Z)	Wetewete (Ctrl+Z)
+	Unfreeze Panes	Wewete Paepae
+	Ungroup	Wewete Rōpū
+	Unhide	Whakakitea
+	Unhide Columns	Whakakitea Tīwae
+	Unhide Rows	Whakakitea Rārangi
+	Unhide Sheet	Whakakitea Rau
+	Unmerge Cells	Wehe Pūwāhi
+	Unprotect Sheet	Wewete Tiaki Rau
+	Use in Formula	Whakamahi i te Tātai
+	Value Field Settings	Ngā Tautuhinga Āpure Uara
+	View Gridlines	Tiro Rārangi Mata
+	View Headings	Tiro Pane
+	Watch Window	Matapihi Mātaki
+	Web Page	Whārangi Tukutuku
+	Workbook Statistics	Ngā Tatauranga Pukamahi
+	Workbook Views	Ngā Tirohanga Pukamahi
+	Wrap Text	Takai Kuputuhi
+	Write back to the opened file (Ctrl+S)	Tuhi anō ki te kōnae kua huakina (Ctrl+S)
+	Zoom %	Topa %
+	Zoom to Selection	Topa ki te Kōwhiringa
+	fx	fx
+	grid0	grid0
+	loading…	e uta ana…
+	not in this build	kāore i tēnei hanga
+	org	whakahaere
+	unavailable	kāore e wātea
+	value or =formula	uara, =tātai rānei
+@plural	{n} sheet|{n} sheets	{n} rau|{n} rau

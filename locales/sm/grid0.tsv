@@ -1,0 +1,334 @@
+# Gagana Sāmoa (sm) interface catalog for grid0.
+# context <TAB> English source <TAB> translation
+# Clean room: every entry written from the plain meaning of the English in
+# ordinary computing vocabulary; no other product's localisation was consulted.
+# NB: machine-assisted FIRST PASS — listed in drafts/sm/ pending fluent review.
+	&nbsp;	&nbsp;
+	Accounting Number Format	Fa'atulaga Numera Tausitusi
+	Actions	Gāoioiga
+	Active Field	Fasaga Galue
+	Add Chart Element	Fa'aopoopo Vaega Siata
+	Add Field	Fa'aopoopo Fasaga
+	Add sheet	Fa'aopoopo laupepa
+	Add-ins	Mea fa'aopoopo
+	Align	Fa'alelei
+	Align Left	Fa'alelei Agavale
+	Align Right	Fa'alelei Taumatau
+	All Scripts	Tusitusiga Uma
+	Allow Edit Ranges	Fa'ataga Vaega e Fa'asa'o
+	Analysis	Au'ili'iliga
+	Analyze Data	Au'ili'ili Fa'amaumauga
+	Arrange All	Fa'atulaga Uma
+	AutoFit Column Width	Fetaui Otometi le Lautele o le Koluma
+	AutoFit Row Height	Fetaui Otometi le Maualuga o le Laina
+	Automate	Fa'aotometi
+	Back to workbook	Toe foi i le api galue
+	Background	Talaaga
+	Banded Columns	Koluma Fa'ailoga
+	Banded Rows	Laina Fa'ailoga
+	Blank workbook	Api galue avanoa
+	Bottom Align	Fa'alelei i Lalo
+	Button (Form Control)	Ki (Pule Fomu)
+	CSV	CSV
+	Calculate Now	Fuafua Nei
+	Calculate Sheet	Fuafua Laupepa
+	Calculation	Fuafuaga
+	Calculation Options	Filifiliga Fuafua
+	Calculations	Fuafuaga
+	Cell Controls	Pule o Sela
+	Cell Styles	Sitaili Sela
+	Cell style name	Igoa o le sitaili sela
+	Cells	Sela
+	Center	Ogatotonu
+	Change Chart Type	Sui Ituaiga Siata
+	Change Colors	Sui Lanu
+	Change Data Source	Sui Puna Fa'amaumauga
+	Chart Design	Mamanu Siata
+	Chart Layouts	Fa'atulaga Siata
+	Chart Styles	Sitaili Siata
+	Charts	Siata
+	Checkbox	Pusa siaki
+	Circle Invalid Data	Li'o Fa'amaumauga lē Aoga
+	Clear All	Fa'amamā Uma
+	Clear Comments	Fa'amamā Fa'amatalaga
+	Clear Contents	Fa'amamā Mea i Totonu
+	Clear Filter	Fa'amamā Faamama
+	Clear Formats	Fa'amamā Fa'atulaga
+	Clear Hyperlinks	Fa'amamā So'otaga
+	Clear Rules	Fa'amamā Tulafono
+	Click to select column · right-click for Insert/Delete	Kiliki e filifili ai le koluma · kiliki-taumatau mo Fa'aofi/Tape
+	Click to select row · right-click for Insert/Delete	Kiliki e filifili ai le laina · kiliki-taumatau mo Fa'aofi/Tape
+	Collapse Field	Fa'apotopoto Fasaga
+	Column Width	Lautele o le Koluma
+	Column width (chars)	Lautele o le koluma (mataitusi)
+	Comma Style	Sitaili Koma
+	Conditional Formatting	Fa'atulaga Fa'atatau
+	Consolidate	Tu'ufa'atasi
+	Controls	Pule
+	Convert to Comments	Liua i Fa'amatalaga
+	Convert to Range	Liua i se Vaega
+	Couldn't open that document in grid0 — it may not be a spreadsheet.	Sa le mafai ona tatala lena pepa i le grid0 — atonu e le o se laulau numera.
+	Couldn't open that document in grid0.	Sa le mafai ona tatala lena pepa i le grid0.
+	Create from Selection	Fatu mai le Filifiliga
+	Create your organization	Fatu lau fa'alāpotopotoga
+	Current Selection	Filifiliga o Lo'o i Ai
+	Custom Sort	Fa'avasega Fa'apitoa
+	Custom Views	Va'aiga Fa'apitoa
+	Cut	Tipi
+	Data Analysis	Au'ili'iliga Fa'amaumauga
+	Data Table	Laulau Fa'amaumauga
+	Data Tools	Mea Faigaluega Fa'amaumauga
+	Data Types	Ituaiga Fa'amaumauga
+	Data Validation	Fa'amaonia Fa'amaumauga
+	Date & Time	Aso & Taimi
+	Decorative Text	Tusitusiga Teuteu
+	Decrease Decimal	Fa'aitiiti Mata'itupe
+	Decrease Font Size	Fa'aitiiti le Lāpo'a o le Mataitusi
+	Decrease Indent	Fa'aitiiti le Tu'u i totonu
+	Default Width	Lautele Masani
+	Default width (chars)	Lautele masani (mataitusi)
+	Define Name	Fa'amatala Igoa
+	Defined Names	Igoa ua Fa'amatalaina
+	Delete Cells	Tape Sela
+	Delete Comment	Tape Fa'amatalaga
+	Delete Sheet	Tape Laupepa
+	Delete Sheet Columns	Tape Koluma o le Laupepa
+	Delete Sheet Rows	Tape Laina o le Laupepa
+	Delete column {col}	Tape koluma {col}
+	Delete row {n}	Tape laina {n}
+	Developer	Tagata atia'e
+	Diagram	Ata fa'ata'atia
+	Double Underline	Vase Fa'alua
+	Drag to resize column	Toso e toe fua ai le koluma
+	Drag to resize row	Toso e toe fua ai le laina
+	Draw Border	Tusi Tuā'oi
+	Equation	Fa'atusa
+	Eraser	Mea solo
+	Error Checking	Siaki Mea Sese
+	Evaluate Formula	Iloilo le Fua Fa'atatau
+	Export	Fa'aulufale i fafo
+	Export as .pdf	Fa'aulufale o le .pdf
+	Export to PDF	Fa'aulufale i le PDF
+	Field List	Lisi Fasaga
+	Fields	Fasaga
+	Fields, Items & Sets	Fasaga, Mea & Seti
+	Fill Color	Lanu Fa'atumu
+	Fill Down	Fa'atumu i Lalo
+	Fill Left	Fa'atumu Agavale
+	Fill Right	Fa'atumu Taumatau
+	Fill Up	Fa'atumu i Luga
+	Filter	Faamama
+	Filters	Faamama
+	Financial	Tau tupe
+	Find what	Su'e le a
+	First Column	Koluma Muamua
+	Flash Fill	Fa'atumu Vave
+	Font Size	Lāpo'a Mataitusi
+	Forecast	Va'aiga i luma
+	Forecast Sheet	Laupepa Va'aiga i luma
+	Format Cells	Fa'atulaga Sela
+	Format Painter	Fa'atulaga Vali
+	Format Selection	Fa'atulaga Filifiliga
+	Format as Table	Fa'atulaga o se Laulau
+	Formula Auditing	Su'etusi Fua Fa'atatau
+	Formula Bar	Pa Fua Fa'atatau
+	Formulas	Fua Fa'atatau
+	Freeze First Column	Fa'aaisa le Koluma Muamua
+	Freeze Panes	Fa'aaisa Faamalama
+	Freeze Top Row	Fa'aaisa le Laina Pito i Luga
+	From Table/Range	Mai le Laulau/Vaega
+	From Text/CSV	Mai le Tusitusiga/CSV
+	From Web	Mai le Web
+	Function Library	Faletusi Galuega
+	Geography	Fa'afanua
+	Get & Transform Data	Aumai & Suia Fa'amaumauga
+	Get Data	Aumai Fa'amaumauga
+	Go To Special	Alu i le Fa'apitoa
+	Goal Seek	Su'e Sini
+	Grand Totals	Aofa'i Tetele
+	Gridlines	Laina mata
+	Group	Vaega
+	Group Field	Fa'avasega Fasaga
+	Header Row	Laina Ulu
+	Hide	Nana
+	Hide Columns	Nana Koluma
+	Hide Detail	Nana Fa'amatalaga
+	Hide Rows	Nana Laina
+	Hide Sheet	Nana Laupepa
+	Icons	Ata fa'ailoga
+	Increase Decimal	Fa'ateele Mata'itupe
+	Increase Font Size	Fa'ateele le Lāpo'a o le Mataitusi
+	Increase Indent	Fa'ateele le Tu'u i totonu
+	Insert Cells	Fa'aofi Sela
+	Insert Function	Fa'aofi Galuega
+	Insert Sheet	Fa'aofi Laupepa
+	Insert Sheet Columns	Fa'aofi Koluma o le Laupepa
+	Insert Sheet Rows	Fa'aofi Laina o le Laupepa
+	Insert Slicer	Fa'aofi Slicer
+	Insert column left	Fa'aofi koluma agavale
+	Insert row above	Fa'aofi laina i luga
+	Insights	Malamalamaga
+	Lasso Select	Filifili Maea
+	Last Column	Koluma Mulimuli
+	Lock Cell	Loka Sela
+	Logical	Fa'atatau
+	Lookup & Reference	Su'e & Fa'asino
+	Macros	Macros
+	Manage Rules	Pulea Tulafono
+	Maps	Fa'afanua
+	Math & Trig	Matematika & Trig
+	Merge & Center	Tu'ufa'atasi & Ogatotonu
+	Merge Across	Tu'ufa'atasi Fa'alava
+	Middle Align	Fa'alelei Ogatotonu
+	More Functions	Isi Galuega
+	Move Chart	Si'i Siata
+	Move Field	Si'i Fasaga
+	Move or Copy Sheet	Si'i pe Kopi Laupepa
+	Name Manager	Pule o Igoa
+	Need an organization? Sign up	E mana'omia se fa'alāpotopotoga? Lesitala
+	New Cell Style	Sitaili Sela Fou
+	New Note	Fa'amatalaga Fou
+	New Script	Tusitusiga Fou
+	New sheet name	Igoa laupepa fou
+	New workbook	Api galue fou
+	Next Comment	Fa'amatalaga e Soso'o ai
+	None yet.	E le'i i ai.
+	Notes	Fa'amatalaga
+	Nothing to redo	E leai se mea e toe fai
+	Nothing to undo	E leai se mea e toe fa'afo'i
+	Number	Numera
+	Number Format	Fa'atulaga Numera
+	Object	Mea
+	Open a copy in grid0	Tatala se kopi i le grid0
+	Options	Filifiliga
+	Organization name	Igoa o le fa'alāpotopotoga
+	Page Break Preview	Va'aiga o le Vaeluaga o Itūlau
+	Page Layout	Fa'atulaga Itūlau
+	Password (min 8)	Upu fa'ataga (itiiti 8)
+	Paste	Fa'apipi'i
+	Paste Special	Fa'apipi'i Fa'apitoa
+	Pen	Peni
+	Percent Style	Sitaili Pasene
+	PivotTable Analyze	Au'ili'ili PivotTable
+	PivotTable Design	Mamanu PivotTable
+	PivotTable Styles	Sitaili PivotTable
+	Previous Comment	Fa'amatalaga Talu ai
+	Print	Lolomi
+	Print Area	Vaega Lolomi
+	Print Gridlines	Lolomi Laina mata
+	Print Headings	Lolomi Ulutala
+	Print Titles	Lolomi Ulutala
+	Protect Sheet	Puipui Laupepa
+	Protect Workbook	Puipui Api galue
+	Queries & Connections	Fesili & So'otaga
+	Quick Layout	Fa'atulaga Vave
+	Reapply	Toe fa'aaoga
+	Recently Used	Fa'aaoga Talu ai Nei
+	Recommended Charts	Siata Fautuaina
+	Recommended PivotTables	PivotTables Fautuaina
+	Record Actions	Pu'e Gāoioiga
+	Record Macro	Pu'e Macro
+	Redid	Ua toe fai
+	Redo (Ctrl+Y)	Toe fai (Ctrl+Y)
+	Reference e.g. B5	Fa'asino fa'ata'ita'iga B5
+	Refresh	Fa'afou
+	Refresh All	Fa'afou Uma
+	Relationships	Feso'ota'iga
+	Remove Arrows	Aveese Aū
+	Remove Duplicates	Aveese Mea Fa'aluaina
+	Remove Field	Aveese Fasaga
+	Rename Sheet	Toe fa'aigoa le Laupepa
+	Render the whole workbook to a PDF (all sheets, charts included)	Fa'aliliu le api galue atoa i se PDF (laupepa uma, aofia ai siata)
+	Report Layout	Fa'atulaga Lipoti
+	Resize Table	Toe fua le Laulau
+	Ribbon tabs	Lau o le ribbon
+	Row Height	Maualuga o le Laina
+	Row height (points)	Maualuga o le laina (points)
+	Ruler	Fua
+	Save As	Fa'asao o
+	Save as .{ext}	Fa'asao o .{ext}
+	Save to {name}	Fa'asao i {name}
+	Save ▾	Fa'asao ▾
+	Scale to Fit	Fua e Fetaui
+	Scenario Manager	Pule o Tulaga
+	Screenshot	Ata mata
+	Scripting Tools	Mea Faigaluega Tusitusiga
+	Scroll Bar (Form Control)	Pa Tolotolo (Pule Fomu)
+	Select Data	Filifili Fa'amaumauga
+	Selected cell	Sela ua filifilia
+	Series	Fa'asologa
+	Shape Fill	Fa'atumu Foliga
+	Shape Outline	Lā'au o le Foliga
+	Shape Styles	Sitaili Foliga
+	Sheet Options	Filifiliga Laupepa
+	Show All Notes	Fa'aali Fa'amatalaga Uma
+	Show Changes	Fa'aali Suiga
+	Show Detail	Fa'aali Fa'amatalaga
+	Show Formulas	Fa'aali Fua Fa'atatau
+	Show/Hide Note	Fa'aali/Nana Fa'amatalaga
+	Signature Line	Laina Saini
+	Signed in, but your browser didn't keep the session cookie. Enable cookies for this site (and leave private mode if the browser blocks them there), then try again.	Ua saini mai, ae e le'i taofia e lau browser le kuki o le sauniga. Fa'agaoioi kuki mo lenei saite (ma tu'u le private mode pe afai e poloka ai e le browser), ona toe taumafai lea.
+	Slicer	Slicer
+	Smart Lookup	Su'e Atamai
+	Solver	Solver
+	Someone else is editing this workbook in the suite library; your changes won't be saved back until they finish.	O lo'o fa'asa'o e se isi lenei api galue i le faletusi suite; o au suiga o le a lē toe fa'asaoina se'ia latou uma.
+	Sort	Fa'avasega
+	Sort & Filter	Fa'avasega & Faamama
+	Sort A to Z	Fa'avasega A i le Z
+	Sort Z to A	Fa'avasega Z i le A
+	Sparklines	Sparklines
+	Spelling	Sipela
+	Spin Button (Form Control)	Ki Milo (Pule Fomu)
+	Spreadsheet	Laulau numera
+	Stocks	Sitoka
+	Subscript	Tusi i lalo
+	Subtotal	Aofa'iga vaega
+	Subtotals	Aofa'iga vaega
+	Summarize with PivotTable	Aoteleina i le PivotTable
+	Superscript	Tusi i luga
+	Switch Row/Column	Sui Laina/Koluma
+	Switch Windows	Sui Faamalama
+	Tab Color	Lanu o le Lau
+	Table Design	Mamanu Laulau
+	Table Name	Igoa o le Laulau
+	Table Style Options	Filifiliga Sitaili Laulau
+	Table Styles	Sitaili Laulau
+	Text to Columns	Tusitusiga i Koluma
+	Timeline	Fa'asologa taimi
+	Tools	Mea faigaluega
+	Top Align	Fa'alelei i Luga
+	Total Row	Laina Aofa'i
+	Trace Dependents	Mulimuli Mea Fa'alagolago
+	Trace Precedents	Mulimuli Mea Muamua
+	Trust Scripts	Fa'atuatua Tusitusiga
+	Underline	Vase i lalo
+	Undid	Ua toe fa'afo'i
+	Undo (Ctrl+Z)	Toe fa'afo'i (Ctrl+Z)
+	Unfreeze Panes	Tatala Faamalama
+	Ungroup	Tatala Vaega
+	Unhide	Fa'aali
+	Unhide Columns	Fa'aali Koluma
+	Unhide Rows	Fa'aali Laina
+	Unhide Sheet	Fa'aali Laupepa
+	Unmerge Cells	Vaelua Sela
+	Unprotect Sheet	Aveese le Puipui o le Laupepa
+	Use in Formula	Fa'aaoga i le Fua Fa'atatau
+	Value Field Settings	Fa'atulaga o le Fasaga Tau
+	View Gridlines	Va'ai Laina mata
+	View Headings	Va'ai Ulutala
+	Watch Window	Faamalama Mata'ituina
+	Web Page	Itūlau Web
+	Workbook Statistics	Fuainumera o le Api galue
+	Workbook Views	Va'aiga o le Api galue
+	Wrap Text	Afifi Tusitusiga
+	Write back to the opened file (Ctrl+S)	Toe tusi i le faila ua tatala (Ctrl+S)
+	Zoom %	Fa'alāpo'a %
+	Zoom to Selection	Fa'alāpo'a i le Filifiliga
+	fx	fx
+	grid0	grid0
+	loading…	utaina…
+	not in this build	e le o i lenei build
+	org	fa'alāpotopotoga
+	unavailable	e le maua
+	value or =formula	tau po'o le =fua
+@plural	{n} sheet|{n} sheets	{n} laupepa|{n} laupepa
