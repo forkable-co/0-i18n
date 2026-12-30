@@ -4,4 +4,260 @@
 # ordinary computing vocabulary; no other product's localisation was consulted.
 # NB: machine-assisted FIRST PASS — listed in drafts/mi/ pending fluent review.
 	Roadmap	Mahere
+	New programme	Hōtaka hou
+	Programmes group work across spaces. Link epics to a programme from a board's Epics panel to see them roll up here.	Ka whakarōpū ngā hōtaka i te mahi puta noa i ngā wāhi. Honoa ngā epic ki tētahi hōtaka mai i te paepae Epics o tētahi papa kia kite ai i a rātou e kohi mai ana ki konei.
+	Programme name…	Ingoa hōtaka…
+	No programmes yet.	Kāore anō he hōtaka.
+	Create one to roll up epics across your spaces.	Hangaia tētahi hei kohi i ngā epic puta noa i ō wāhi.
+	Delete programme	Muku hōtaka
 	Planned	Kua whakamaheretia
+	Active	Hohe
+	{done}/{total} cards	{done}/{total} kāri
+	No epics linked yet.	Kāore anō he epic kua honoa.
+	Programme created	Kua hangaia te hōtaka
+	Programme deleted	Kua mukua te hōtaka
+@plural	{n} epic|{n} epics	{n} epic|{n} epic
+@plural	{n} card|{n} cards	{n} kāri|{n} kāri
+@plural	{n} day left|{n} days left	{n} rā e toe ana|{n} rā e toe ana
+@plural	{n} card → {where}|{n} cards → {where}	{n} kāri → {where}|{n} kāri → {where}
+@plural	The {n} open card will carry into|The {n} open cards will carry into	Ka kawea te {n} kāri tuwhera ki|Ka kawea te {n} kāri tuwhera ki
+	 (active)	 (hohe)
+	 · expires {date}	 · ka pau {date}
+	 · last used {date}	 · whakamahi whakamutunga {date}
+	 · never used	 · kāore anō kia whakamahia
+	(set by the instance admin). Your organisation can customise the display name and reply-to.	(kua tautuhia e te kaiwhakahaere instance). Ka taea e tō whakahaere te whakarite i te ingoa whakaatu me te wāhitau whakautu.
+	. They act as you, with your permissions.	. Ka mahi rātou hei a koe, me ō whakaaetanga.
+	A space per team or initiative — each has a kanban board and shared documents.	He wāhi mō ia tīma, mō ia kaupapa rānei — he papa kanban me ngā tuhinga tiritahi tā ia.
+	API tokens	Ngā tohu API
+	Add a card	Tāpiri kāri
+	Add a comment…	Tāpiri kōrero…
+	Add a description…	Tāpiri whakaahuatanga…
+	Add an item…	Tāpiri tūemi…
+	Add epic	Tāpiri epic
+	Add member	Tāpiri mema
+	Add member by email	Tāpiri mema mā te īmēra
+	Add sprint	Tāpiri sprint
+	Added {email}	Kua tāpirihia {email}
+	All epics	Ngā epic katoa
+	All work	Ngā mahi katoa
+	Already have an account?	Kei a koe kē tētahi pūkete?
+	Assignee	Kua tohaina ki
+	Attachments	Ngā āpiti
+	Average points delivered in completed sprints	Toharite o ngā points kua tukuna i ngā sprint kua oti
+	Back to pages	Hoki ki ngā whārangi
+	Back to space overview	Hoki ki te tirohanga whānui o te wāhi
+	Back to spaces	Hoki ki ngā wāhi
+	Backlog	Backlog
+	Backlog is empty	Kāore he mea i te backlog
+	Board	Papa
+	Burndown	Burndown
+	Card deleted	Kua mukua te kāri
+	Card title…	Taitara kāri…
+	Cards done in this sprint	Ngā kāri kua oti i tēnei sprint
+	Checklist	Rārangi arowhai
+	Complete sprint	Whakaoti sprint
+	Complete {name}	Whakaoti {name}
+	Completed	Kua oti
+	Copy your new token now — it won't be shown again:	Tāruahia tō tohu hou ināianei — e kore e whakaaturia anō:
+	Create a page	Hanga whārangi
+	Create a password	Hanga kupuhipa
+	Create a space	Hanga wāhi
+	Create account & join	Hanga pūkete & uru
+	Create an organisation	Hanga whakahaere
+	Create page	Hanga i te whārangi
+	Create team	Hanga tīma
+	Create token	Hanga tohu
+	Create workspace	Hanga wāhi mahi
+	Create your first space	Hangaia tō wāhi tuatahi
+	Create your first space to start a board and shared docs.	Hangaia tō wāhi tuatahi hei tīmata i tētahi papa me ngā tuhinga tiritahi.
+	Create your organisation	Hangaia tō whakahaere
+	Created team “{name}”	Kua hangaia te tīma “{name}”
+	Created “{name}”	Kua hangaia “{name}”
+	Created “{title}”	Kua hangaia “{title}”
+	Current	Onāianei
+	Current sprint	Sprint onāianei
+	Data export	Kaweake raraunga
+	Delete attachment	Muku āpiti
+	Delete card	Muku kāri
+	Delete epic	Muku epic
+	Delete space	Muku wāhi
+	Delete sprint	Muku sprint
+	Delete team	Muku tīma
+	Deleted “{name}”	Kua mukua “{name}”
+	Deleted “{title}”	Kua mukua “{title}”
+	Doing	E mahia ana
+	Download your organisation's content as JSON — no lock-in, ever.	Tikiakehia ngā kai o tō whakahaere hei JSON — kāore he herenga, ake ake.
+	Drag cards in to plan the sprint	Tōia ngā kāri ki roto hei whakamahere i te sprint
+	Drop cards here	Tukua ngā kāri ki konei
+	Due date	Rā tika
+	Email settings	Tautuhinga īmēra
+	Email settings saved	Kua tiakina ngā tautuhinga īmēra
+	End date	Rā mutunga
+	Epic	Epic
+	Epic created	Kua hangaia te epic
+	Epic deleted	Kua mukua te epic
+	Epics	Epics
+	Estimate (points)	Whakatau tata (points)
+	Export all data (JSON)	Kaweake i ngā raraunga katoa (JSON)
+	File too large.	He rahi rawa te kōnae.
+	Go to all spaces	Haere ki ngā wāhi katoa
+	Grant	Tuku
+	Group cards into swimlanes by epic	Whakarōpūhia ngā kāri ki ngā ara kauhoe mā te epic
+	Has a description	He whakaahuatanga tōna
+	Invitation sent to {email}	Kua tukuna te pōwhiri ki {email}
+	Invitation sent to {email}.	Kua tukuna te pōwhiri ki {email}.
+	Invitation unavailable	Kāore e wātea te pōwhiri
+	Invitations	Ngā pōwhiri
+	Invite by email	Pōwhiri mā te īmēra
+	Invite someone who doesn't have an account yet — they'll get an email with a link to join.	Pōwhiritia tētahi kāore anō he pūkete — ka whiwhi rātou i tētahi īmēra me te hononga hei uru.
+	Invited as	I pōwhiritia hei
+	Join	Uru
+	Join {org}	Uru ki {org}
+	Keep them in this sprint	Waiho rātou ki tēnei sprint
+	Label text (optional)…	Kuputuhi tapanga (kōwhiringa)…
+	Loading invitation…	E uta ana i te pōwhiri…
+	Log in to your workspace.	Takiuru ki tō wāhi mahi.
+	Make open	Whakatuwhera
+	Make private	Whakatūmataiti
+	Make public	Whakatūmatanui
+	Make restricted	Whakawhāiti
+	Members	Ngā mema
+	Members of	Ngā mema o
+	Members, teams, access tokens, and organisation preferences.	Ngā mema, ngā tīma, ngā tohu urunga, me ngā manakohanga o te whakahaere.
+	Move to	Neke ki
+	Move to next sprint	Neke ki te sprint e whai ake nei
+	Move to the backlog	Neke ki te backlog
+	New epic name…	Ingoa epic hou…
+	New page	Whārangi hou
+	New space	Wāhi hou
+	New sprint name…	Ingoa sprint hou…
+	New team name…	Ingoa tīma hou…
+	New to plan0?	Hou ki plan0?
+	New token name	Ingoa tohu hou
+	No activity yet — the chart fills in as cards move during the sprint.	Kāore anō he mahi — ka whakakīia te tūtohi i te nekehanga o ngā kāri i te sprint.
+	No attachments yet.	Kāore anō he āpiti.
+	No epic	Kāore he epic
+	No epics yet — add one to group cards by theme.	Kāore anō he epic — tāpirihia tētahi hei whakarōpū kāri mā te kaupapa.
+	No grants.	Kāore he tukunga.
+	No labels	Kāore he tapanga
+	No members.	Kāore he mema.
+	No pages yet	Kāore anō he whārangi
+	No pending invitations.	Kāore he pōwhiri e tatari ana.
+	No spaces yet	Kāore anō he wāhi
+	No sprints yet — this space runs as plain kanban.	Kāore anō he sprint — ka rere tēnei wāhi hei kanban noa.
+	No teams yet.	Kāore anō he tīma.
+	No tokens yet.	Kāore anō he tohu.
+	Only org admins and invited people can see this space.	Ko ngā kaiwhakahaere whakahaere me ngā tāngata i pōwhiritia anake e kite i tēnei wāhi.
+	Only people granted access and space managers can see this page.	Ko ngā tāngata kua tukuna te urunga me ngā kaiwhakahaere wāhi anake e kite i tēnei whārangi.
+	Open board	Huaki papa
+	Open this epic on the board	Huaki i tēnei epic ki te papa
+	Open this sprint on the board	Huaki i tēnei sprint ki te papa
+	Open to everyone in your organisation.	Tuwhera ki te katoa i tō whakahaere.
+	Org name	Ingoa whakahaere
+	Page is now private	Kua tūmataiti te whārangi ināianei
+	Page is now public	Kua tūmatanui te whārangi ināianei
+	Page saved	Kua tiakina te whārangi
+	Page title	Taitara whārangi
+	Pages are shared documents — notes, plans, proposals.	He tuhinga tiritahi ngā whārangi — ngā tuhipoka, ngā mahere, ngā marohi.
+	Personal tokens for scripts and integrations. Send as	Ngā tohu whaiaro mō ngā tuhiwaehere me ngā whakauru. Tukua hei
+	Planning & collaboration for mission-driven teams	Whakamaheretanga & mahi tahi mō ngā tīma e ārahina ana e te whāinga
+	Points	Points
+	Private	Tūmataiti
+	Remove from team	Tango mai i te tīma
+	Remove item	Tango tūemi
+	Remove label	Tango tapanga
+	Reply-to address	Wāhitau whakautu
+	Restricted	Kua whāitihia
+	Revoke token	Whakakore tohu
+	Role	Tūranga
+	Rolls up into a programme	Ka kohi ki tētahi hōtaka
+	Saved.	Kua tiakina.
+	Search pages…	Rapu whārangi…
+	Search results	Ngā hua rapu
+	Select…	Tīpako…
+	Send invite	Tuku pōwhiri
+	Send test email	Tuku īmēra whakamātau
+	Sender display name	Ingoa whakaatu kaituku
+	Sent from	I tukuna mai i
+	Set up a workspace for your team in seconds.	Whakaritea he wāhi mahi mō tō tīma i roto i ngā hēkona.
+	Signed in	Kua takiuru
+	Slug	Slug
+	Space is now open	Kua tuwhera te wāhi ināianei
+	Space is now restricted	Kua whāitihia te wāhi ināianei
+	Spaces	Ngā wāhi
+	Sprint	Sprint
+	Sprint completed	Kua oti te sprint
+	Sprint completed · next sprint started	Kua oti te sprint · kua tīmata te sprint e whai ake nei
+	Sprint created	Kua hangaia te sprint
+	Sprint deleted	Kua mukua te sprint
+	Sprint history	Hītori sprint
+	Sprints	Sprints
+	Start date	Rā tīmata
+	Start from a template — it seeds starter pages for you:	Tīmata mai i tētahi tātauira — ka whakatō i ngā whārangi tīmata māu:
+	Start the next sprint	Tīmata i te sprint e whai ake nei
+	Story points done / committed	Story points kua oti / kua herea
+	Swimlanes	Ngā ara kauhoe
+	Team	Tīma
+	Teams	Ngā tīma
+	Test email sent to {email}	Kua tukuna te īmēra whakamātau ki {email}
+	Test email sent to {email}.	Kua tukuna te īmēra whakamātau ki {email}.
+	The {n} open card will carry into	Ka kawea te {n} kāri tuwhera ki
+	The {n} open cards will carry into	Ka kawea te {n} kāri tuwhera ki
+	This invitation link is invalid, expired, or already used.	He muhu tēnei hononga pōwhiri, kua pau, kua whakamahia kē rānei.
+	To do	Hei mahi
+	Token copied to clipboard	Kua tāruahia te tohu ki te papatope
+	Token revoked	Kua whakakorea te tohu
+	Token “{name}” created	Kua hangaia te tohu “{name}”
+	Upcoming	E tū mai nei
+	Upload failed ({status}).	I rahua te tukuatu ({status}).
+	Welcome back	Nau mai anō
+	Your password	Tō kupuhipa
+	_This page is empty._	_He wātea tēnei whārangi._
+	a space	he wāhi
+	admin	kaiwhakahaere
+	backlog	backlog
+	cards	kāri
+	created	kua hangaia
+	delivered	kua tukuna
+	done	kua oti
+	e.g. Fundraising	hei tauira: Kohi pūtea
+	e.g. Q1 plan	hei tauira: mahere Q1
+	end	mutunga
+	ended {n}d ago	i mutu {n}d ki muri
+	ends today	ka mutu i tēnei rā
+	epics	epics
+	from {date}	mai i {date}
+	fundraising	kohi pūtea
+	in	kei
+	in backlog	kei te backlog
+	member	mema
+	no dates	kāore he rā
+	no programme	kāore he hōtaka
+	pending	e tatari ana
+	points	points
+	pts	pts
+	remove	tango
+	revoke	whakakore
+	scope	whānui
+	sprint	sprint
+	sprints	sprints
+	start	tīmata
+	still open.	e tuwhera tonu ana.
+	tenant {id}…	kainoho {id}…
+	the next sprint	te sprint e whai ake nei
+	until {date}	tae noa ki {date}
+	velocity ~{avg} {unit}/sprint	tere ~{avg} {unit}/sprint
+	velocity ~{n} pts	tere ~{n} pts
+	{done} done · {doing} in progress · {todo} to do	{done} kua oti · {doing} e haere ana · {todo} hei mahi
+	{label} priority	whakaarotau {label}
+	{n} card	{n} kāri
+	{n} card → {where}	{n} kāri → {where}
+	{n} cards	{n} kāri
+	{n} cards → {where}	{n} kāri → {where}
+	{n} day left	{n} rā e toe ana
+	{n} days left	{n} rā e toe ana
+	{n} epic	{n} epic
+	{n} epics	{n} epics
+	{n} selected	{n} kua tīpakohia
+	— no other sprint yet	— kāore anō he sprint kē
+	…or start from blank:	…tīmata rānei mai i te kore:
