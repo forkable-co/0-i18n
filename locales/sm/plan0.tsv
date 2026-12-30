@@ -1,0 +1,263 @@
+# Gagana Sāmoa (sm) interface catalog for plan0.
+# context <TAB> English source <TAB> translation
+# Clean room: every entry written from the plain meaning of the English in
+# ordinary computing vocabulary; no other product's localisation was consulted.
+# NB: machine-assisted FIRST PASS — listed in drafts/sm/ pending fluent review.
+	Roadmap	Ta'iala
+	New programme	Polokalame fou
+	Programmes group work across spaces. Link epics to a programme from a board's Epics panel to see them roll up here.	E fa'apotopoto e polokalame galuega i nofoaga eseese. Fa'afeso'ota'i epics i se polokalame mai le panela Epics o se laupapa e va'ai ai i le aoaoga iinei.
+	Programme name…	Igoa o le polokalame…
+	No programmes yet.	E le'i i ai ni polokalame.
+	Create one to roll up epics across your spaces.	Fatu se tasi e aoao ai epics i ou nofoaga.
+	Delete programme	Tape le polokalame
+	Planned	Ua fuafuaina
+	Active	Galue
+	{done}/{total} cards	{done}/{total} kata
+	No epics linked yet.	E le'i fa'afeso'ota'ia ni epics.
+	Programme created	Ua fatu le polokalame
+	Programme deleted	Ua tape le polokalame
+@plural	{n} epic|{n} epics	{n} epic|{n} epic
+@plural	{n} card|{n} cards	{n} kata|{n} kata
+@plural	{n} day left|{n} days left	{n} aso o totoe|{n} aso o totoe
+@plural	{n} card → {where}|{n} cards → {where}	{n} kata → {where}|{n} kata → {where}
+@plural	The {n} open card will carry into|The {n} open cards will carry into	O le {n} kata tatala o le a ave i|O le {n} kata tatala o le a ave i
+	 (active)	 (galue)
+	 · expires {date}	 · muta {date}
+	 · last used {date}	 · fa'aaoga mulimuli {date}
+	 · never used	 · e le'i fa'aaogaina lava
+	(set by the instance admin). Your organisation can customise the display name and reply-to.	(fa'atulaga e le pule o le instance). E mafai e lau fa'alāpotopotoga ona fetu'una'i le igoa fa'aali ma le tali-atu.
+	. They act as you, with your permissions.	. Latou te galulue e pei o oe, ma au fa'atagaga.
+	A space per team or initiative — each has a kanban board and shared documents.	E tasi le nofoaga mo le 'au po'o le fa'atinoga — e iai i tema ta'itasi se laupapa kanban ma pepa fa'asoa.
+	API tokens	Faailoga API
+	Add a card	Fa'aopoopo se kata
+	Add a comment…	Fa'aopoopo se fa'amatalaga…
+	Add a description…	Fa'aopoopo se fa'amatalaga…
+	Add an item…	Fa'aopoopo se mea…
+	Add epic	Fa'aopoopo epic
+	Add member	Fa'aopoopo sui
+	Add member by email	Fa'aopoopo sui e ala i le imeli
+	Add sprint	Fa'aopoopo sprint
+	Added {email}	Ua fa'aopoopo {email}
+	All epics	Epics uma
+	All work	Galuega uma
+	Already have an account?	Ua uma ona iai sau fa'amaumauga?
+	Assignee	Ua tofia i ai
+	Attachments	Fa'apipi'iga
+	Average points delivered in completed sprints	Averesi o points ua maua i sprints ua māe'a
+	Back to pages	Toe fo'i i itūlau
+	Back to space overview	Toe fo'i i le aotelega o le nofoaga
+	Back to spaces	Toe fo'i i nofoaga
+	Backlog	Backlog
+	Backlog is empty	Ua gaogao le backlog
+	Board	Laupapa
+	Burndown	Burndown
+	Card deleted	Ua tape le kata
+	Card title…	Ulutala o le kata…
+	Cards done in this sprint	Kata ua māe'a i lenei sprint
+	Checklist	Lisi siaki
+	Complete sprint	Fa'amae'a le sprint
+	Complete {name}	Fa'amae'a {name}
+	Completed	Ua māe'a
+	Copy your new token now — it won't be shown again:	Kopi lau faailoga fou nei — o le a le toe fa'aalia:
+	Create a page	Fatu se itūlau
+	Create a password	Fatu se upu fa'ataga
+	Create a space	Fatu se nofoaga
+	Create account & join	Fatu fa'amaumauga & auai
+	Create an organisation	Fatu se fa'alāpotopotoga
+	Create page	Fatu itūlau
+	Create team	Fatu 'au
+	Create token	Fatu faailoga
+	Create workspace	Fatu nofoaga galue
+	Create your first space	Fatu lau uluai nofoaga
+	Create your first space to start a board and shared docs.	Fatu lau uluai nofoaga e amata ai se laupapa ma pepa fa'asoa.
+	Create your organisation	Fatu lau fa'alāpotopotoga
+	Created team “{name}”	Ua fatu le 'au “{name}”
+	Created “{name}”	Ua fatu “{name}”
+	Created “{title}”	Ua fatu “{title}”
+	Current	O lo'o iai nei
+	Current sprint	Sprint o lo'o iai nei
+	Data export	Fa'aulufale i fafo o fa'amaumauga
+	Delete attachment	Tape le fa'apipi'iga
+	Delete card	Tape le kata
+	Delete epic	Tape le epic
+	Delete space	Tape le nofoaga
+	Delete sprint	Tape le sprint
+	Delete team	Tape le 'au
+	Deleted “{name}”	Ua tape “{name}”
+	Deleted “{title}”	Ua tape “{title}”
+	Doing	O lo'o faia
+	Download your organisation's content as JSON — no lock-in, ever.	Sii ifo mea o lau fa'alāpotopotoga e pei o le JSON — e leai se loka, lava.
+	Drag cards in to plan the sprint	Toso kata i totonu e fuafua ai le sprint
+	Drop cards here	Tu'u kata iinei
+	Due date	Aso fa'atulaga
+	Email settings	Fa'atulagaga o le imeli
+	Email settings saved	Ua fa'asao fa'atulagaga o le imeli
+	End date	Aso fa'ai'u
+	Epic	Epic
+	Epic created	Ua fatu le epic
+	Epic deleted	Ua tape le epic
+	Epics	Epics
+	Estimate (points)	Fua fa'atatau (points)
+	Export all data (JSON)	Fa'aulufale i fafo fa'amaumauga uma (JSON)
+	File too large.	Ua lāpo'a tele le faila.
+	Go to all spaces	Alu i nofoaga uma
+	Grant	Tu'u avanoa
+	Group cards into swimlanes by epic	Fa'avasega kata i swimlanes e ala i le epic
+	Has a description	E iai se fa'amatalaga
+	Invitation sent to {email}	Ua lafo le vala'aulia i {email}
+	Invitation sent to {email}.	Ua lafo le vala'aulia i {email}.
+	Invitation unavailable	E le maua le vala'aulia
+	Invitations	Vala'aulia
+	Invite by email	Vala'aulia e ala i le imeli
+	Invite someone who doesn't have an account yet — they'll get an email with a link to join.	Vala'aulia se tasi e le'i i ai sana fa'amaumauga — o le a maua se imeli ma se so'otaga e auai ai.
+	Invited as	Vala'aulia e avea ma
+	Join	Auai
+	Join {org}	Auai i {org}
+	Keep them in this sprint	Taofi i latou i lenei sprint
+	Label text (optional)…	Tusitusiga o le fa'ailoga (filifili)…
+	Loading invitation…	Utaina le vala'aulia…
+	Log in to your workspace.	Ulufale i lou nofoaga galue.
+	Make open	Fai ia tatala
+	Make private	Fai ia tuma'oti
+	Make public	Fai ia fa'alaua'itele
+	Make restricted	Fai ia fa'atapula'aina
+	Members	Sui
+	Members of	Sui o
+	Members, teams, access tokens, and organisation preferences.	Sui, 'au, faailoga avanoa, ma mea e fiafia i ai le fa'alāpotopotoga.
+	Move to	Si'i i
+	Move to next sprint	Si'i i le isi sprint
+	Move to the backlog	Si'i i le backlog
+	New epic name…	Igoa o le epic fou…
+	New page	Itūlau fou
+	New space	Nofoaga fou
+	New sprint name…	Igoa o le sprint fou…
+	New team name…	Igoa o le 'au fou…
+	New to plan0?	Fou i le plan0?
+	New token name	Igoa o le faailoga fou
+	No activity yet — the chart fills in as cards move during the sprint.	E le'i i ai ni gāoioiga — e fa'atumu le siata pe a si'itia kata i le sprint.
+	No attachments yet.	E le'i i ai ni fa'apipi'iga.
+	No epic	Leai se epic
+	No epics yet — add one to group cards by theme.	E le'i i ai ni epics — fa'aopoopo se tasi e fa'avasega ai kata i autū.
+	No grants.	Leai ni avanoa ua tu'uina.
+	No labels	Leai ni fa'ailoga
+	No members.	Leai ni sui.
+	No pages yet	E le'i i ai ni itūlau
+	No pending invitations.	Leai ni vala'aulia o lo'o fa'atali.
+	No spaces yet	E le'i i ai ni nofoaga
+	No sprints yet — this space runs as plain kanban.	E le'i i ai ni sprints — e fa'agaoioi lenei nofoaga e pei o se kanban masani.
+	No teams yet.	E le'i i ai ni 'au.
+	No tokens yet.	E le'i i ai ni faailoga.
+	Only org admins and invited people can see this space.	E na'o pule o le fa'alāpotopotoga ma tagata ua vala'aulia e mafai ona va'ai i lenei nofoaga.
+	Only people granted access and space managers can see this page.	E na'o tagata ua tu'uina le avanoa ma pule o le nofoaga e mafai ona va'ai i lenei itūlau.
+	Open board	Tatala le laupapa
+	Open this epic on the board	Tatala lenei epic i le laupapa
+	Open this sprint on the board	Tatala lenei sprint i le laupapa
+	Open to everyone in your organisation.	Tatala i tagata uma i lau fa'alāpotopotoga.
+	Org name	Igoa o le fa'alāpotopotoga
+	Page is now private	Ua tuma'oti nei le itūlau
+	Page is now public	Ua fa'alaua'itele nei le itūlau
+	Page saved	Ua fa'asao le itūlau
+	Page title	Ulutala o le itūlau
+	Pages are shared documents — notes, plans, proposals.	O itūlau o ni pepa fa'asoa — fa'amaumauga, fuafuaga, talosaga.
+	Personal tokens for scripts and integrations. Send as	Faailoga patino mo scripts ma tu'ufa'atasiga. Lafo e pei o
+	Planning & collaboration for mission-driven teams	Fuafuaga & galulue fa'atasi mo 'au e fa'agaoioia e misiona
+	Points	Points
+	Private	Tuma'oti
+	Remove from team	Aveese mai le 'au
+	Remove item	Aveese le mea
+	Remove label	Aveese le fa'ailoga
+	Reply-to address	Tuatusi tali-atu
+	Restricted	Ua fa'atapula'aina
+	Revoke token	Aveese le faailoga
+	Role	Matafaioi
+	Rolls up into a programme	E aoao i se polokalame
+	Saved.	Ua fa'asao.
+	Search pages…	Su'e itūlau…
+	Search results	Fa'ai'uga o le su'esu'ega
+	Select…	Filifili…
+	Send invite	Lafo le vala'aulia
+	Send test email	Lafo se imeli fa'ata'ita'i
+	Sender display name	Igoa fa'aali o lē na lafo
+	Sent from	Lafo mai
+	Set up a workspace for your team in seconds.	Fa'atūina se nofoaga galue mo lau 'au i ni nai sekone.
+	Signed in	Ua saini mai
+	Slug	Slug
+	Space is now open	Ua tatala nei le nofoaga
+	Space is now restricted	Ua fa'atapula'aina nei le nofoaga
+	Spaces	Nofoaga
+	Sprint	Sprint
+	Sprint completed	Ua māe'a le sprint
+	Sprint completed · next sprint started	Ua māe'a le sprint · ua amata le isi sprint
+	Sprint created	Ua fatu le sprint
+	Sprint deleted	Ua tape le sprint
+	Sprint history	Tala fa'asolopito o le sprint
+	Sprints	Sprints
+	Start date	Aso amata
+	Start from a template — it seeds starter pages for you:	Amata mai se fa'ata'ita'iga — e saito ai ni itūlau amata mo oe:
+	Start the next sprint	Amata le isi sprint
+	Story points done / committed	Story points ua māe'a / ua tu'uto
+	Swimlanes	Swimlanes
+	Team	'Au
+	Teams	'Au
+	Test email sent to {email}	Ua lafo le imeli fa'ata'ita'i i {email}
+	Test email sent to {email}.	Ua lafo le imeli fa'ata'ita'i i {email}.
+	The {n} open card will carry into	O le {n} kata tatala o le a ave i
+	The {n} open cards will carry into	O le {n} kata tatala o le a ave i
+	This invitation link is invalid, expired, or already used.	Ua lē aoga, ua muta, pe ua uma ona fa'aaoga lenei so'otaga vala'aulia.
+	To do	E fai
+	Token copied to clipboard	Ua kopi le faailoga i le laupepa
+	Token revoked	Ua aveese le faailoga
+	Token “{name}” created	Ua fatu le faailoga “{name}”
+	Upcoming	Lumana'i
+	Upload failed ({status}).	Ua lē manuia le fa'apipi'i ({status}).
+	Welcome back	Afio mai
+	Your password	Lau upu fa'ataga
+	_This page is empty._	_Ua gaogao lenei itūlau._
+	a space	se nofoaga
+	admin	pule
+	backlog	backlog
+	cards	kata
+	created	ua fatu
+	delivered	ua tu'uina
+	done	ua māe'a
+	e.g. Fundraising	fa'ata'ita'iga: Su'e tupe
+	e.g. Q1 plan	fa'ata'ita'iga: fuafuaga Q1
+	end	fa'ai'u
+	ended {n}d ago	na muta {n}d talu ai
+	ends today	muta i le aso nei
+	epics	epics
+	from {date}	mai {date}
+	fundraising	su'e tupe
+	in	i
+	in backlog	i le backlog
+	member	sui
+	no dates	leai ni aso
+	no programme	leai se polokalame
+	pending	fa'atali
+	points	points
+	pts	pts
+	remove	aveese
+	revoke	aveese
+	scope	lautele
+	sprint	sprint
+	sprints	sprints
+	start	amata
+	still open.	o lo'o tatala pea.
+	tenant {id}…	tenant {id}…
+	the next sprint	le isi sprint
+	until {date}	se'ia o'o {date}
+	velocity ~{avg} {unit}/sprint	saoasaoa ~{avg} {unit}/sprint
+	velocity ~{n} pts	saoasaoa ~{n} pts
+	{done} done · {doing} in progress · {todo} to do	{done} ua māe'a · {doing} o lo'o faia · {todo} e fai
+	{label} priority	fa'amuamua {label}
+	{n} card	{n} kata
+	{n} card → {where}	{n} kata → {where}
+	{n} cards	{n} kata
+	{n} cards → {where}	{n} kata → {where}
+	{n} day left	{n} aso o totoe
+	{n} days left	{n} aso o totoe
+	{n} epic	{n} epic
+	{n} epics	{n} epics
+	{n} selected	{n} ua filifilia
+	— no other sprint yet	— e le'i i ai se isi sprint
+	…or start from blank:	…pe amata mai se avanoa gaogao:
