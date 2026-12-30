@@ -98,6 +98,31 @@
       "catalogs": { "fr/plan0": [["@msg", "Couldn't open {name}: {e}", "Impossible d'ouvrir {name} : {e}"]] },
       "call": { "fn": "t", "context": "@msg", "source": "Couldn't open {name}: {e}", "args": { "name": "notes.md", "e": "permission denied" } },
       "expected": "Impossible d'ouvrir notes.md : permission denied"
+    },
+    {
+      "name": "plural: Māori (mi) 2-form, identical forms are drift-free at count 1 (one|other, same text)",
+      "_note": "mi is CLDR 2-form (one, other), but the pinned Rust runtime's ICU4X data selects 'other' at n=1 while TS Intl selects 'one'. Until the runtimes agree (bump OLIBS_REV to current ICU4X), Polynesian 2-form plurals MUST use identical forms so the selected category cannot change the output. This case pins that guarantee: both runtimes return the same string regardless of which form they pick. See docs/catalog-format.md (Polynesian note).",
+      "locale": "mi",
+      "app": "plan0",
+      "catalogs": { "mi/common": [["@plural", "{n} day|{n} days", "{n} rā|{n} rā"]] },
+      "call": { "fn": "tn", "source": "{n} day|{n} days", "count": 1, "args": { "n": 1 } },
+      "expected": "1 rā"
+    },
+    {
+      "name": "plural: Māori (mi) identical forms are drift-free at count 5",
+      "locale": "mi",
+      "app": "plan0",
+      "catalogs": { "mi/common": [["@plural", "{n} day|{n} days", "{n} rā|{n} rā"]] },
+      "call": { "fn": "tn", "source": "{n} day|{n} days", "count": 5, "args": { "n": 5 } },
+      "expected": "5 rā"
+    },
+    {
+      "name": "plural: Tongan (to) single 'other' form collapses every count — 1-form",
+      "locale": "to",
+      "app": "plan0",
+      "catalogs": { "to/common": [["@plural", "{n} item|{n} items", "{n}·ONLY"]] },
+      "call": { "fn": "tn", "source": "{n} item|{n} items", "count": 1, "args": { "n": 1 } },
+      "expected": "1·ONLY"
     }
   ]
 }

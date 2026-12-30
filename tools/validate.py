@@ -22,8 +22,9 @@ DRAFTS = os.path.join(ROOT, "drafts")
 # Full CLDR cardinal category counts (docs/catalog-format.md) — matches
 # Intl.PluralRules(locale).resolvedOptions().pluralCategories. French is 3 (one, many, other).
 # Extend as locales are added; an unknown locale skips the @plural form-count check.
-PLURAL_FORMS = {"ja": 1, "zh": 1, "ko": 1, "vi": 1, "th": 1,
+PLURAL_FORMS = {"ja": 1, "zh": 1, "ko": 1, "vi": 1, "th": 1, "to": 1,
                 "en": 2, "de": 2, "es": 2, "it": 2, "nl": 2, "pt": 2,
+                "mi": 2, "sm": 2, "fj": 2, "haw": 2, "ty": 2, "gil": 2,
                 "fr": 3,
                 "ru": 4, "pl": 4, "uk": 4,
                 "ar": 6}

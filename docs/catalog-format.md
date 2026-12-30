@@ -61,6 +61,15 @@ Both runtimes select the form with CLDR plural rules — `Intl.PluralRules` (TS)
 both tracking current CLDR — so a given count picks the same form in both (French `1 000 000` is
 `many`, not `other`). The `conformance/` suite asserts this.
 
+> **Polynesian two-form languages (`mi`, `sm`, `fj`, `haw`, `ty`, `gil`) — identical forms only, for now.**
+> CLDR gives these two cardinal categories (`one, other`), and the TS runtime (`Intl`) follows it.
+> The **Rust runtime's currently pinned ICU4X data selects `other` for every count** (including 1)
+> for these languages, so a `@plural` row whose `one` and `other` forms **differ** would render
+> differently on a Rust surface than on the web. Until the Rust pin (`conformance/runtime-revs.env`
+> `OLIBS_REV`) is bumped to an ICU4X that carries their `one` rule, **write both forms identically**
+> — which is also the natural Polynesian rendering, since the noun is not inflected for number and
+> the count sits in the numeral (`{n} rā`). The conformance suite pins this drift-free guarantee.
+
 ## Locales and files
 
 - Locale directories are lowercase BCP 47: `fr`, `pt-br`, `zh-hans`, `sr-latn`.
