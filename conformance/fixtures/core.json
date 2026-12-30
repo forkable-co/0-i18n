@@ -100,21 +100,29 @@
       "expected": "Impossible d'ouvrir notes.md : permission denied"
     },
     {
-      "name": "plural: Māori (mi) 2-form, identical forms are drift-free at count 1 (one|other, same text)",
-      "_note": "mi is CLDR 2-form (one, other), but the pinned Rust runtime's ICU4X data selects 'other' at n=1 while TS Intl selects 'one'. Until the runtimes agree (bump OLIBS_REV to current ICU4X), Polynesian 2-form plurals MUST use identical forms so the selected category cannot change the output. This case pins that guarantee: both runtimes return the same string regardless of which form they pick. See docs/catalog-format.md (Polynesian note).",
+      "name": "plural: Māori (mi) 'one' form at count 1 — 2-form one|other, distinct forms agree",
+      "_note": "mi (and sm, fj, haw, ty, gil) are CLDR 2-form (one, other) with 'one' at n==1. icu4x 2.x lacks that rule; zero-i18n applies it explicitly (0-libs #32) so the Rust runtime matches TS Intl. This case asserts both runtimes now select the SAME, distinct form.",
       "locale": "mi",
       "app": "plan0",
-      "catalogs": { "mi/common": [["@plural", "{n} day|{n} days", "{n} rā|{n} rā"]] },
+      "catalogs": { "mi/common": [["@plural", "{n} day|{n} days", "{n} rā (one)|{n} rā (other)"]] },
       "call": { "fn": "tn", "source": "{n} day|{n} days", "count": 1, "args": { "n": 1 } },
-      "expected": "1 rā"
+      "expected": "1 rā (one)"
     },
     {
-      "name": "plural: Māori (mi) identical forms are drift-free at count 5",
+      "name": "plural: Māori (mi) 'other' form at count 5",
       "locale": "mi",
       "app": "plan0",
-      "catalogs": { "mi/common": [["@plural", "{n} day|{n} days", "{n} rā|{n} rā"]] },
+      "catalogs": { "mi/common": [["@plural", "{n} day|{n} days", "{n} rā (one)|{n} rā (other)"]] },
       "call": { "fn": "tn", "source": "{n} day|{n} days", "count": 5, "args": { "n": 5 } },
-      "expected": "5 rā"
+      "expected": "5 rā (other)"
+    },
+    {
+      "name": "plural: Samoan (sm) 'one' form at count 1 — same 2-form rule as mi",
+      "locale": "sm",
+      "app": "plan0",
+      "catalogs": { "sm/common": [["@plural", "{n} day|{n} days", "{n} aso·ONE|{n} aso·OTHER"]] },
+      "call": { "fn": "tn", "source": "{n} day|{n} days", "count": 1, "args": { "n": 1 } },
+      "expected": "1 aso·ONE"
     },
     {
       "name": "plural: Tongan (to) single 'other' form collapses every count — 1-form",
