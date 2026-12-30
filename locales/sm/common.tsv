@@ -1,0 +1,174 @@
+# Gagana Sāmoa (sm) interface catalog — strings shared across the 0 suite.
+# context <TAB> English source <TAB> translation
+# Clean room: every entry written from the plain meaning of the English in
+# ordinary computing vocabulary; no other product's localisation was consulted.
+# NB: machine-assisted FIRST PASS — every row is listed in drafts/sm/ pending
+# review by a fluent Gagana Sāmoa speaker before it is treated as authoritative.
+@id	language.name	Gagana Sāmoa
+	Save	Fa'asao
+	Cancel	Fa'alēaogā
+	Create	Fatu
+	Add	Fa'aopoopo
+	Edit	Fa'asa'o
+	Delete	Tape
+	Remove	Aveese
+	Copy	Kopi
+	Close	Tapuni
+	Open	Tatala
+	Open {name}	Tatala {name}
+	Apply	Fa'aaogā
+	Clear	Fa'amamā
+	Select	Filifili
+	Share	Fa'asoa
+	Upload	Fa'apipi'i
+	Uploading…	Fa'apipi'i…
+	Loading…	Utaina…
+	Opening…	Tatala…
+	Saving…	Fa'asao…
+	Done	Ua māe'a
+	Undo	Toe fa'afo'i
+	Redo	Toe fai
+	Send	Lafo
+	Reply	Tali
+	Download	Sii ifo
+	Convert	Liua
+	Replace	Suitulia
+	Replace with	Suitulia i
+	Find	Su'e
+	Match case	Fetaui mataitusi
+	Go To	Alu i
+	Translate	Fa'aliliu
+	Compare	Fa'atusatusa
+	Review	Iloilo
+	Draw	Tusi ata
+	Rotate	Fa'ata'amilo
+	Split	Vaelua
+	Merge Cells	Tu'ufa'atasi sela
+	Zoom	Fa'alāpo'a
+	Zoom in	Fa'alāpo'a atili
+	Zoom out	Fa'aitiiti
+	Show	Fa'aali
+	Show Comments	Fa'aali fa'amatalaga
+	View	Va'ai
+	Protect	Puipui
+	Comment	Fa'amatalaga
+	Comments	Fa'amatalaga
+	New Comment	Fa'amatalaga fou
+	Delete comment	Tape le fa'amatalaga
+	No comments yet.	E le'i i ai ni fa'amatalaga.
+	Resolved	Ua fo'ia
+	Home	Fale
+	Info	Fa'amatalaga
+	File	Faila
+	Document	Pepa
+	Page	Itūlau
+	Pages	Itūlau
+	Page {n}	Itūlau {n}
+	New	Fou
+	New Window	Faamalama fou
+	Window	Faamalama
+	Recent	Talu ai nei
+	Browse your computer…	Su'e lau komepiuta…
+	Something went wrong	Sa i ai se mea sesē
+	Toggle theme	Sui le fa'ata'ita'iga
+	Insert	Fa'aofi
+	Format	Fa'atulaga
+	Formatting	Fa'atulagaina
+	Layout	Fa'atulaga
+	Orientation	Fa'asaga
+	Margins	Pito
+	Borders	Tuā'oi
+	Breaks	Vaega
+	Size	Lāpo'a
+	Font	Mataitusi
+	Fonts	Mataitusi
+	Font Color	Lanu mataitusi
+	Colors	Lanu
+	Colour	Lanu
+	Styles	Fa'atulaga
+	Themes	Fa'ata'ita'iga
+	Effects	A'afiaga
+	Shapes	Foliga
+	Pictures	Ata
+	Illustrations	Ata fa'ata'ita'i
+	Text	Tusitusiga
+	Text Box	Pusa tusitusiga
+	Symbol	Fa'ailoga
+	Symbols	Fa'ailoga
+	Table	Laulau
+	Tables	Laulau
+	Headings	Ulutala
+	Outline	Fa'avae
+	Bold	Mafiafia
+	Italic	Fa'ase'e
+	Strikethrough	Vaseina
+	Clipboard	Laupepa
+	Image	Ata
+	Link	So'otaga
+	Links	So'otaga
+	Header & Footer	Ulu ma le Vae
+	Page Setup	Fa'atulaga itūlau
+	Watermark	Fa'ailoga vai
+	Ink to Shape	Vaitusi i foliga
+	Selection Pane	Fa'amalama filifiliga
+	Alignment	Fa'alelei
+	Arrange	Fa'atulaga
+	Bring Forward	Aumai i luma
+	Send Backward	Lafo i tua
+	Normal	Masani
+	Proofing	Siaki sipela
+	Thesaurus	Lomifefiloi
+	Data	Fa'amaumauga
+	Changes	Suiga
+	Editing	Fa'asa'oina
+	Check Accessibility	Siaki avanoa
+	Accessibility	Avanoa
+	Advanced	Maualuga
+	Properties	Uiga
+	Access	Avanoa
+	Account	Fa'amaumauga
+	Organisation	Fa'alāpotopotoga
+	Person	Tagata
+	Your name	Lou igoa
+	Name	Igoa
+	Email	Imeli
+	Password	Upu fa'ataga
+	Sign in	Saini mai
+	Sign out	Saini ese
+	Sign up	Lesitala
+	Log in	Ulufale
+	Log out	Ulufafo
+	Have an account? Sign in	E iai sau fa'amaumauga? Saini mai
+	Can edit	E mafai ona fa'asa'o
+	Can view	E mafai ona va'ai
+	Status	Tūlaga
+	Priority	Fa'amuamua
+	Type	Ituaiga
+	None	Leai
+	(none)	(leai)
+	(untitled)	(leai se ulutala)
+	Draft	Fa'ata'ita'iga
+	Unassigned	E le'i tofia
+	High	Maualuga
+	Medium	Vaeluagalemū
+	Low	Maualalo
+	Urgent	Fa'anatinati
+	Labels	Igoa fa'ailoga
+	Description	Fa'amatalaga
+	Language	Gagana
+	Settings	Fa'atulagaga
+	Location	Nofoaga
+	Start	Āmata
+	End	Fa'ai'u
+	Today	Aso nei
+	Suite library (file0)	Faletusi suite (file0)
+	Save to suite	Fa'asao i le suite
+	Saved to the suite library.	Ua fa'asao i le faletusi suite.
+	Couldn't open that document from the suite library.	Sa le mafai ona tatala lena pepa mai le faletusi suite.
+	Couldn't save to the suite library.	Sa le mafai ona fa'asao i le faletusi suite.
+	You don't have permission to edit that document in the suite library.	E leai sau fa'atagaga e fa'asa'o ai lena pepa i le faletusi suite.
+	Share document	Fa'asoa le pepa
+	PDF	PDF
+	Word (.docx)	Word (.docx)
+	Plain text (.txt)	Tusitusiga manino (.txt)
+	Result title (optional)	Ulutala o le i'uga (filifili)
