@@ -1,0 +1,109 @@
+# Te reo Māori (mi) interface catalog for type0.
+# context <TAB> English source <TAB> translation
+# Clean room: every entry written from the plain meaning of the English in
+# ordinary computing vocabulary; no other product's localisation was consulted.
+# NB: machine-assisted FIRST PASS — listed in drafts/mi/ pending fluent review.
+	(no product)	(kāore he hua)
+	+ New	+ Hou
+	A token is required.	E hiahiatia ana he tohu.
+	Agent	Māngai
+	All products	Ngā hua katoa
+	All status	Ngā tūnga katoa
+	Any priority	Tētahi whakaarotau
+	Article title	Taitara tuhinga
+	Assign me	Tohaina ki ahau
+	Audit	Tātari
+	Audit log	Rārangi tātari
+	Avg first response	Toharite urupare tuatahi
+	Avg resolution	Toharite whakatau
+	By priority	Mā te whakaarotau
+	By product	Mā te hua
+	By status	Mā te tūnga
+	CSAT	CSAT
+	Can't reach the server.	Kāore e taea te toro atu ki te tūmau.
+	Category	Kāwai
+	Channel label	Tapanga hongere
+	Channels	Ngā hongere
+	Confirm delete	Whakaū muku
+	Contact	Whakapā
+	Couldn't load metrics.	Kāore i taea te uta i ngā ine.
+	Couldn't save the channel.	Kāore i taea te tiaki i te hongere.
+	Created · {days}d	I hangaia · {days}d
+	Critical	Taumaha rawa
+	Embed this tap with its token; conversations it opens are tagged	Whakauruhia tēnei tap me tōna tohu; ka tapaina ngā kōrerorero ka whakatuwheratia e ia
+	Every change, who made it, and when	Ia huringa, nā wai, ā, āhea
+	HMAC secret	Muna HMAC
+	HMAC secret (leave blank to keep)	Muna HMAC (waiho wātea kia mau ai)
+	Identity	Tuakiri
+	Identity required	E hiahiatia ana te tuakiri
+	Incidents detected from widget signals, grouped by route	Ngā aituā i kitea mai i ngā tohu widget, kua whakarōpūhia mā te ara
+	Include drafts	Whakaurua ngā tauira
+	Incoming	E tae mai ana
+	Intake taps — one per product surface.	Ngā tap whakauru — kotahi mō ia mata hua.
+	Internal	Ā-roto
+	Internal (agents)	Ā-roto (ngā māngai)
+	Invalid email or password.	He muhu te īmēra, te kupuhipa rānei.
+	Kind	Momo
+	Knowledge	Mātauranga
+	Last 30 days	Ngā rā 30 kua hipa
+	Last 7 days	Ngā rā 7 kua hipa
+	Last 90 days	Ngā rā 90 kua hipa
+	Loading conversations…	E uta ana i ngā kōrerorero…
+	Loading metrics…	E uta ana i ngā ine…
+	Messages · {days}d	Ngā karere · {days}d
+	No activity recorded yet.	Kāore anō he mahi kua tuhia.
+	No articles yet.	Kāore anō he tuhinga.
+	No channels yet.	Kāore anō he hongere.
+	No conversations match these filters.	Kāore he kōrerorero e hāngai ana ki ēnei tātari.
+	No data in this window.	Kāore he raraunga i tēnei matapihi.
+	No problems detected — all clear.	Kāore he raru i kitea — kua mārama katoa.
+	Not required	Kāore e hiahiatia
+	Nothing assigned.	Kāore he mea kua tohaina.
+	Open now	Tuwhera ināianei
+	Open per agent	Tuwhera mō ia māngai
+	Outgoing	E puta atu ana
+	Overview	Tirohanga whānui
+	Pending	E tatari ana
+	Problems	Ngā raru
+	Product	Hua
+	Public (widget)	Tūmatanui (widget)
+	Published	Kua whakaputaina
+	Queue	Rārangi tatari
+	Queue health and response performance	Te hauora o te rārangi tatari me te mahi urupare
+	Reopen	Huaki anō
+	Reply to {name}	Whakautu ki {name}
+	Resolve	Whakatau
+	Resolved · {days}d	Kua whakataua · {days}d
+	Route to team	Arataki ki te tīma
+	SLA response breached	Kua takahia te urupare SLA
+	Search articles…	Rapu tuhinga…
+	Search…	Rapu…
+	Select a channel, or create a new one.	Kōwhiria he hongere, hangaia rānei he mea hou.
+	Select a conversation	Kōwhiria he kōrerorero
+	Select an article, or create a new one.	Kōwhiria he tuhinga, hangaia rānei he mea hou.
+	Service token	Tohu ratonga
+	Sign in to the agent desk	Takiuru ki te papa māngai
+	Signing in…	E takiuru ana…
+	Snoozed	Kua whakamoea
+	That token already exists.	Kei te noho kētia tērā tohu.
+	Time window	Matapihi wā
+	Token	Tohu
+	Token (immutable)	Tohu (tē taea te huri)
+	Unrouted	Kāore i arahina
+	Verified only	Kua manatokona anake
+	Visibility	Kitenga
+	Warning	Whakatūpato
+	Web (widget)	Ipurangi (widget)
+	Write a reply…  (⌘/Ctrl + Enter to send)	Tuhia he whakautu…  (⌘/Ctrl + Enter hei tuku)
+	Write the article in Markdown…	Tuhia te tuhinga ki Markdown…
+	affected	kua pāngia
+	agent	māngai
+	ch_acme_web	ch_acme_web
+	e.g. Billing	hei tauira: Nama
+	events	ngā takahanga
+	in the queue.	kei te rārangi tatari.
+	no ratings	kāore he whakatauranga
+	optional	kōwhiringa
+	you@company.com	you@company.com
+	{count} open	{count} tuwhera
+	{satisfied}/{count} satisfied	{satisfied}/{count} makona

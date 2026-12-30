@@ -1,0 +1,31 @@
+# Gagana Sāmoa (sm) interface catalog for file0.
+# context <TAB> English source <TAB> translation
+# Clean room: every entry written from the plain meaning of the English in
+# ordinary computing vocabulary; no other product's localisation was consulted.
+# NB: machine-assisted FIRST PASS — listed in drafts/sm/ pending fluent review.
+	Access level	Tulaga avanoa
+	Choose a person…	Filifili se tagata…
+	Create store	Fatu le faleteu
+	Create your organisation's document store.	Fatu le faleteu pepa a lau fa'alāpotopotoga.
+	Delete "{title}"?	Tape "{title}"?
+	Delete document	Tape le pepa
+	Delete folder	Tape le fa'aputuga
+	Delete folder "{name}"? Anything inside moves to Home.	Tape le fa'aputuga "{name}"? O mea i totonu e si'i i le Fale.
+	Files	Faila
+	Folder name	Igoa o le fa'aputuga
+	Loading	Utaina
+	New folder	Fa'aputuga fou
+	New here? Create an organisation	Fou iinei? Fatu se fa'alāpotopotoga
+	No one has been added yet.	E le'i fa'aopoopoina se tasi.
+	Owner	Pule
+	People you add can reach everything inside this folder.	O tagata e te fa'aopoopoina e mafai ona latou maua mea uma i totonu o lenei fa'aputuga.
+	Please sign in again.	Fa'amolemole saini mai fo'i.
+	Remove access	Aveese le avanoa
+	Share folder	Fa'asoa le fa'aputuga
+	Share “{name}”	Fa'asoa “{name}”
+	Sign in to your document store.	Saini mai i lau faleteu pepa.
+	That email is already registered.	Ua uma ona resitala lena imeli.
+	This folder is empty. Create a folder or upload a file.	Ua gaogao lenei fa'aputuga. Fatu se fa'aputuga pe fa'apipi'i se faila.
+	Too many attempts — please wait and try again.	Ua tele naua taumafaiga — fa'amolemole fa'atali ma toe taumafai.
+	Wrong email or password.	Ua sese le imeli po'o le upu fa'ataga.
+	You don't have permission to do that.	E leai sau fa'atagaga e fai ai lena mea.

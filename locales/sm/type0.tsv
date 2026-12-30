@@ -1,0 +1,109 @@
+# Gagana Sāmoa (sm) interface catalog for type0.
+# context <TAB> English source <TAB> translation
+# Clean room: every entry written from the plain meaning of the English in
+# ordinary computing vocabulary; no other product's localisation was consulted.
+# NB: machine-assisted FIRST PASS — listed in drafts/sm/ pending fluent review.
+	(no product)	(leai se oloa)
+	+ New	+ Fou
+	A token is required.	E mana'omia se faailoga.
+	Agent	Sui galue
+	All products	Oloa uma
+	All status	Tūlaga uma
+	Any priority	So'o se fa'amuamua
+	Article title	Ulutala o le tala
+	Assign me	Tofia a'u
+	Audit	Su'etusi
+	Audit log	Fa'amaumauga su'etusi
+	Avg first response	Averesi tali muamua
+	Avg resolution	Averesi fo'ia
+	By priority	I le fa'amuamua
+	By product	I le oloa
+	By status	I le tūlaga
+	CSAT	CSAT
+	Can't reach the server.	E le mafai ona o'o atu i le server.
+	Category	Vaega
+	Channel label	Igoa o le ala
+	Channels	Ala
+	Confirm delete	Fa'amaonia le tape
+	Contact	Fa'afeso'ota'i
+	Couldn't load metrics.	Sa le mafai ona utaina fua.
+	Couldn't save the channel.	Sa le mafai ona fa'asao le ala.
+	Created · {days}d	Fatu · {days}d
+	Critical	Ogaoga tele
+	Embed this tap with its token; conversations it opens are tagged	Fa'apipi'i lenei tap ma lona faailoga; o talanoaga e tatala e fa'ailogaina
+	Every change, who made it, and when	Suiga uma, na faia e ai, ma afea
+	HMAC secret	Mea lilo HMAC
+	HMAC secret (leave blank to keep)	Mea lilo HMAC (tu'u avanoa e taofi ai)
+	Identity	Fa'asinomaga
+	Identity required	E mana'omia le fa'asinomaga
+	Incidents detected from widget signals, grouped by route	Fa'alavelave na maua mai fa'ailoga widget, vaevaeina i le auala
+	Include drafts	Aofia ai fa'ata'ita'iga
+	Incoming	O lo'o o'o mai
+	Intake taps — one per product surface.	Tap fa'aulu — e tasi i le itū oloa ta'itasi.
+	Internal	I totonu
+	Internal (agents)	I totonu (sui galue)
+	Invalid email or password.	E lē aoga le imeli po'o le upu fa'ataga.
+	Kind	Ituaiga
+	Knowledge	Poto
+	Last 30 days	Aso 30 talu ai
+	Last 7 days	Aso 7 talu ai
+	Last 90 days	Aso 90 talu ai
+	Loading conversations…	Utaina talanoaga…
+	Loading metrics…	Utaina fua…
+	Messages · {days}d	Fe'au · {days}d
+	No activity recorded yet.	E le'i fa'amauina se gāoioiga.
+	No articles yet.	E le'i i ai ni tala.
+	No channels yet.	E le'i i ai ni ala.
+	No conversations match these filters.	E leai ni talanoaga e fetaui ma nei faamama.
+	No data in this window.	E leai ni fa'amaumauga i lenei faamalama.
+	No problems detected — all clear.	E leai ni fa'afitauli na maua — manino uma.
+	Not required	E lē mana'omia
+	Nothing assigned.	E leai se mea na tofia.
+	Open now	Tatala nei
+	Open per agent	Tatala i le sui ta'itasi
+	Outgoing	O lo'o alu atu
+	Overview	Va'aiga aotele
+	Pending	Fa'atali
+	Problems	Fa'afitauli
+	Product	Oloa
+	Public (widget)	Lautele (widget)
+	Published	Ua lomia
+	Queue	Laina fa'atali
+	Queue health and response performance	Soifua maloloina o le laina fa'atali ma le fa'atinoga o tali
+	Reopen	Toe tatala
+	Reply to {name}	Tali atu i {name}
+	Resolve	Fo'ia
+	Resolved · {days}d	Ua fo'ia · {days}d
+	Route to team	Fa'asino i le 'au
+	SLA response breached	Ua solia le tali SLA
+	Search articles…	Su'e tala…
+	Search…	Su'e…
+	Select a channel, or create a new one.	Filifili se ala, pe fatu se tasi fou.
+	Select a conversation	Filifili se talanoaga
+	Select an article, or create a new one.	Filifili se tala, pe fatu se tasi fou.
+	Service token	Faailoga 'au'aunaga
+	Sign in to the agent desk	Saini mai i le ofisa sui galue
+	Signing in…	Saini mai…
+	Snoozed	Fa'amoe
+	That token already exists.	Ua uma ona iai lena faailoga.
+	Time window	Faamalama taimi
+	Token	Faailoga
+	Token (immutable)	Faailoga (e le mafai ona suia)
+	Unrouted	E le'i fa'asinoina
+	Verified only	Fa'amaonia na'o
+	Visibility	Va'aia
+	Warning	Lapata'iga
+	Web (widget)	Web (widget)
+	Write a reply…  (⌘/Ctrl + Enter to send)	Tusi se tali…  (⌘/Ctrl + Enter e lafo ai)
+	Write the article in Markdown…	Tusi le tala i le Markdown…
+	affected	aafia
+	agent	sui galue
+	ch_acme_web	ch_acme_web
+	e.g. Billing	fa'ata'ita'iga: Pili
+	events	mea tutupu
+	in the queue.	i le laina fa'atali.
+	no ratings	leai ni fa'ailoga
+	optional	filifili
+	you@company.com	you@company.com
+	{count} open	{count} tatala
+	{satisfied}/{count} satisfied	{satisfied}/{count} fiafia
