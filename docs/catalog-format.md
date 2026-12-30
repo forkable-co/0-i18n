@@ -61,14 +61,13 @@ Both runtimes select the form with CLDR plural rules — `Intl.PluralRules` (TS)
 both tracking current CLDR — so a given count picks the same form in both (French `1 000 000` is
 `many`, not `other`). The `conformance/` suite asserts this.
 
-> **Polynesian two-form languages (`mi`, `sm`, `fj`, `haw`, `ty`, `gil`) — identical forms only, for now.**
-> CLDR gives these two cardinal categories (`one, other`), and the TS runtime (`Intl`) follows it.
-> The **Rust runtime's currently pinned ICU4X data selects `other` for every count** (including 1)
-> for these languages, so a `@plural` row whose `one` and `other` forms **differ** would render
-> differently on a Rust surface than on the web. Until the Rust pin (`conformance/runtime-revs.env`
-> `OLIBS_REV`) is bumped to an ICU4X that carries their `one` rule, **write both forms identically**
-> — which is also the natural Polynesian rendering, since the noun is not inflected for number and
-> the count sits in the numeral (`{n} rā`). The conformance suite pins this drift-free guarantee.
+> **Polynesian two-form languages (`mi`, `sm`, `fj`, `haw`, `ty`, `gil`).** CLDR gives these two
+> cardinal categories (`one, other`), `one` at `n == 1`. icu4x 2.x's bundled CLDR lacks that rule
+> (it classifies them as other-only), so `zero-i18n` applies it explicitly to match `Intl`/`@0/i18n`
+> (0-libs #32); the pin in `conformance/runtime-revs.env` (`OLIBS_REV`) carries that fix. Write a
+> normal `one|other` row — the forms may differ. Note that these languages often do not inflect the
+> noun for number (the count sits in the numeral, `{n} rā`), so identical forms are frequently the
+> natural rendering anyway. The conformance suite asserts both runtimes agree.
 
 ## Locales and files
 
