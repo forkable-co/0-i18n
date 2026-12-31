@@ -1,0 +1,449 @@
+# Te reo Māori (mi) interface catalog for word0.
+# context <TAB> English source <TAB> translation
+# Clean room: every entry written from the plain meaning of the English in
+# ordinary computing vocabulary; no other product's localisation was consulted.
+# NB: machine-assisted FIRST PASS — listed in drafts/mi/ pending fluent review.
+	(custom below)	(ritenga kei raro)
+	(leave unchanged)	(waiho kia kore e panoni)
+	(mixed)	(whakaranu)
+	(text's font)	(momotuhi o te kuputuhi)
+	(unchanged)	(kāore i panoni)
+	+ Upload document	+ Tukuatu tuhinga
+	A, B, C, …	A, B, C, …
+	Aa	Aa
+	AaBbCc 123	AaBbCc 123
+	Accept	Whakaae
+	Accept all	Whakaae katoa
+	Accept change	Whakaae huringa
+	Add Pen	Tāpiri Pene
+	Add to dictionary	Tāpiri ki te papakupu
+	Address	Wāhitau
+	All (with inside)	Katoa (me roto)
+	All fonts	Ngā momotuhi katoa
+	Allow only this kind of editing	Whakaae ki tēnei momo whakatika anake
+	Alt Text	Kuputuhi Kē
+	Another edit landed first. Reopening at the latest version — try again.	I tau tuatahi tētahi atu whakatika. Ka huaki anō ki te putanga hou — ngana anō.
+	Apply {name}	Whakamahi {name}
+	Aptos	Aptos
+	Arial	Arial
+	Arrow	Pere
+	Atelier	Atelier
+	AutoSave	Tiaki Aunoa
+	AutoSave is on — every change is saved automatically	Kua hohe te Tiaki Aunoa — ka tiakina aunoatia ia huringa
+	AutoSave — word0 saves every change automatically	Tiaki Aunoa — ka tiakina aunoatia e word0 ia huringa
+	Automatically hyphenate document	Tāpiko aunoa i te tuhinga
+	Back to document	Hoki ki te tuhinga
+	Bibliography	Rārangi pukapuka
+	Blank Page	Whārangi Wātea
+	Blank document	Tuhinga wātea
+	Block Authors	Ārai Kaituhi
+	Bookmark	Tohuwāhi
+	Border setting	Tautuhinga tapa
+	Border style	Kāhua tapa
+	Borders and Shading	Ngā Tapa me te Whakamarumaru
+	Bottom	Raro
+	Box (outside)	Pouaka (waho)
+	Built-in styles can't be renamed.	Kāore e taea te whakaingoa anō i ngā kāhua tōmua.
+	Bullet	Matā
+	Bullet font	Momotuhi matā
+	Bullet {char}	Matā {char}
+	Calibri	Calibri
+	Cambria	Cambria
+	Cambria / Calibri	Cambria / Calibri
+	Capitalize Each Word	Whakapūmatua i ia Kupu
+	Captions	Ngā tapanga
+	Cell Size	Rahi Pūwāhi
+	Centered	Kua waengatia
+	Change Case	Huri Kēhi
+	Character level	Taumata pū
+	Check for Errors	Takiako Hapa
+	Choose .docx…	Kōwhiria .docx…
+	Choose a .docx file to compare against.	Kōwhiria he kōnae .docx hei whakataurite.
+	Choose a document to compare against.	Kōwhiria he tuhinga hei whakataurite.
+	Choose from my documents	Kōwhiria mai i aku tuhinga
+	Citations & Bibliography	Ngā Tohutoro & Rārangi pukapuka
+	Clear all	Whakawātea katoa
+	Clear {n} pt stop	Whakawātea te tū {n} pt
+	Clipboard access was blocked — allow it to paste.	I āraihia te urunga ki te papatope — whakaaetia kia whakapiri.
+	Close (Esc)	Katia (Esc)
+	Close accessibility	Katia te urunga
+	Close alt text	Katia te kuputuhi kē
+	Close comments	Katia ngā kōrero
+	Close proofing	Katia te taki-tuhi
+	Close restrict editing	Katia te whakawhāiti whakatika
+	Close reviewing	Katia te arotake
+	Close styles	Katia ngā kāhua
+	Col {n}	Tīwae {n}
+	Collapse navigation	Whakatōpū whakatere
+	Collapse navigation pane	Whakatōpū paepae whakatere
+	Color	Tae
+	Column	Tīwae
+	Column widths (points)	Ngā whānui tīwae (points)
+	Columns	Ngā tīwae
+	Combine	Whakakotahi
+	Combine — merge two reviewers’ tracked changes into one	Whakakotahi — whakakotahi ngā huringa kua arumia a ngā kaiarotake tokorua hei kotahi
+	Command failed	I rahua te whakahau
+	Compact	Kōpiri
+	Compare / Combine	Whakataurite / Whakakotahi
+	Compare — show the differences between two drafts as tracked changes	Whakataurite — whakaatu i ngā rerekētanga i waenga i ngā tauira e rua hei huringa kua arumia
+	Comparing…	E whakataurite ana…
+	Comparison failed.	I rahua te whakataurite.
+	Consecutive hyphens (0 = no limit)	Ngā tāpiko whai muri (0 = kāore he tepe)
+	Continuous	Haere tonu
+	Continuous (Section)	Haere tonu (Wāhanga)
+	Convert to Text	Huri hei Kuputuhi
+	Could not create the document	Kāore i taea te hanga i te tuhinga
+	Could not list your documents to choose from.	Kāore i taea te whakarārangi i ō tuhinga hei kōwhiri.
+	Couldn't confirm your last change — reopened at the saved version.	Kāore i taea te whakaū i tō huringa whakamutunga — kua huaki anō ki te putanga kua tiakina.
+	Couldn't open that document in word0 — it may not be a Word file.	Kāore i taea te huaki i taua tuhinga ki word0 — kāore pea he kōnae Word.
+	Couldn't open that document in word0.	Kāore i taea te huaki i taua tuhinga ki word0.
+	Couldn't open that file.	Kāore i taea te huaki i taua kōnae.
+	Couldn't read the document to save.	Kāore i taea te pānui i te tuhinga hei tiaki.
+	Couldn't read the image.	Kāore i taea te pānui i te whakaahua.
+	Couldn't read the word count.	Kāore i taea te pānui i te tatau kupu.
+	Couldn't save to the file.	Kāore i taea te tiaki ki te kōnae.
+	Count by	Tatau mā
+	Count case-only changes	Tatau i ngā huringa kēhi-anake
+	Count white-space-only changes	Tatau i ngā huringa mokowā-anake
+	Counting…	E tatau ana…
+	Cover Page	Whārangi Uhi
+	Craft	Craft
+	Create account	Hanga pūkete
+	Cross-reference	Tohutoro-whakawhiti
+	Curved Connector	Honohono Ānau
+	Custom margins (points)	Ngā paenga ritenga (points)
+	Darkroom	Darkroom
+	Decorative — not read by screen readers	Whakapaipai — kāore e pānuihia e ngā pūpānui mata
+	Default	Taunoa
+	Define New Bullet	Tautuhi Matā Hou
+	Define New Number Format	Tautuhi Hōputu Tau Hou
+	Delete Columns	Muku Tīwae
+	Delete Rows	Muku Rārangi
+	Delete Table	Muku Ripanga
+	Delete style	Muku kāhua
+	Delete {name}	Muku {name}
+	Describe this for screen readers…	Whakaahuahia tēnei mō ngā pūpānui mata…
+	Design	Hoahoa
+	Diamond	Taimana
+	Directory	Whaiaronga
+	Distribute Columns	Tohatoha Tīwae
+	Distribute Rows	Tohatoha Rārangi
+	Distributed	Kua tohatohaina
+	Document Formatting	Whakahōputu Tuhinga
+	Document canvas	Papatuhi tuhinga
+	Document text	Kuputuhi tuhinga
+	Document view	Tirohanga tuhinga
+	Documents	Ngā tuhinga
+	Double	Tārua
+	Drawing Canvas	Papatuhi Tā
+	Drawing Tools	Ngā Taputapu Tā
+	Drop Cap	Pū Tīmatanga Nui
+	Edit Recipient List	Whakatika Rārangi Kaiwhiwhi
+	Editing restrictions	Ngā herenga whakatika
+	Elbow Connector	Honohono Tuke
+	Ellipse	Porowhita
+	Email Messages	Ngā Karere Īmēra
+	Envelopes	Ngā kōpaki reta
+	Equal column width	Whānui tīwae ōrite
+	Even Page (Section)	Whārangi Taurua (Wāhanga)
+	Expand navigation	Whākea whakatere
+	Expand navigation pane	Whākea paepae whakatere
+	Export PDF	Kaweake PDF
+	Failed to load documents	I rahua te uta tuhinga
+	Failed to open document	I rahua te huaki tuhinga
+	File ▸ Open	Kōnae ▸ Huaki
+	File ▸ Open ▸ Browse	Kōnae ▸ Huaki ▸ Tirotiro
+	Fill	Whakakī
+	Filling in forms	Te whakakī puka
+	Find (Ctrl/Cmd+F)	Kimi (Ctrl/Cmd+F)
+	Find Recipient	Kimi Kaiwhiwhi
+	Find and replace (Ctrl/Cmd+F)	Kimi me te whakakapi (Ctrl/Cmd+F)
+	Finish	Whakaoti
+	Finish & Merge	Whakaoti & Whakakotahi
+	Focus	Arotahi
+	Font dialog	Kōrero momotuhi
+	Font size	Rahi momotuhi
+	Footer	Hikuwaewae
+	Footnotes	Ngā kōrero hikuwaewae
+	Formula	Tātai
+	Full Screen	Mata Katoa
+	Gallery	Taiwhanga
+	Georgia	Georgia
+	Georgia / Verdana	Georgia / Verdana
+	Go To (F5)	Haere Ki (F5)
+	Good afternoon	Kia ora i te ahiahi
+	Good evening	Kia ora i te pō
+	Good morning	Mōrena
+	Granularity	Pākiko
+	Header	Pane
+	Heart	Manawa
+	Home commands	Ngā whakahau Kāinga
+	Hyphenate words in CAPITALS	Tāpiko i ngā kupu PŪMATUA
+	Hyphenation	Tāpikotanga
+	Hyphenation zone (pt)	Rohe tāpiko (pt)
+	I, II, III, …	I, II, III, …
+	Ignore all	Waiho katoa
+	Immersive	Rukuhanga
+	Immersive Reader	Pānui Rukuhanga
+	Indentation (points)	Nukuhanga (points)
+	Index	Taupū
+	Ink Replay	Tārua Waituhi
+	Ink to Math	Waituhi ki te Pāngarau
+	Insert Above	Kōkuhu ki Runga
+	Insert Below	Kōkuhu ki Raro
+	Insert Caption	Kōkuhu Tapanga
+	Insert Citation	Kōkuhu Tohutoro
+	Insert Footnote	Kōkuhu Kōrero Hikuwaewae
+	Insert Left	Kōkuhu ki Mauī
+	Insert Link	Kōkuhu Hononga
+	Insert Right	Kōkuhu ki Matau
+	Insert Table	Kōkuhu Ripanga
+	Insert {ch}	Kōkuhu {ch}
+	Justified	Kua whakarite
+	LaTeX (.tex)	LaTeX (.tex)
+	Landscape	Whārahi
+	Left	Mauī
+	Letter	Reta
+	Letters	Ngā reta
+	Limit formatting to a selection of styles	Herea te whakahōputu ki tētahi kōwhiringa kāhua
+	Line	Rārangi
+	Line Numbers	Ngā Tau Rārangi
+	Line and Paragraph Spacing	Te Mokowā Rārangi me te Kōwae
+	Line and page breaks	Ngā wehenga rārangi me te whārangi
+	Line between columns	Rārangi i waenga i ngā tīwae
+	Line spacing	Mokowā rārangi
+	List item	Tūemi rārangi
+	Log in or sign up	Takiuru, rēhita rānei
+	Mailings	Ngā tukunga mēra
+	Manage Sources	Whakahaere Pūtake
+	Margins preset	Ngā paenga kua whakaritea
+	Mark Entry	Tohu Urunga
+	Mark as decorative (no description needed)	Tohua hei whakapaipai (kāore he whakaahuatanga e hiahiatia ana)
+	Markdown (.md)	Markdown (.md)
+	Match Fields	Whakaōrite Āpure
+	Merge	Whakakotahi
+	Mirrored	Kua whakaatahia
+	Moderate	Āwhāwhā
+	Modify Style — {name}	Whakarerekē Kāhua — {name}
+	Modify style	Whakarerekē kāhua
+	Modify {name}	Whakarerekē {name}
+	More Columns	Ētahi atu Tīwae
+	More options	Ētahi atu kōwhiringa
+	More templates →	Ētahi atu tātauira →
+	My Style	Taku Kāhua
+	Narrow	Whāiti
+	Navigation pane	Paepae whakatere
+	New Style	Kāhua Hou
+	New comment…	Kōrero hou…
+	New document	Tuhinga hou
+	New style…	Kāhua hou…
+	Next	Panuku
+	Next (Enter)	Panuku (Enter)
+	Next Page (Section)	Whārangi Panuku (Wāhanga)
+	No Color	Kāore he Tae
+	No Paragraph Space	Kāore he Mokowā Kōwae
+	No accessibility issues found.	Kāore he take urunga i kitea.
+	No changes (read only)	Kāore he huringa (pānui anake)
+	No differences found.	Kāore he rerekētanga i kitea.
+	No document open	Kāore he tuhinga e tuwhera ana
+	No document open.	Kāore he tuhinga e tuwhera ana.
+	No documents yet — upload a .docx.	Kāore anō he tuhinga — tukuatu he .docx.
+	No documents yet.	Kāore anō he tuhinga.
+	No editing restriction	Kāore he herenga whakatika
+	No headings in this document.	Kāore he upoko o tēnei tuhinga.
+	No pictures or shapes in this document.	Kāore he pikitia, āhua rānei o tēnei tuhinga.
+	No spelling or grammar issues.	Kāore he take tātaki, wetereo rānei.
+	No styles.	Kāore he kāhua.
+	No tab stops.	Kāore he tū ripa.
+	No tracked changes.	Kāore he huringa kua arumia.
+	Normal Word Document	Tuhinga Word Noa
+	Not compared yet: {items}.	Kāore anō kia whakatauritea: {items}.
+	Not installed — shown as {name}	Kāore i whakaurua — ka whakaatuhia hei {name}
+	Number format (%1 = the number)	Hōputu tau (%1 = te tau)
+	Number of columns	Te maha o ngā tīwae
+	Number style	Momo tau
+	Numbering	Whakatau
+	Odd Page (Section)	Whārangi Taukahi (Wāhanga)
+	One	Kotahi
+	One Page	Kotahi Whārangi
+	Open a copy in word0	Huaki i tētahi tārua ki word0
+	Open a document.	Huaki i tētahi tuhinga.
+	Open a file from your computer — edits save straight back to it, or pick a recent document.	Huaki i tētahi kōnae mai i tō rorohiko — ka tiakina tōtika ngā whakatika ki reira, kōwhiria rānei he tuhinga tata.
+	Open a file from your computer, or pick a recent document.	Huaki i tētahi kōnae mai i tō rorohiko, kōwhiria rānei he tuhinga tata.
+	OpenDocument (.odt)	OpenDocument (.odt)
+	Operation	Mahi
+	Organization	Whakahaere
+	Other fonts	Ētahi atu momotuhi
+	PDF (.pdf)	PDF (.pdf)
+	Page Background	Papamuri Whārangi
+	Page Borders	Ngā Tapa Whārangi
+	Page Break	Wehenga Whārangi
+	Page Color	Tae Whārangi
+	Page Movement	Nekehanga Whārangi
+	Page Number	Tau Whārangi
+	Page Width	Whānui Whārangi
+	Page number	Tau whārangi
+	Page {n} of {total}	Whārangi {n} o {total}
+	Paper size	Rahi pepa
+	Paragraph	Kōwae
+	Paragraph Spacing	Mokowā Kōwae
+	Paragraph dialog	Kōrero kōwae
+	Paragraphs	Ngā kōwae
+	Password (optional)	Kupuhipa (kōwhiringa)
+	Pasting from the clipboard isn't available in this browser.	Kāore e wātea te whakapiri mai i te papatope i tēnei pūtirotiro.
+	Portrait	Poupou
+	Position	Tūnga
+	Preset	Kua whakaritea
+	Preview Results	Arokite Hua
+	Previous	O mua
+	Previous (Shift+Enter)	O mua (Shift+Enter)
+	Print / Open PDF	Tā / Huaki PDF
+	Print Layout	Tahora Tā
+	Quick Parts	Ngā Wāhanga Tere
+	Read Aloud	Pānui Nui
+	Read Mode	Aratau Pānui
+	Ready	Kua rite
+	Rectangle	Tapawhā hāngai
+	Redo (Ctrl/Cmd+Shift+Z)	Mahi anō (Ctrl/Cmd+Shift+Z)
+	References	Ngā tohutoro
+	Regular expression	Kīwaha auau
+	Reject	Whakakāhore
+	Reject all	Whakakāhore katoa
+	Reject change	Whakakāhore huringa
+	Relaxed	Āwatea
+	Remove Pen	Tango Pene
+	Rendered document	Tuhinga kua whakaputaina
+	Rendering…	E whakaputa ana…
+	Renders live	Ka whakaputa ora
+	Reopened at the latest version — try again.	Kua huaki anō ki te putanga hou — ngana anō.
+	Replace (Ctrl/Cmd+H)	Whakakapi (Ctrl/Cmd+H)
+	Replace all	Whakakapi katoa
+	Replay	Tārua
+	Report	Pūrongo
+	Restart each page	Tīmata anō ia whārangi
+	Restart each section	Tīmata anō ia wāhanga
+	Restrict Editing	Whakawhāiti Whakatika
+	Restrict editing	Whakawhāiti whakatika
+	Reviewing	Arotake
+	Reviewing Pane	Paepae Arotake
+	Revised document	Tuhinga kua whakatikaina
+	Revised document source	Pūtake o te tuhinga kua whakatikaina
+	Ribbon tabs	Ngā ripa rīpene
+	Rich text (.rtf)	Rich text (.rtf)
+	Right	Matau
+	Rounded Rectangle	Tapawhā Hāngai Kopa
+	Rows & Columns	Ngā Rārangi & Tīwae
+	Rules	Ngā ture
+	Résumé	Résumé
+	Save a copy as	Tiaki tārua hei
+	Save to file	Tiaki ki te kōnae
+	Saved	Kua tiakina
+	Saved as a new document, “{title}”.	Kua tiakina hei tuhinga hou, “{title}”.
+	Saved to file.	Kua tiakina ki te kōnae.
+	Select Table	Tīpako Ripanga
+	Select a document…	Kōwhiria he tuhinga…
+	Sentence case.	Kēhi rerenga.
+	Set	Tautuhi
+	Setting	Tautuhinga
+	Shading	Whakamarumaru
+	Show in document	Whakaatu i te tuhinga
+	Show markup	Whakaatu tapanga
+	Shown instead of the address	Ka whakaatuhia hei utu mō te wāhitau
+	Side to Side	Taha ki Taha
+	Single	Takitahi
+	Size (pt)	Rahi (pt)
+	Sketchbook	Sketchbook
+	Someone else is editing this document in the suite library; your changes won't be saved back until they finish.	Kei te whakatika tētahi atu i tēnei tuhinga i te whare pukapuka huinga; e kore ō huringa e tiakina anō kia oti rā anō i a rātou.
+	Space after	Mokowā whai muri
+	Spacing (points)	Mokowā (points)
+	Speech	Kōrero
+	Spelling & Grammar	Tātaki & Wetereo
+	Spelling &amp; Grammar	Tātaki &amp; Wetereo
+	Spelling and grammar	Tātaki me te wetereo
+	Split Cells	Wehe Pūwāhi
+	Split Table	Wehe Ripanga
+	Star	Whetū
+	Start Mail Merge	Tīmata Whakakotahi Mēra
+	Start at	Tīmata i
+	Start enforcing	Tīmata te whakamana
+	Stop protection	Whakamutu te tiaki
+	Straight Connector	Honohono Tōtika
+	Studio	Studio
+	Studio handbook	Pukapuka aratohu Studio
+	Style	Kāhua
+	Style based on	Kāhua i ahu mai i
+	Style for following paragraph	Kāhua mō te kōwae e whai ake nei
+	Styles pane	Paepae kāhua
+	Switch to dark theme	Huri ki te kaupapa pouri
+	Switch to light theme	Huri ki te kaupapa mārama
+	Tab alignment	Whakahāngai ripa
+	Tab leader	Ārahi ripa
+	Tab stop (points)	Tū ripa (points)
+	Table of Contents	Rārangi Upoko
+	Tabs	Ngā ripa
+	Tenant	Kainoho
+	Text Highlight Color	Tae Miramira Kuputuhi
+	Text Wrapping	Takai Kuputuhi
+	Text to display (optional)	Kuputuhi hei whakaatu (kōwhiringa)
+	This is a {format} file: saving keeps text and basic structure only — rich formatting (fonts, colours, page layout) isn't stored in this format. Download a copy as Word (.docx) to keep everything.	He kōnae {format} tēnei: ka mau i te tiaki te kuputuhi me te hanganga taketake anake — kāore te whakahōputu matawhāiti (ngā momotuhi, ngā tae, te tahora whārangi) e rokirokihia i tēnei hōputu. Tikiakehia he tārua hei Word (.docx) kia mau ai ngā mea katoa.
+	Three	Toru
+	Tight	Kuku
+	Times New Roman	Times New Roman
+	To open an existing file from your computer, use	Hei huaki i tētahi kōnae kē mai i tō rorohiko, whakamahia
+	Top	Runga
+	Track Changes	Aru Huringa
+	Track changes	Aru huringa
+	Track formatting differences	Aru i ngā rerekētanga whakahōputu
+	Tracked changes	Ngā huringa kua arumia
+	Tracking	Te aru
+	Triangle	Tapatoru
+	Two	Rua
+	Type to insert at the cursor…	Pato hei kōkuhu ki te pointa…
+	UPPERCASE	PŪMATUA
+	Undo (Ctrl/Cmd+Z)	Wetewete (Ctrl/Cmd+Z)
+	Untitled	Kāore he taitara
+	Update Table	Whakahōu Ripanga
+	Update the style to match the current selection's formatting	Whakahōuhia te kāhua kia ōrite ki te whakahōputu o te kōwhiringa onāianei
+	Upload a .docx file	Tukuatu he kōnae .docx
+	Upload failed	I rahua te tukuatu
+	Use the current selection's formatting	Whakamahia te whakahōputu o te kōwhiringa onāianei
+	Version	Putanga
+	Vertical	Poutū
+	Views	Ngā tirohanga
+	W	W
+	Web Layout	Tahora Tukutuku
+	Whole word	Kupu tōpū
+	Wide	Whānui
+	Width	Whānui
+	Width (pt)	Whānui (pt)
+	Word 2003 XML (.xml)	Word 2003 XML (.xml)
+	Word Count	Tatau Kupu
+	Word XML Document (.xml)	Word XML Document (.xml)
+	Word level	Taumata kupu
+	Words	Ngā kupu
+	Write & Insert Fields	Tuhi & Kōkuhu Āpure
+	Your documents, beautifully in order.	Ō tuhinga, kua āta whakararangihia.
+	Your recent documents are in the sidebar, and under	Kei te paetaha ō tuhinga tata, me raro i
+	Zoom In	Whakatata
+	Zoom Out	Whakamamao
+	a, b, c, …	a, b, c, …
+	auto	aunoa
+	e.g. 3	hei tauira 3
+	e.g. 72	hei tauira 72
+	https://example.com	https://example.com
+	i, ii, iii, …	i, ii, iii, …
+	lowercase	pūriki
+	tOGGLE cASE	tOGGLE cASE
+	tenant {id}	kainoho {id}
+	v{version}	v{version}
+	word0	word0
+	{c} by {r} table	ripanga {c} mā {r}
+	{c} × {r} Table	Ripanga {c} × {r}
+	{label} — not available yet	{label} — kāore anō kia wātea
+	{n} pt	{n} pt
+	{n} words · v{version}	{n} kupu · v{version}
+	{tab} commands	Ngā whakahau {tab}
+	{verb} — result	{verb} — hua
+	{verb}: …	{verb}: …
+@plural	{n} change tracked, labelled “{author}”.|{n} changes tracked, labelled “{author}”.	Kua arumia te {n} huringa, tapa “{author}”.|Kua arumia ngā {n} huringa, tapa “{author}”.
+@plural	{n} word|{n} words	{n} kupu|{n} kupu
