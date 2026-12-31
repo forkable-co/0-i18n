@@ -1,0 +1,331 @@
+# Gagana Sāmoa drafts — machine-assisted first pass, awaiting fluent review.
+# context <TAB> English source (two columns).
+	&nbsp;
+	Accounting Number Format
+	Actions
+	Active Field
+	Add Chart Element
+	Add Field
+	Add sheet
+	Add-ins
+	Align
+	Align Left
+	Align Right
+	All Scripts
+	Allow Edit Ranges
+	Analysis
+	Analyze Data
+	Arrange All
+	AutoFit Column Width
+	AutoFit Row Height
+	Automate
+	Back to workbook
+	Background
+	Banded Columns
+	Banded Rows
+	Blank workbook
+	Bottom Align
+	Button (Form Control)
+	CSV
+	Calculate Now
+	Calculate Sheet
+	Calculation
+	Calculation Options
+	Calculations
+	Cell Controls
+	Cell Styles
+	Cell style name
+	Cells
+	Center
+	Change Chart Type
+	Change Colors
+	Change Data Source
+	Chart Design
+	Chart Layouts
+	Chart Styles
+	Charts
+	Checkbox
+	Circle Invalid Data
+	Clear All
+	Clear Comments
+	Clear Contents
+	Clear Filter
+	Clear Formats
+	Clear Hyperlinks
+	Clear Rules
+	Click to select column · right-click for Insert/Delete
+	Click to select row · right-click for Insert/Delete
+	Collapse Field
+	Column Width
+	Column width (chars)
+	Comma Style
+	Conditional Formatting
+	Consolidate
+	Controls
+	Convert to Comments
+	Convert to Range
+	Couldn't open that document in grid0 — it may not be a spreadsheet.
+	Couldn't open that document in grid0.
+	Create from Selection
+	Create your organization
+	Current Selection
+	Custom Sort
+	Custom Views
+	Cut
+	Data Analysis
+	Data Table
+	Data Tools
+	Data Types
+	Data Validation
+	Date & Time
+	Decorative Text
+	Decrease Decimal
+	Decrease Font Size
+	Decrease Indent
+	Default Width
+	Default width (chars)
+	Define Name
+	Defined Names
+	Delete Cells
+	Delete Comment
+	Delete Sheet
+	Delete Sheet Columns
+	Delete Sheet Rows
+	Delete column {col}
+	Delete row {n}
+	Developer
+	Diagram
+	Double Underline
+	Drag to resize column
+	Drag to resize row
+	Draw Border
+	Equation
+	Eraser
+	Error Checking
+	Evaluate Formula
+	Export
+	Export as .pdf
+	Export to PDF
+	Field List
+	Fields
+	Fields, Items & Sets
+	Fill Color
+	Fill Down
+	Fill Left
+	Fill Right
+	Fill Up
+	Filter
+	Filters
+	Financial
+	Find what
+	First Column
+	Flash Fill
+	Font Size
+	Forecast
+	Forecast Sheet
+	Format Cells
+	Format Painter
+	Format Selection
+	Format as Table
+	Formula Auditing
+	Formula Bar
+	Formulas
+	Freeze First Column
+	Freeze Panes
+	Freeze Top Row
+	From Table/Range
+	From Text/CSV
+	From Web
+	Function Library
+	Geography
+	Get & Transform Data
+	Get Data
+	Go To Special
+	Goal Seek
+	Grand Totals
+	Gridlines
+	Group
+	Group Field
+	Header Row
+	Hide
+	Hide Columns
+	Hide Detail
+	Hide Rows
+	Hide Sheet
+	Icons
+	Increase Decimal
+	Increase Font Size
+	Increase Indent
+	Insert Cells
+	Insert Function
+	Insert Sheet
+	Insert Sheet Columns
+	Insert Sheet Rows
+	Insert Slicer
+	Insert column left
+	Insert row above
+	Insights
+	Lasso Select
+	Last Column
+	Lock Cell
+	Logical
+	Lookup & Reference
+	Macros
+	Manage Rules
+	Maps
+	Math & Trig
+	Merge & Center
+	Merge Across
+	Middle Align
+	More Functions
+	Move Chart
+	Move Field
+	Move or Copy Sheet
+	Name Manager
+	Need an organization? Sign up
+	New Cell Style
+	New Note
+	New Script
+	New sheet name
+	New workbook
+	Next Comment
+	None yet.
+	Notes
+	Nothing to redo
+	Nothing to undo
+	Number
+	Number Format
+	Object
+	Open a copy in grid0
+	Options
+	Organization name
+	Page Break Preview
+	Page Layout
+	Password (min 8)
+	Paste
+	Paste Special
+	Pen
+	Percent Style
+	PivotTable Analyze
+	PivotTable Design
+	PivotTable Styles
+	Previous Comment
+	Print
+	Print Area
+	Print Gridlines
+	Print Headings
+	Print Titles
+	Protect Sheet
+	Protect Workbook
+	Queries & Connections
+	Quick Layout
+	Reapply
+	Recently Used
+	Recommended Charts
+	Recommended PivotTables
+	Record Actions
+	Record Macro
+	Redid
+	Redo (Ctrl+Y)
+	Reference e.g. B5
+	Refresh
+	Refresh All
+	Relationships
+	Remove Arrows
+	Remove Duplicates
+	Remove Field
+	Rename Sheet
+	Render the whole workbook to a PDF (all sheets, charts included)
+	Report Layout
+	Resize Table
+	Ribbon tabs
+	Row Height
+	Row height (points)
+	Ruler
+	Save As
+	Save as .{ext}
+	Save to {name}
+	Save ▾
+	Scale to Fit
+	Scenario Manager
+	Screenshot
+	Scripting Tools
+	Scroll Bar (Form Control)
+	Select Data
+	Selected cell
+	Series
+	Shape Fill
+	Shape Outline
+	Shape Styles
+	Sheet Options
+	Show All Notes
+	Show Changes
+	Show Detail
+	Show Formulas
+	Show/Hide Note
+	Signature Line
+	Signed in, but your browser didn't keep the session cookie. Enable cookies for this site (and leave private mode if the browser blocks them there), then try again.
+	Slicer
+	Smart Lookup
+	Solver
+	Someone else is editing this workbook in the suite library; your changes won't be saved back until they finish.
+	Sort
+	Sort & Filter
+	Sort A to Z
+	Sort Z to A
+	Sparklines
+	Spelling
+	Spin Button (Form Control)
+	Spreadsheet
+	Stocks
+	Subscript
+	Subtotal
+	Subtotals
+	Summarize with PivotTable
+	Superscript
+	Switch Row/Column
+	Switch Windows
+	Tab Color
+	Table Design
+	Table Name
+	Table Style Options
+	Table Styles
+	Text to Columns
+	Timeline
+	Tools
+	Top Align
+	Total Row
+	Trace Dependents
+	Trace Precedents
+	Trust Scripts
+	Underline
+	Undid
+	Undo (Ctrl+Z)
+	Unfreeze Panes
+	Ungroup
+	Unhide
+	Unhide Columns
+	Unhide Rows
+	Unhide Sheet
+	Unmerge Cells
+	Unprotect Sheet
+	Use in Formula
+	Value Field Settings
+	View Gridlines
+	View Headings
+	Watch Window
+	Web Page
+	Workbook Statistics
+	Workbook Views
+	Wrap Text
+	Write back to the opened file (Ctrl+S)
+	Zoom %
+	Zoom to Selection
+	fx
+	grid0
+	loading…
+	not in this build
+	org
+	unavailable
+	value or =formula
+@plural	{n} sheet|{n} sheets

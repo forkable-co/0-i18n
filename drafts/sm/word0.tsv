@@ -1,0 +1,446 @@
+# Gagana Sāmoa drafts — machine-assisted first pass, awaiting fluent review.
+# context <TAB> English source (two columns).
+	(custom below)
+	(leave unchanged)
+	(mixed)
+	(text's font)
+	(unchanged)
+	+ Upload document
+	A, B, C, …
+	Aa
+	AaBbCc 123
+	Accept
+	Accept all
+	Accept change
+	Add Pen
+	Add to dictionary
+	Address
+	All (with inside)
+	All fonts
+	Allow only this kind of editing
+	Alt Text
+	Another edit landed first. Reopening at the latest version — try again.
+	Apply {name}
+	Aptos
+	Arial
+	Arrow
+	Atelier
+	AutoSave
+	AutoSave is on — every change is saved automatically
+	AutoSave — word0 saves every change automatically
+	Automatically hyphenate document
+	Back to document
+	Bibliography
+	Blank Page
+	Blank document
+	Block Authors
+	Bookmark
+	Border setting
+	Border style
+	Borders and Shading
+	Bottom
+	Box (outside)
+	Built-in styles can't be renamed.
+	Bullet
+	Bullet font
+	Bullet {char}
+	Calibri
+	Cambria
+	Cambria / Calibri
+	Capitalize Each Word
+	Captions
+	Cell Size
+	Centered
+	Change Case
+	Character level
+	Check for Errors
+	Choose .docx…
+	Choose a .docx file to compare against.
+	Choose a document to compare against.
+	Choose from my documents
+	Citations & Bibliography
+	Clear all
+	Clear {n} pt stop
+	Clipboard access was blocked — allow it to paste.
+	Close (Esc)
+	Close accessibility
+	Close alt text
+	Close comments
+	Close proofing
+	Close restrict editing
+	Close reviewing
+	Close styles
+	Col {n}
+	Collapse navigation
+	Collapse navigation pane
+	Color
+	Column
+	Column widths (points)
+	Columns
+	Combine
+	Combine — merge two reviewers’ tracked changes into one
+	Command failed
+	Compact
+	Compare / Combine
+	Compare — show the differences between two drafts as tracked changes
+	Comparing…
+	Comparison failed.
+	Consecutive hyphens (0 = no limit)
+	Continuous
+	Continuous (Section)
+	Convert to Text
+	Could not create the document
+	Could not list your documents to choose from.
+	Couldn't confirm your last change — reopened at the saved version.
+	Couldn't open that document in word0 — it may not be a Word file.
+	Couldn't open that document in word0.
+	Couldn't open that file.
+	Couldn't read the document to save.
+	Couldn't read the image.
+	Couldn't read the word count.
+	Couldn't save to the file.
+	Count by
+	Count case-only changes
+	Count white-space-only changes
+	Counting…
+	Cover Page
+	Craft
+	Create account
+	Cross-reference
+	Curved Connector
+	Custom margins (points)
+	Darkroom
+	Decorative — not read by screen readers
+	Default
+	Define New Bullet
+	Define New Number Format
+	Delete Columns
+	Delete Rows
+	Delete Table
+	Delete style
+	Delete {name}
+	Describe this for screen readers…
+	Design
+	Diamond
+	Directory
+	Distribute Columns
+	Distribute Rows
+	Distributed
+	Document Formatting
+	Document canvas
+	Document text
+	Document view
+	Documents
+	Double
+	Drawing Canvas
+	Drawing Tools
+	Drop Cap
+	Edit Recipient List
+	Editing restrictions
+	Elbow Connector
+	Ellipse
+	Email Messages
+	Envelopes
+	Equal column width
+	Even Page (Section)
+	Expand navigation
+	Expand navigation pane
+	Export PDF
+	Failed to load documents
+	Failed to open document
+	File ▸ Open
+	File ▸ Open ▸ Browse
+	Fill
+	Filling in forms
+	Find (Ctrl/Cmd+F)
+	Find Recipient
+	Find and replace (Ctrl/Cmd+F)
+	Finish
+	Finish & Merge
+	Focus
+	Font dialog
+	Font size
+	Footer
+	Footnotes
+	Formula
+	Full Screen
+	Gallery
+	Georgia
+	Georgia / Verdana
+	Go To (F5)
+	Good afternoon
+	Good evening
+	Good morning
+	Granularity
+	Header
+	Heart
+	Home commands
+	Hyphenate words in CAPITALS
+	Hyphenation
+	Hyphenation zone (pt)
+	I, II, III, …
+	Ignore all
+	Immersive
+	Immersive Reader
+	Indentation (points)
+	Index
+	Ink Replay
+	Ink to Math
+	Insert Above
+	Insert Below
+	Insert Caption
+	Insert Citation
+	Insert Footnote
+	Insert Left
+	Insert Link
+	Insert Right
+	Insert Table
+	Insert {ch}
+	Justified
+	LaTeX (.tex)
+	Landscape
+	Left
+	Letter
+	Letters
+	Limit formatting to a selection of styles
+	Line
+	Line Numbers
+	Line and Paragraph Spacing
+	Line and page breaks
+	Line between columns
+	Line spacing
+	List item
+	Log in or sign up
+	Mailings
+	Manage Sources
+	Margins preset
+	Mark Entry
+	Mark as decorative (no description needed)
+	Markdown (.md)
+	Match Fields
+	Merge
+	Mirrored
+	Moderate
+	Modify Style — {name}
+	Modify style
+	Modify {name}
+	More Columns
+	More options
+	More templates →
+	My Style
+	Narrow
+	Navigation pane
+	New Style
+	New comment…
+	New document
+	New style…
+	Next
+	Next (Enter)
+	Next Page (Section)
+	No Color
+	No Paragraph Space
+	No accessibility issues found.
+	No changes (read only)
+	No differences found.
+	No document open
+	No document open.
+	No documents yet — upload a .docx.
+	No documents yet.
+	No editing restriction
+	No headings in this document.
+	No pictures or shapes in this document.
+	No spelling or grammar issues.
+	No styles.
+	No tab stops.
+	No tracked changes.
+	Normal Word Document
+	Not compared yet: {items}.
+	Not installed — shown as {name}
+	Number format (%1 = the number)
+	Number of columns
+	Number style
+	Numbering
+	Odd Page (Section)
+	One
+	One Page
+	Open a copy in word0
+	Open a document.
+	Open a file from your computer — edits save straight back to it, or pick a recent document.
+	Open a file from your computer, or pick a recent document.
+	OpenDocument (.odt)
+	Operation
+	Organization
+	Other fonts
+	PDF (.pdf)
+	Page Background
+	Page Borders
+	Page Break
+	Page Color
+	Page Movement
+	Page Number
+	Page Width
+	Page number
+	Page {n} of {total}
+	Paper size
+	Paragraph
+	Paragraph Spacing
+	Paragraph dialog
+	Paragraphs
+	Password (optional)
+	Pasting from the clipboard isn't available in this browser.
+	Portrait
+	Position
+	Preset
+	Preview Results
+	Previous
+	Previous (Shift+Enter)
+	Print / Open PDF
+	Print Layout
+	Quick Parts
+	Read Aloud
+	Read Mode
+	Ready
+	Rectangle
+	Redo (Ctrl/Cmd+Shift+Z)
+	References
+	Regular expression
+	Reject
+	Reject all
+	Reject change
+	Relaxed
+	Remove Pen
+	Rendered document
+	Rendering…
+	Renders live
+	Reopened at the latest version — try again.
+	Replace (Ctrl/Cmd+H)
+	Replace all
+	Replay
+	Report
+	Restart each page
+	Restart each section
+	Restrict Editing
+	Restrict editing
+	Reviewing
+	Reviewing Pane
+	Revised document
+	Revised document source
+	Ribbon tabs
+	Rich text (.rtf)
+	Right
+	Rounded Rectangle
+	Rows & Columns
+	Rules
+	Résumé
+	Save a copy as
+	Save to file
+	Saved
+	Saved as a new document, “{title}”.
+	Saved to file.
+	Select Table
+	Select a document…
+	Sentence case.
+	Set
+	Setting
+	Shading
+	Show in document
+	Show markup
+	Shown instead of the address
+	Side to Side
+	Single
+	Size (pt)
+	Sketchbook
+	Someone else is editing this document in the suite library; your changes won't be saved back until they finish.
+	Space after
+	Spacing (points)
+	Speech
+	Spelling & Grammar
+	Spelling &amp; Grammar
+	Spelling and grammar
+	Split Cells
+	Split Table
+	Star
+	Start Mail Merge
+	Start at
+	Start enforcing
+	Stop protection
+	Straight Connector
+	Studio
+	Studio handbook
+	Style
+	Style based on
+	Style for following paragraph
+	Styles pane
+	Switch to dark theme
+	Switch to light theme
+	Tab alignment
+	Tab leader
+	Tab stop (points)
+	Table of Contents
+	Tabs
+	Tenant
+	Text Highlight Color
+	Text Wrapping
+	Text to display (optional)
+	This is a {format} file: saving keeps text and basic structure only — rich formatting (fonts, colours, page layout) isn't stored in this format. Download a copy as Word (.docx) to keep everything.
+	Three
+	Tight
+	Times New Roman
+	To open an existing file from your computer, use
+	Top
+	Track Changes
+	Track changes
+	Track formatting differences
+	Tracked changes
+	Tracking
+	Triangle
+	Two
+	Type to insert at the cursor…
+	UPPERCASE
+	Undo (Ctrl/Cmd+Z)
+	Untitled
+	Update Table
+	Update the style to match the current selection's formatting
+	Upload a .docx file
+	Upload failed
+	Use the current selection's formatting
+	Version
+	Vertical
+	Views
+	W
+	Web Layout
+	Whole word
+	Wide
+	Width
+	Width (pt)
+	Word 2003 XML (.xml)
+	Word Count
+	Word XML Document (.xml)
+	Word level
+	Words
+	Write & Insert Fields
+	Your documents, beautifully in order.
+	Your recent documents are in the sidebar, and under
+	Zoom In
+	Zoom Out
+	a, b, c, …
+	auto
+	e.g. 3
+	e.g. 72
+	https://example.com
+	i, ii, iii, …
+	lowercase
+	tOGGLE cASE
+	tenant {id}
+	v{version}
+	word0
+	{c} by {r} table
+	{c} × {r} Table
+	{label} — not available yet
+	{n} pt
+	{n} words · v{version}
+	{tab} commands
+	{verb} — result
+	{verb}: …
+@plural	{n} change tracked, labelled “{author}”.|{n} changes tracked, labelled “{author}”.
+@plural	{n} word|{n} words

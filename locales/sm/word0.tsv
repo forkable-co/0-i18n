@@ -1,0 +1,449 @@
+# Gagana Sāmoa (sm) interface catalog for word0.
+# context <TAB> English source <TAB> translation
+# Clean room: every entry written from the plain meaning of the English in
+# ordinary computing vocabulary; no other product's localisation was consulted.
+# NB: machine-assisted FIRST PASS — listed in drafts/sm/ pending fluent review.
+	(custom below)	(fa'apitoa i lalo)
+	(leave unchanged)	(tu'u e aua le suia)
+	(mixed)	(fefiloi)
+	(text's font)	(mataitusi o le tusitusiga)
+	(unchanged)	(e le'i suia)
+	+ Upload document	+ Fa'apipi'i pepa
+	A, B, C, …	A, B, C, …
+	Aa	Aa
+	AaBbCc 123	AaBbCc 123
+	Accept	Talia
+	Accept all	Talia uma
+	Accept change	Talia le suiga
+	Add Pen	Fa'aopoopo Peni
+	Add to dictionary	Fa'aopoopo i le lomifefiloi
+	Address	Tuatusi
+	All (with inside)	Uma (fa'atasi ma totonu)
+	All fonts	Mataitusi uma
+	Allow only this kind of editing	Fa'ataga na'o lenei ituaiga fa'asa'o
+	Alt Text	Tusitusiga Isi
+	Another edit landed first. Reopening at the latest version — try again.	Na muamua se isi suiga. Toe tatala i le lomiga aupito fou — toe taumafai.
+	Apply {name}	Fa'aaoga {name}
+	Aptos	Aptos
+	Arial	Arial
+	Arrow	Aū
+	Atelier	Atelier
+	AutoSave	Fa'asao Otometi
+	AutoSave is on — every change is saved automatically	Ua ola le Fa'asao Otometi — e fa'asao otometi suiga uma
+	AutoSave — word0 saves every change automatically	Fa'asao Otometi — e fa'asao otometi e word0 suiga uma
+	Automatically hyphenate document	Fa'avasega otometi le pepa i tafafao
+	Back to document	Toe foi i le pepa
+	Bibliography	Lisi tusi
+	Blank Page	Itūlau Avanoa
+	Blank document	Pepa avanoa
+	Block Authors	Poloka Tusitala
+	Bookmark	Fa'ailoga itūlau
+	Border setting	Fa'atulaga tuā'oi
+	Border style	Sitaili tuā'oi
+	Borders and Shading	Tuā'oi ma Ata
+	Bottom	Pito i lalo
+	Box (outside)	Pusa (fafo)
+	Built-in styles can't be renamed.	E le mafai ona toe fa'aigoa sitaili ua i totonu.
+	Bullet	Togi
+	Bullet font	Mataitusi togi
+	Bullet {char}	Togi {char}
+	Calibri	Calibri
+	Cambria	Cambria
+	Cambria / Calibri	Cambria / Calibri
+	Capitalize Each Word	Fa'amatua Upu Ta'itasi
+	Captions	Fa'amatalaga ata
+	Cell Size	Lāpo'a Sela
+	Centered	Ogatotonu
+	Change Case	Sui Mataitusi
+	Character level	Tulaga mataitusi
+	Check for Errors	Siaki mo Mea Sese
+	Choose .docx…	Filifili .docx…
+	Choose a .docx file to compare against.	Filifili se faila .docx e fa'atusatusa i ai.
+	Choose a document to compare against.	Filifili se pepa e fa'atusatusa i ai.
+	Choose from my documents	Filifili mai a'u pepa
+	Citations & Bibliography	Ta'ua & Lisi tusi
+	Clear all	Fa'amamā uma
+	Clear {n} pt stop	Fa'amamā le tu {n} pt
+	Clipboard access was blocked — allow it to paste.	Na poloka le avanoa i le laupepa — fa'ataga e fa'apipi'i ai.
+	Close (Esc)	Tapuni (Esc)
+	Close accessibility	Tapuni le avanoa
+	Close alt text	Tapuni le tusitusiga isi
+	Close comments	Tapuni fa'amatalaga
+	Close proofing	Tapuni le siaki
+	Close restrict editing	Tapuni le fa'atapula'a fa'asa'o
+	Close reviewing	Tapuni le iloilo
+	Close styles	Tapuni sitaili
+	Col {n}	Koluma {n}
+	Collapse navigation	Fa'apotopoto folauga
+	Collapse navigation pane	Fa'apotopoto le faamalama ffolauga
+	Color	Lanu
+	Column	Koluma
+	Column widths (points)	Lautele koluma (points)
+	Columns	Koluma
+	Combine	Tu'ufa'atasi
+	Combine — merge two reviewers’ tracked changes into one	Tu'ufa'atasi — tu'ufa'atasi suiga ua mulimulita'ia a tagata iloilo e to'alua i le tasi
+	Command failed	Ua le manuia le poloaiga
+	Compact	Fa'apu'upu'u
+	Compare / Combine	Fa'atusatusa / Tu'ufa'atasi
+	Compare — show the differences between two drafts as tracked changes	Fa'atusatusa — fa'aali le eseesega i le va o fa'ata'ita'iga e lua o ni suiga ua mulimulita'ia
+	Comparing…	Fa'atusatusa…
+	Comparison failed.	Ua le manuia le fa'atusatusaga.
+	Consecutive hyphens (0 = no limit)	Fa'ailoga tafafao fa'asolosolo (0 = e leai se tapula'a)
+	Continuous	Fa'aauau
+	Continuous (Section)	Fa'aauau (Vaega)
+	Convert to Text	Liua i Tusitusiga
+	Could not create the document	Sa le mafai ona fatu le pepa
+	Could not list your documents to choose from.	Sa le mafai ona lisi au pepa e filifili ai.
+	Couldn't confirm your last change — reopened at the saved version.	Sa le mafai ona fa'amaonia lau suiga mulimuli — toe tatala i le lomiga ua fa'asaoina.
+	Couldn't open that document in word0 — it may not be a Word file.	Sa le mafai ona tatala lena pepa i le word0 — atonu e le o se faila Word.
+	Couldn't open that document in word0.	Sa le mafai ona tatala lena pepa i le word0.
+	Couldn't open that file.	Sa le mafai ona tatala lena faila.
+	Couldn't read the document to save.	Sa le mafai ona faitau le pepa e fa'asao ai.
+	Couldn't read the image.	Sa le mafai ona faitau le ata.
+	Couldn't read the word count.	Sa le mafai ona faitau le faitauga o upu.
+	Couldn't save to the file.	Sa le mafai ona fa'asao i le faila.
+	Count by	Faitau i
+	Count case-only changes	Faitau suiga mataitusi-na'o
+	Count white-space-only changes	Faitau suiga avanoa-na'o
+	Counting…	Faitau…
+	Cover Page	Itūlau Faavaa
+	Craft	Craft
+	Create account	Fatu fa'amaumauga
+	Cross-reference	Fa'asino-fa'asaga
+	Curved Connector	So'oga Pi'o
+	Custom margins (points)	Pito fa'apitoa (points)
+	Darkroom	Darkroom
+	Decorative — not read by screen readers	Teuteu — e le faitauina e le au faitau mata
+	Default	Masani
+	Define New Bullet	Fa'amatala Togi Fou
+	Define New Number Format	Fa'amatala Fa'atulaga Numera Fou
+	Delete Columns	Tape Koluma
+	Delete Rows	Tape Laina
+	Delete Table	Tape Laulau
+	Delete style	Tape sitaili
+	Delete {name}	Tape {name}
+	Describe this for screen readers…	Fa'amatala lenei mo le au faitau mata…
+	Design	Mamanu
+	Diamond	Taimani
+	Directory	Fa'amaumauga igoa
+	Distribute Columns	Tufatufa Koluma
+	Distribute Rows	Tufatufa Laina
+	Distributed	Tufatufaina
+	Document Formatting	Fa'atulaga Pepa
+	Document canvas	Lā'au pepa
+	Document text	Tusitusiga o le pepa
+	Document view	Va'aiga o le pepa
+	Documents	Pepa
+	Double	Fa'alua
+	Drawing Canvas	Lā'au Tusiata
+	Drawing Tools	Mea Faigaluega Tusiata
+	Drop Cap	Mataitusi Amata Tele
+	Edit Recipient List	Fa'asa'o Lisi o Tagata e Maua
+	Editing restrictions	Fa'atapula'aga fa'asa'o
+	Elbow Connector	So'oga Tulilima
+	Ellipse	Lipi
+	Email Messages	Fe'au Imeli
+	Envelopes	Teutusi
+	Equal column width	Lautele koluma tutusa
+	Even Page (Section)	Itūlau Tuto'atasi (Vaega)
+	Expand navigation	Fa'alautele folauga
+	Expand navigation pane	Fa'alautele le faamalama folauga
+	Export PDF	Fa'aulufale PDF
+	Failed to load documents	Ua le manuia le utaina o pepa
+	Failed to open document	Ua le manuia le tatala o le pepa
+	File ▸ Open	Faila ▸ Tatala
+	File ▸ Open ▸ Browse	Faila ▸ Tatala ▸ Su'esu'e
+	Fill	Fa'atumu
+	Filling in forms	Fa'atumu fomu
+	Find (Ctrl/Cmd+F)	Su'e (Ctrl/Cmd+F)
+	Find Recipient	Su'e Tagata e Maua
+	Find and replace (Ctrl/Cmd+F)	Su'e ma suitulia (Ctrl/Cmd+F)
+	Finish	Fa'ai'u
+	Finish & Merge	Fa'ai'u & Tu'ufa'atasi
+	Focus	Taula'i
+	Font dialog	Talanoaga mataitusi
+	Font size	Lāpo'a mataitusi
+	Footer	Vae
+	Footnotes	Fa'amatalaga i lalo
+	Formula	Fua Fa'atatau
+	Full Screen	Lau atoa
+	Gallery	Fale ata
+	Georgia	Georgia
+	Georgia / Verdana	Georgia / Verdana
+	Go To (F5)	Alu i (F5)
+	Good afternoon	Manuia le aoauli
+	Good evening	Manuia le afiafi
+	Good morning	Manuia le taeao
+	Granularity	Tulaga mānoa
+	Header	Ulu
+	Heart	Fatu
+	Home commands	Poloaiga Fale
+	Hyphenate words in CAPITALS	Fa'avasega i tafafao upu MATUA
+	Hyphenation	Fa'avasega i tafafao
+	Hyphenation zone (pt)	Sone tafafao (pt)
+	I, II, III, …	I, II, III, …
+	Ignore all	Le amana'ia uma
+	Immersive	Fa'atofu
+	Immersive Reader	Faitau Fa'atofu
+	Indentation (points)	Tu'u i totonu (points)
+	Index	Fa'asino
+	Ink Replay	Toe Fa'afoe Vaitusi
+	Ink to Math	Vaitusi i le Matematika
+	Insert Above	Fa'aofi i Luga
+	Insert Below	Fa'aofi i Lalo
+	Insert Caption	Fa'aofi Fa'amatalaga
+	Insert Citation	Fa'aofi Ta'ua
+	Insert Footnote	Fa'aofi Fa'amatalaga i lalo
+	Insert Left	Fa'aofi Agavale
+	Insert Link	Fa'aofi So'otaga
+	Insert Right	Fa'aofi Taumatau
+	Insert Table	Fa'aofi Laulau
+	Insert {ch}	Fa'aofi {ch}
+	Justified	Fa'atonu
+	LaTeX (.tex)	LaTeX (.tex)
+	Landscape	Fa'alava
+	Left	Agavale
+	Letter	Tusi
+	Letters	Tusi
+	Limit formatting to a selection of styles	Fa'atapula'a le fa'atulaga i se filifiliga o sitaili
+	Line	Laina
+	Line Numbers	Numera Laina
+	Line and Paragraph Spacing	Va o Laina ma Palakalafa
+	Line and page breaks	Vaeluaga o laina ma itūlau
+	Line between columns	Laina i le va o koluma
+	Line spacing	Va o laina
+	List item	Mea o le lisi
+	Log in or sign up	Saini mai pe lesitala
+	Mailings	Meli
+	Manage Sources	Pulea Puna
+	Margins preset	Pito ua fa'atulaga muamua
+	Mark Entry	Fa'ailoga Ulufale
+	Mark as decorative (no description needed)	Fa'ailoga o se teuteu (e le mana'omia se fa'amatalaga)
+	Markdown (.md)	Markdown (.md)
+	Match Fields	Fetaui Fasaga
+	Merge	Tu'ufa'atasi
+	Mirrored	Fa'ata
+	Moderate	Feololo
+	Modify Style — {name}	Suia le Sitaili — {name}
+	Modify style	Suia le sitaili
+	Modify {name}	Suia {name}
+	More Columns	Isi Koluma
+	More options	Isi filifiliga
+	More templates →	Isi fa'ata'ita'iga →
+	My Style	La'u Sitaili
+	Narrow	Vaapiapi
+	Navigation pane	Faamalama folauga
+	New Style	Sitaili Fou
+	New comment…	Fa'amatalaga fou…
+	New document	Pepa fou
+	New style…	Sitaili fou…
+	Next	Soso'o
+	Next (Enter)	Soso'o (Enter)
+	Next Page (Section)	Itūlau Soso'o (Vaega)
+	No Color	Leai se Lanu
+	No Paragraph Space	Leai se Va Palakalafa
+	No accessibility issues found.	E leai ni fa'afitauli o le avanoa na maua.
+	No changes (read only)	E leai ni suiga (faitau na'o)
+	No differences found.	E leai ni eseesega na maua.
+	No document open	E leai se pepa ua tatala
+	No document open.	E leai se pepa ua tatala.
+	No documents yet — upload a .docx.	E le'i i ai ni pepa — fa'apipi'i se .docx.
+	No documents yet.	E le'i i ai ni pepa.
+	No editing restriction	E leai se fa'atapula'aga fa'asa'o
+	No headings in this document.	E leai ni ulutala i lenei pepa.
+	No pictures or shapes in this document.	E leai ni ata po'o ni foliga i lenei pepa.
+	No spelling or grammar issues.	E leai ni fa'afitauli o le sipela po'o le kalama.
+	No styles.	E leai ni sitaili.
+	No tab stops.	E leai ni tu o le lau.
+	No tracked changes.	E leai ni suiga ua mulimulita'ia.
+	Normal Word Document	Pepa Word Masani
+	Not compared yet: {items}.	E le'i fa'atusatusaina: {items}.
+	Not installed — shown as {name}	E le'i fa'apipi'iina — fa'aalia o {name}
+	Number format (%1 = the number)	Fa'atulaga numera (%1 = le numera)
+	Number of columns	Numera o koluma
+	Number style	Sitaili numera
+	Numbering	Fa'anumera
+	Odd Page (Section)	Itūlau Gasefu (Vaega)
+	One	Tasi
+	One Page	Tasi Itūlau
+	Open a copy in word0	Tatala se kopi i le word0
+	Open a document.	Tatala se pepa.
+	Open a file from your computer — edits save straight back to it, or pick a recent document.	Tatala se faila mai lau komepiuta — e fa'asao sa'o atu suiga i ai, pe filifili se pepa talu ai.
+	Open a file from your computer, or pick a recent document.	Tatala se faila mai lau komepiuta, pe filifili se pepa talu ai.
+	OpenDocument (.odt)	OpenDocument (.odt)
+	Operation	Gāoioiga
+	Organization	Fa'alāpotopotoga
+	Other fonts	Isi mataitusi
+	PDF (.pdf)	PDF (.pdf)
+	Page Background	Talaaga Itūlau
+	Page Borders	Tuā'oi Itūlau
+	Page Break	Vaeluaga Itūlau
+	Page Color	Lanu Itūlau
+	Page Movement	Fegasoloa'iga Itūlau
+	Page Number	Numera Itūlau
+	Page Width	Lautele Itūlau
+	Page number	Numera itūlau
+	Page {n} of {total}	Itūlau {n} mai le {total}
+	Paper size	Lāpo'a pepa
+	Paragraph	Palakalafa
+	Paragraph Spacing	Va Palakalafa
+	Paragraph dialog	Talanoaga palakalafa
+	Paragraphs	Palakalafa
+	Password (optional)	Upu fa'ataga (filifili)
+	Pasting from the clipboard isn't available in this browser.	E le maua le fa'apipi'i mai le laupepa i lenei browser.
+	Portrait	Fa'atū
+	Position	Tulaga
+	Preset	Ua fa'atulaga muamua
+	Preview Results	Va'ai muamua I'uga
+	Previous	Talu ai
+	Previous (Shift+Enter)	Talu ai (Shift+Enter)
+	Print / Open PDF	Lolomi / Tatala PDF
+	Print Layout	Fa'atulaga Lolomi
+	Quick Parts	Vaega Vave
+	Read Aloud	Faitau Leotele
+	Read Mode	Faiga Faitau
+	Ready	Ua sauni
+	Rectangle	Fa'atafafa
+	Redo (Ctrl/Cmd+Shift+Z)	Toe fai (Ctrl/Cmd+Shift+Z)
+	References	Fa'asinoga
+	Regular expression	Fa'amatalaga masani
+	Reject	Teena
+	Reject all	Teena uma
+	Reject change	Teena le suiga
+	Relaxed	Fa'amālōlō
+	Remove Pen	Aveese Peni
+	Rendered document	Pepa ua fa'aliliuina
+	Rendering…	Fa'aliliu…
+	Renders live	Fa'aali ola
+	Reopened at the latest version — try again.	Toe tatala i le lomiga aupito fou — toe taumafai.
+	Replace (Ctrl/Cmd+H)	Suitulia (Ctrl/Cmd+H)
+	Replace all	Suitulia uma
+	Replay	Toe fa'afoe
+	Report	Lipoti
+	Restart each page	Toe amata itūlau ta'itasi
+	Restart each section	Toe amata vaega ta'itasi
+	Restrict Editing	Fa'atapula'a Fa'asa'o
+	Restrict editing	Fa'atapula'a fa'asa'o
+	Reviewing	Iloilo
+	Reviewing Pane	Faamalama Iloilo
+	Revised document	Pepa ua toe teuteu
+	Revised document source	Puna o le pepa ua toe teuteu
+	Ribbon tabs	Lau o le ribbon
+	Rich text (.rtf)	Rich text (.rtf)
+	Right	Taumatau
+	Rounded Rectangle	Fa'atafafa Pi'o
+	Rows & Columns	Laina & Koluma
+	Rules	Tulafono
+	Résumé	Résumé
+	Save a copy as	Fa'asao se kopi o
+	Save to file	Fa'asao i le faila
+	Saved	Ua fa'asao
+	Saved as a new document, “{title}”.	Ua fa'asao o se pepa fou, “{title}”.
+	Saved to file.	Ua fa'asao i le faila.
+	Select Table	Filifili Laulau
+	Select a document…	Filifili se pepa…
+	Sentence case.	Mataitusi fuaiupu.
+	Set	Seti
+	Setting	Fa'atulaga
+	Shading	Ata
+	Show in document	Fa'aali i le pepa
+	Show markup	Fa'aali fa'ailoga
+	Shown instead of the address	Fa'aali nei lo le tuatusi
+	Side to Side	Itu i le Itu
+	Single	Tasi
+	Size (pt)	Lāpo'a (pt)
+	Sketchbook	Sketchbook
+	Someone else is editing this document in the suite library; your changes won't be saved back until they finish.	O lo'o fa'asa'o e se isi lenei pepa i le faletusi suite; o au suiga o le a lē toe fa'asaoina se'ia latou uma.
+	Space after	Va i tua
+	Spacing (points)	Va (points)
+	Speech	Tautalaga
+	Spelling & Grammar	Sipela & Kalama
+	Spelling &amp; Grammar	Sipela &amp; Kalama
+	Spelling and grammar	Sipela ma le kalama
+	Split Cells	Vaelua Sela
+	Split Table	Vaelua Laulau
+	Star	Fetu
+	Start Mail Merge	Amata Tu'ufa'atasi Meli
+	Start at	Amata i
+	Start enforcing	Amata fa'amalosia
+	Stop protection	Taofi le puipuiga
+	Straight Connector	So'oga Sa'o
+	Studio	Studio
+	Studio handbook	Tusi ta'iala Studio
+	Style	Sitaili
+	Style based on	Sitaili e fa'avae i
+	Style for following paragraph	Sitaili mo le palakalafa e soso'o ai
+	Styles pane	Faamalama sitaili
+	Switch to dark theme	Sui i le autu pogisa
+	Switch to light theme	Sui i le autu malamalama
+	Tab alignment	Fa'alelei lau
+	Tab leader	Ta'ita'i lau
+	Tab stop (points)	Tu o le lau (points)
+	Table of Contents	Lisi o Mea i Totonu
+	Tabs	Lau
+	Tenant	Tenant
+	Text Highlight Color	Lanu Fa'asino Tusitusiga
+	Text Wrapping	Afifi Tusitusiga
+	Text to display (optional)	Tusitusiga e fa'aali (filifili)
+	This is a {format} file: saving keeps text and basic structure only — rich formatting (fonts, colours, page layout) isn't stored in this format. Download a copy as Word (.docx) to keep everything.	O se faila {format} lenei: o le fa'asao e taofi ai na'o tusitusiga ma le fausaga autu — o fa'atulaga mautinoa (mataitusi, lanu, fa'atulaga itūlau) e le teuina i lenei fomati. Sii ifo se kopi o le Word (.docx) e taofi ai mea uma.
+	Three	Tolu
+	Tight	Pipi'i
+	Times New Roman	Times New Roman
+	To open an existing file from your computer, use	E tatala ai se faila o lo'o iai mai lau komepiuta, fa'aoga
+	Top	Pito i luga
+	Track Changes	Mulimuli Suiga
+	Track changes	Mulimuli suiga
+	Track formatting differences	Mulimuli eseesega o le fa'atulaga
+	Tracked changes	Suiga ua mulimulita'ia
+	Tracking	Mulimuli
+	Triangle	Tafatolu
+	Two	Lua
+	Type to insert at the cursor…	Lomi e fa'aofi i le cursor…
+	UPPERCASE	MATUA
+	Undo (Ctrl/Cmd+Z)	Toe fa'afo'i (Ctrl/Cmd+Z)
+	Untitled	Leai se ulutala
+	Update Table	Fa'afou Laulau
+	Update the style to match the current selection's formatting	Fa'afou le sitaili e fetaui ma le fa'atulaga o le filifiliga o lo'o iai
+	Upload a .docx file	Fa'apipi'i se faila .docx
+	Upload failed	Ua le manuia le fa'apipi'i
+	Use the current selection's formatting	Fa'aoga le fa'atulaga o le filifiliga o lo'o iai
+	Version	Lomiga
+	Vertical	Fa'asaga i luga
+	Views	Va'aiga
+	W	W
+	Web Layout	Fa'atulaga Web
+	Whole word	Upu atoa
+	Wide	Lautele
+	Width	Lautele
+	Width (pt)	Lautele (pt)
+	Word 2003 XML (.xml)	Word 2003 XML (.xml)
+	Word Count	Faitau Upu
+	Word XML Document (.xml)	Word XML Document (.xml)
+	Word level	Tulaga upu
+	Words	Upu
+	Write & Insert Fields	Tusi & Fa'aofi Fasaga
+	Your documents, beautifully in order.	Au pepa, ua matagofie ona fa'atulaga.
+	Your recent documents are in the sidebar, and under	O au pepa talu ai o lo'o i le itu, ma i lalo o
+	Zoom In	Fa'alāpo'a
+	Zoom Out	Fa'aitiiti
+	a, b, c, …	a, b, c, …
+	auto	otometi
+	e.g. 3	fa'ata'ita'iga 3
+	e.g. 72	fa'ata'ita'iga 72
+	https://example.com	https://example.com
+	i, ii, iii, …	i, ii, iii, …
+	lowercase	laititi
+	tOGGLE cASE	tOGGLE cASE
+	tenant {id}	tenant {id}
+	v{version}	v{version}
+	word0	word0
+	{c} by {r} table	laulau {c} i le {r}
+	{c} × {r} Table	Laulau {c} × {r}
+	{label} — not available yet	{label} — e le'i maua
+	{n} pt	{n} pt
+	{n} words · v{version}	{n} upu · v{version}
+	{tab} commands	Poloaiga {tab}
+	{verb} — result	{verb} — i'uga
+	{verb}: …	{verb}: …
+@plural	{n} change tracked, labelled “{author}”.|{n} changes tracked, labelled “{author}”.	Ua mulimulita'ia le {n} suiga, fa'aigoa “{author}”.|Ua mulimulita'ia {n} suiga, fa'aigoa “{author}”.
+@plural	{n} word|{n} words	{n} upu|{n} upu
