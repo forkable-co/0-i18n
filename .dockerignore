@@ -1,0 +1,10 @@
+# The catalog image carries only locales/ + tools/i18n-serve.mjs (see Dockerfile).
+# Keep the build context small: everything else is authoring/validation/CI.
+.git
+conformance
+docs
+drafts
+tools
+!tools/i18n-serve.mjs
+*.md
+.github

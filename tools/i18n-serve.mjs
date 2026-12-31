@@ -111,8 +111,11 @@ if (want) {
   for (const loc of want) if (!chunks[loc]) missing.push(loc);
 }
 
-rmSync(OUT, { recursive: true, force: true });
+// Clear the output dir's CONTENTS (idempotent re-run) without removing OUT
+// itself — at install it is a mount point (an emptyDir volume), which cannot be
+// rmdir'd (EBUSY).
 mkdirSync(OUT, { recursive: true });
+for (const e of readdirSync(OUT)) rmSync(join(OUT, e), { recursive: true, force: true });
 for (const { locale } of index) {
   writeFileSync(join(OUT, `${locale}.json`), JSON.stringify(chunks[locale]) + "\n");
 }
