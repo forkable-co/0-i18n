@@ -69,6 +69,33 @@ kinds of key:
 Like the others it loads the app's own `typescript`; for an app whose
 `node_modules` aren't installed, point `--ts <dir>` at any suite typescript.
 
+## `i18n-serve.mjs` — install-time catalog serving
+
+The install-time counterpart of an app's `web/scripts/i18n-build.mjs`. That build
+script embeds catalogs into the SPA bundle at **image-build** time, so every image
+bakes every locale — fine standalone, but it doesn't scale as the catalog count
+grows and a turnkey install only wants a few. `i18n-serve.mjs` runs at **install**
+time instead: it emits exactly the same chunk shape the `@0/i18n` runtime expects
+into a directory the app server then serves at `/app/i18n/*`, so the image carries
+no catalogs and adding a locale is a chart value flip + ref bump, not a rebuild.
+
+```sh
+# A chart init-container clones this repo at the pinned ref and runs:
+node tools/i18n-serve.mjs --app grid0 --out /i18n --locales en,mi
+```
+
+It writes `locales.json` (the `[{locale,name}]` index) and one `<locale>.json`
+chunk (`{ embedded: [[locale, commonTsv, appTsv], …] }`) per emitted locale — the
+same emit FORMAT as `i18n-build.mjs` (byte-identical chunks for the same locale;
+keep the two in step). `--locales` is the install's allowlist (`en` is ignored —
+English is the key, always available); omit it for every locale that has the app
+catalog. A requested locale with no `<app>.tsv` is reported and skipped. Unlike the
+other tools this reads only `locales/` (no TypeScript, no app tree), so the
+init-container needs just Node + a checkout of this repo.
+
+The suite charts drive this from `global.i18n.ref` (which commit) and
+`global.i18n.locales` (the tickboxes); see the Time & i18n standard in 0-contrib.
+
 ## Wiring a new app (the full picture)
 
 1. Add the `@0/i18n` runtime + `web/scripts/i18n-build.mjs` + `web/src/i18n/`
